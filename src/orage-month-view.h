@@ -34,6 +34,12 @@ typedef enum
     BY_LOCALE
 } FirstDayOfWeek;
 
+typedef enum
+{
+    ORAGE_MONTH_VIEW_NO_CHANGE,
+    ORAGE_MONTH_VIEW_MONTH_CHANGED
+} OrageMonthViewDateChange;
+
 #define ORAGE_MONTH_VIEW_TYPE (orage_month_view_get_type ())
 
 G_DECLARE_FINAL_TYPE (OrageMonthView, orage_month_view, ORAGE, MONTH_VIEW, GtkBox)
@@ -71,11 +77,14 @@ void orage_month_view_reset_month_cells (OrageMonthView *self);
  *
  * Sets the month displayed by the month view.
  *
- * If @gdt belongs to the same year and month as the currently displayed
- * date, nothing is changed. Otherwise, the displayed date is updated,
- * variable fields are refreshed, and a reload is requested.
+ * If @gdt belongs to a different year or month than the currently active
+ * date, the active date is updated and the variable fields are refreshed.
+ * Otherwise, the month view remains unchanged.
+ *
+ * Returns: the type of change made to the month view
  */
-void orage_month_view_set_month (OrageMonthView *self, GDateTime *gdt);
+OrageMonthViewDateChange orage_month_view_set_month (OrageMonthView *self,
+                                                     GDateTime *gdt);
 
 /**
  * orage_month_view_get_date:
@@ -91,7 +100,19 @@ void orage_month_view_set_month (OrageMonthView *self, GDateTime *gdt);
  */
 GDateTime *orage_month_view_get_date (OrageMonthView *self);
 
-void orage_month_view_mark_date (OrageMonthView *self, GDateTime *gdt);
+/**
+ * orage_month_view_mark_date:
+ * @self: an #OrageMonthView
+ * @gdt: the date to mark as selected
+ *
+ * Updates the active date and marks the corresponding day as selected.
+ * If the date belongs to a different month, the variable fields are also
+ * refreshed.
+ *
+ * Returns: the type of change made to the month view
+ */
+OrageMonthViewDateChange orage_month_view_mark_date (OrageMonthView *self,
+                                                     GDateTime *gdt);
 GDateTime *orage_month_view_get_first_date (OrageMonthView *self);
 GDateTime *orage_month_view_get_last_date (OrageMonthView *self);
 void orage_month_view_set_event (OrageMonthView *self, OrageEvent *event);
