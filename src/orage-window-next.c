@@ -250,6 +250,7 @@ static void on_next_clicked (G_GNUC_UNUSED GtkButton *button,
 {
     OrageWindowNext *nw = ORAGE_WINDOW_NEXT (user_data);
     GDateTime *gdt;
+    OrageMonthViewDateChange change;
     const gchar *visible_name =
         gtk_stack_get_visible_child_name (nw->stack_view);
 
@@ -259,7 +260,9 @@ static void on_next_clicked (G_GNUC_UNUSED GtkButton *button,
         nw->selected_date = g_date_time_add_months (nw->selected_date, 1);
         g_date_time_unref (gdt);
 
-        orage_month_view_set_month (nw->month_view, nw->selected_date);
+        change = orage_month_view_set_month (nw->month_view, nw->selected_date);
+        if (change == ORAGE_MONTH_VIEW_MONTH_CHANGED)
+            orage_window_next_update_appointments (ORAGE_WINDOW (user_data));
     }
     else
     {
@@ -273,6 +276,7 @@ static void on_back_clicked (G_GNUC_UNUSED GtkButton *button,
 {
     OrageWindowNext *nw = ORAGE_WINDOW_NEXT (user_data);
     GDateTime *gdt;
+    OrageMonthViewDateChange change;
     const gchar *visible_name =
         gtk_stack_get_visible_child_name (nw->stack_view);
 
@@ -282,7 +286,9 @@ static void on_back_clicked (G_GNUC_UNUSED GtkButton *button,
         nw->selected_date = g_date_time_add_months (nw->selected_date, -1);
         g_date_time_unref (gdt);
 
-        orage_month_view_set_month (nw->month_view, nw->selected_date);
+        change = orage_month_view_set_month (nw->month_view, nw->selected_date);
+        if (change == ORAGE_MONTH_VIEW_MONTH_CHANGED)
+            orage_window_next_update_appointments (ORAGE_WINDOW (user_data));
     }
     else
     {
@@ -581,6 +587,7 @@ static GDateTime *orage_window_next_get_last_date (OrageWindowNext *self)
 static void orage_window_next_add_days (OrageWindowNext *self,
                                         const gint days)
 {
+    OrageMonthViewDateChange change;
     OrageWindow *gen_window;
     GDateTime *gdt;
     const gchar *visible_name =
@@ -592,7 +599,12 @@ static void orage_window_next_add_days (OrageWindowNext *self,
         self->selected_date = g_date_time_add_days (gdt, days);
         g_date_time_unref (gdt);
         gen_window = ORAGE_WINDOW (self);
-        orage_month_view_mark_date (self->month_view, self->selected_date);
+        change = orage_month_view_mark_date (self->month_view,
+                                             self->selected_date);
+
+        if (change == ORAGE_MONTH_VIEW_MONTH_CHANGED)
+            orage_window_next_update_appointments (gen_window);
+
         orage_window_next_build_events (gen_window);
     }
     else
@@ -1314,6 +1326,7 @@ void orage_window_next_select_today (OrageWindow *window)
 
 void orage_window_next_select_date (OrageWindow *window, GDateTime *gdt)
 {
+    OrageMonthViewDateChange change;
     OrageWindowNext *nw;
     const gchar *visible_name;
 
@@ -1326,7 +1339,12 @@ void orage_window_next_select_date (OrageWindow *window, GDateTime *gdt)
     nw->selected_date = g_date_time_ref (gdt);
 
     if (g_strcmp0 (MONTH_PAGE, visible_name) == 0)
-        orage_month_view_mark_date (nw->month_view, nw->selected_date);
+    {
+        change = orage_month_view_mark_date (nw->month_view, nw->selected_date);
+
+        if (change == ORAGE_MONTH_VIEW_MONTH_CHANGED)
+            orage_window_next_update_appointments (window);
+    }
     else
     {
         /* Requested page handinling is not yet implemented. */

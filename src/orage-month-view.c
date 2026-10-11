@@ -645,17 +645,17 @@ void orage_month_view_reset_month_cells (OrageMonthView *self)
     g_date_time_unref (gdt);
 }
 
-void orage_month_view_set_month (OrageMonthView *self, GDateTime *gdt)
+OrageMonthViewDateChange orage_month_view_set_month (OrageMonthView *self, GDateTime *gdt)
 {
     if (orage_gdatetime_compare_year_month (self->date, gdt) == 0)
-        return;
+        return ORAGE_MONTH_VIEW_NO_CHANGE;
 
     g_date_time_unref (self->date);
     self->date = g_date_time_ref (gdt);
 
     orage_month_view_update_variable_fields (self);
 
-    g_signal_emit (self, signals[SIGNAL_RELOAD_REQUESTED], 0);
+    return ORAGE_MONTH_VIEW_MONTH_CHANGED;
 }
 
 GDateTime *orage_month_view_get_date (OrageMonthView *self)
@@ -663,7 +663,8 @@ GDateTime *orage_month_view_get_date (OrageMonthView *self)
     return self->date;
 }
 
-void orage_month_view_mark_date (OrageMonthView *self, GDateTime *gdt)
+OrageMonthViewDateChange orage_month_view_mark_date (OrageMonthView *self,
+                                                     GDateTime *gdt)
 {
     guint row;
     guint col;
@@ -673,7 +674,7 @@ void orage_month_view_mark_date (OrageMonthView *self, GDateTime *gdt)
     gboolean month_changed;
 
     if (orage_gdatetime_compare_date (self->date, gdt) == 0)
-        return;
+        return ORAGE_MONTH_VIEW_NO_CHANGE;
 
     month_changed = (orage_gdatetime_compare_year_month (self->date, gdt) != 0);
 
@@ -694,8 +695,8 @@ void orage_month_view_mark_date (OrageMonthView *self, GDateTime *gdt)
         }
     }
 
-    if (month_changed)
-        g_signal_emit (self, signals[SIGNAL_RELOAD_REQUESTED], 0);
+    return month_changed ? ORAGE_MONTH_VIEW_MONTH_CHANGED
+                         : ORAGE_MONTH_VIEW_NO_CHANGE;
 }
 
 GDateTime *orage_month_view_get_first_date (OrageMonthView *self)
