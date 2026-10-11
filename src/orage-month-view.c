@@ -192,6 +192,57 @@ static gboolean on_date_label_clicked (G_GNUC_UNUSED GtkWidget *widget,
     return TRUE;
 }
 
+static gboolean on_mouse_scroll_event (GtkWidget *widget,
+                                       GdkEventScroll *event,
+                                       gpointer user_data)
+{
+    OrageMonthView *self = ORAGE_MONTH_VIEW (widget);
+    gint days_to_add = 0;
+    gdouble x;
+    gdouble y;
+
+    switch (event->direction)
+    {
+        case GDK_SCROLL_UP:
+            days_to_add = 1;
+            break;
+
+        case GDK_SCROLL_DOWN:
+            days_to_add = -1;
+            break;
+
+        case GDK_SCROLL_LEFT:
+            break;
+
+        case GDK_SCROLL_RIGHT:
+            break;
+
+        case GDK_SCROLL_SMOOTH:
+            gdk_event_get_scroll_deltas ((GdkEvent *)event, &x, &y);
+            if (y > 0)
+                days_to_add = 1;
+            else if (y < 0)
+                days_to_add = -1;
+
+            break;
+
+        default:
+            break;
+    }
+
+    if (days_to_add)
+    {
+        GDateTime *gdt = g_date_time_add_days (self->date, days_to_add);
+        orage_month_view_mark_date (self, gdt);
+        g_date_time_unref (gdt);
+
+        //XXXXXX siin tuleks saata signaal, et laadida eventid, järgmine on natsa vale
+        //g_signal_emit (self, signals[SIGNAL_RELOAD_REQUESTED], 0);
+    }
+
+    return GDK_EVENT_STOP;
+}
+
 static GDateTime *orage_month_view_get_first_day_of_month (OrageMonthView *self)
 {
     GDateTime *gdt = self->date;
@@ -550,6 +601,8 @@ static void orage_month_view_init (OrageMonthView *self)
 
     g_signal_connect (event_box, "button-press-event",
                       G_CALLBACK (on_date_label_clicked), self);
+    g_signal_connect (self, "scroll-event",
+                      G_CALLBACK (on_mouse_scroll_event), self);
 }
 
 GtkWidget *orage_month_view_new (const FirstDayOfWeek first_day)
