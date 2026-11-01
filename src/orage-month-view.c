@@ -104,7 +104,9 @@ static void on_month_cell_clicked (OrageMonthCell *cell, gpointer user_data)
     orage_month_view_select_all ((OrageMonthView *)user_data, FALSE);
     orage_month_cell_set_selected (cell, TRUE);
 
-    g_signal_emit (user_data, signals[SIGNAL_DATE_SELECTED], 0, cell);
+    GDateTime *gdt = orage_month_cell_get_date (cell);
+    g_signal_emit (user_data, signals[SIGNAL_DATE_SELECTED], 0, gdt);
+    g_date_time_unref (gdt);
 }
 
 static void on_month_cell_right_clicked (OrageMonthCell *cell,
@@ -113,15 +115,19 @@ static void on_month_cell_right_clicked (OrageMonthCell *cell,
     orage_month_view_select_all ((OrageMonthView *)user_data, FALSE);
     orage_month_cell_set_selected (cell, TRUE);
 
+    GDateTime *gdt = orage_month_cell_get_date (cell);
     g_signal_emit (user_data, signals[SIGNAL_DATE_SELECTED_RIGHT_CLICKED], 0,
-                   cell);
+                   gdt);
+    g_date_time_unref (gdt);
 }
 
 static void on_month_cell_double_clicked (OrageMonthCell *cell,
                                           gpointer user_data)
 {
+    GDateTime *gdt = orage_month_cell_get_date (cell);
     g_signal_emit (user_data, signals[SIGNAL_DATE_SELECTED_DOUBLE_CLICKED], 0,
-                   cell);
+                   gdt);
+    g_date_time_unref (gdt);
 }
 
 static void on_date_dialog_response (GtkDialog *dialog,
@@ -235,9 +241,6 @@ static gboolean on_mouse_scroll_event (GtkWidget *widget,
         GDateTime *gdt = g_date_time_add_days (self->date, days_to_add);
         orage_month_view_mark_date (self, gdt);
         g_date_time_unref (gdt);
-
-        //XXXXXX siin tuleks saata signaal, et laadida eventid, järgmine on natsa vale
-        //g_signal_emit (self, signals[SIGNAL_RELOAD_REQUESTED], 0);
     }
 
     return GDK_EVENT_STOP;
@@ -456,27 +459,27 @@ static void orage_month_view_class_init (OrageMonthViewClass *klass)
                           G_TYPE_FROM_CLASS (klass),
                           G_SIGNAL_RUN_FIRST,
                           0, NULL, NULL,
-                          g_cclosure_marshal_VOID__OBJECT,
+                          g_cclosure_marshal_VOID__BOXED,
                           G_TYPE_NONE, 1,
-                          ORAGE_MONTH_CELL_TYPE);
+                          G_TYPE_DATE_TIME);
 
     signals[SIGNAL_DATE_SELECTED_RIGHT_CLICKED] =
             g_signal_new ("date-selected-right-clicked",
                           G_TYPE_FROM_CLASS (klass),
                           G_SIGNAL_RUN_FIRST,
                           0, NULL, NULL,
-                          g_cclosure_marshal_VOID__OBJECT,
+                          g_cclosure_marshal_VOID__BOXED,
                           G_TYPE_NONE, 1,
-                          ORAGE_MONTH_CELL_TYPE);
+                          G_TYPE_DATE_TIME);
 
     signals[SIGNAL_DATE_SELECTED_DOUBLE_CLICKED] =
             g_signal_new ("date-selected-double-clicked",
                           G_TYPE_FROM_CLASS (klass),
                           G_SIGNAL_RUN_FIRST,
                           0, NULL, NULL,
-                          g_cclosure_marshal_VOID__OBJECT,
+                          g_cclosure_marshal_VOID__BOXED,
                           G_TYPE_NONE, 1,
-                          ORAGE_MONTH_CELL_TYPE);
+                          G_TYPE_DATE_TIME);
 
     signals[SIGNAL_RELOAD_REQUESTED] =
             g_signal_new ("reload-requested",
