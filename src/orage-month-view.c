@@ -240,6 +240,7 @@ static gboolean on_mouse_scroll_event (GtkWidget *widget,
     {
         GDateTime *gdt = g_date_time_add_days (self->date, days_to_add);
         orage_month_view_mark_date (self, gdt);
+        g_signal_emit (user_data, signals[SIGNAL_DATE_SELECTED], 0, gdt);
         g_date_time_unref (gdt);
     }
 
