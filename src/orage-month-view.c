@@ -505,6 +505,7 @@ static void orage_month_view_class_init (OrageMonthViewClass *klass)
 static void orage_month_view_init (OrageMonthView *self)
 {
     GtkStyleContext *style_context;
+    GtkSizeGroup *weekday_group;
     GtkSizeGroup *date_group;
     GtkWidget *cell;
     GtkWidget *event_box;
@@ -517,6 +518,7 @@ static void orage_month_view_init (OrageMonthView *self)
     self->first_weekday = MONDAY;
     self->first_weekday2 = self->first_weekday;
 
+    weekday_group = gtk_size_group_new (GTK_SIZE_GROUP_HORIZONTAL);
     date_group = gtk_size_group_new (GTK_SIZE_GROUP_BOTH);
 
     self->main_box = gtk_box_new (GTK_ORIENTATION_VERTICAL, 2);
@@ -535,7 +537,6 @@ static void orage_month_view_init (OrageMonthView *self)
                                     "halign", GTK_ALIGN_FILL,
                                     "valign", GTK_ALIGN_FILL,
                                     NULL);
-
     /* Setup title row. */
     cell = gtk_label_new (_("Week"));
     gtk_grid_attach (GTK_GRID (self->month_grid), cell, 0, 0, 1, 1);
@@ -546,6 +547,7 @@ static void orage_month_view_init (OrageMonthView *self)
     {
         cell = gtk_label_new (NULL);
         g_object_set (cell, "hexpand", TRUE, "halign", GTK_ALIGN_FILL, NULL);
+        gtk_size_group_add_widget (weekday_group, cell);
         gtk_grid_attach (GTK_GRID (self->month_grid), cell, col + 1, 0, 1, 1);
         style_context = gtk_widget_get_style_context (cell);
         gtk_style_context_add_class (style_context, CSS_MONTH_HEADER);
@@ -557,6 +559,8 @@ static void orage_month_view_init (OrageMonthView *self)
 
         self->label_weekday[col] = cell;
     }
+
+    g_object_unref (weekday_group);
 
     /* Setup date rows. */
     for (row = 0; row < 6; row++)
@@ -599,6 +603,7 @@ static void orage_month_view_init (OrageMonthView *self)
         }
     }
 
+    g_object_unref (date_group);
     gtk_box_pack_start (GTK_BOX (self->main_box), self->month_grid, TRUE, TRUE,
                         0);
     gtk_box_pack_start (GTK_BOX (&self->parent), self->main_box, TRUE, TRUE, 0);
