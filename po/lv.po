@@ -79,7 +79,7 @@ msgstr "Šodien"
 #: src/orage-appointment-window.c:2877 src/orage-week-window.c:388
 #: src/orage-window-classic.c:281 src/orage-window-next.c:130
 msgid "_File"
-msgstr "_Fails"
+msgstr "_Datne"
 
 #: src/event-list.c:1140 src/orage-appointment-window.c:2895
 msgid "D_uplicate"
@@ -241,7 +241,7 @@ msgstr ""
 "   n = neatkārtojas, H = katru stundu, D = katru dienu, W = katru nedēļu, M = katru mēnesi, Y = katru gadu\n"
 "3. Tips:\n"
 "   f = brīvs, B = aizņemts\n"
-"4. Atrodas failā:\n"
+"4. Atrodas datnē:\n"
 "   O = Orage, A = arhīvs, F = ārējs\n"
 "5. Tikšanās tips:\n"
 "   E = notikums, T = uzdevums, J = žurnāls"
@@ -254,19 +254,19 @@ msgstr "Orage noklusējuma atgādinājums"
 #. Create file chooser
 #: src/interface.c:269 src/orage-appointment-window.c:932 src/parameters.c:390
 msgid "Select a file..."
-msgstr "Izvēlieties failu..."
+msgstr "Izvēlieties datni..."
 
 #: src/interface.c:276
 msgid "Calendar files"
-msgstr "Kalendāra faili"
+msgstr "Kalendāra datnes"
 
 #: src/interface.c:282 src/orage-appointment-window.c:947
 msgid "All Files"
-msgstr "Visi faili"
+msgstr "Visas datnes"
 
 #: src/interface.c:654
 msgid "Current foreign files"
-msgstr "Pašreizējie ārējie faili"
+msgstr "Pašreizējās ārējās datnes"
 
 #: src/interface.c:677
 msgid "READ ONLY"
@@ -282,19 +282,19 @@ msgstr "_Noņemt"
 
 #: src/interface.c:703
 msgid "***** No foreign files *****"
-msgstr "***** Nav ārējo failu *****"
+msgstr "***** Nav ārējo datni *****"
 
 #: src/interface.c:718
 msgid "Foreign file add failed"
-msgstr "Ārējā faila pievienošana neizdevās"
+msgstr "Ārējās datnes pievienošana neizdevās"
 
 #: src/interface.c:725
 msgid "Orage can only handle 10 foreign files. Limit reached"
-msgstr "Orage var apstrādāt tikai 10 ārējos failus. Ierobežojums sasniegts"
+msgstr "Orage var apstrādāt tikai 10 ārējās datnes. Ierobežojums sasniegts"
 
 #: src/interface.c:735
 msgid "Filename is empty."
-msgstr "Faila nosaukums ir tukšs."
+msgstr "Datnes nosaukums ir tukšs."
 
 #: src/interface.c:745
 msgid "Name is empty."
@@ -302,11 +302,11 @@ msgstr "Nosaukums ir tukšs."
 
 #: src/interface.c:755
 msgid "File does not exist."
-msgstr "Fails neeksistē."
+msgstr "Datne neeksistē."
 
 #: src/interface.c:766
 msgid "Same filename already exists in Orage."
-msgstr "Orage jau ir tāds pats faila nosaukums."
+msgstr "Orage jau ir tāds pats datnes nosaukums."
 
 #: src/interface.c:776
 msgid "Same name already exists in Orage."
@@ -322,7 +322,7 @@ msgstr "Importēt"
 
 #: src/interface.c:1044
 msgid "Read from file:"
-msgstr "Lasīt no faila:"
+msgstr "Lasīt no datnes:"
 
 #: src/interface.c:1054 src/interface.c:1103 src/interface.c:1287
 #: src/interface.c:1388 src/interface.c:1477
@@ -342,9 +342,9 @@ msgid ""
 "\n"
 "<b>Note:</b> Commas are not allowed in Orage filenames."
 msgstr ""
-"Atdaliet failu nosaukumus ar komatiem.\n"
+"Atdaliet datņu nosaukumus ar komatiem.\n"
 "\n"
-"<b>Piezīme:</b> Orage failu nosaukumos komati nav atļauti."
+"<b>Piezīme:</b> Orage datņu nosaukumos komati nav atļauti."
 
 #: src/interface.c:1082
 msgid "Export"
@@ -352,7 +352,7 @@ msgstr "Eksportēt"
 
 #: src/interface.c:1090
 msgid "Write to file:"
-msgstr "Rakstīt failā:"
+msgstr "Rakstīt datnē:"
 
 #: src/interface.c:1125 src/interface.c:1143
 msgid "Select"
@@ -372,7 +372,7 @@ msgid ""
 "\n"
 "<b>Note:</b> Archived and foreign events are not included."
 msgstr ""
-"Tiek eksportēti tikai galvenā kalendāra faila notikumi.\n"
+"Tiek eksportēti tikai galvenās kalendāra datnes notikumi.\n"
 "\n"
 "<b>Piezīme:</b> arhivētie un ārējie notikumi netiek iekļauti."
 
@@ -382,7 +382,7 @@ msgid ""
 "\n"
 "<b>Note:</b> Foreign events are not included."
 msgstr ""
-"Tiek eksportēti tikai galvenā kalendāra faila notikumi.\n"
+"Tiek eksportēti tikai galvenās kalendāra datnes notikumi.\n"
 "\n"
 "<b>Piezīme:</b> ārējie notikumi netiek iekļauti."
 
@@ -422,25 +422,25 @@ msgid ""
 "\n"
 "This is useful, for example, when exporting or moving Orage appointments to another system."
 msgstr ""
-"<b>Atjaunot visus arhivētos notikumus</b> galvenajā Orage failā un noņemt arhīva failu.\n"
+"<b>Atjaunot visus arhivētos notikumus</b> galvenajā Orage datnē un noņemt arhīva datni.\n"
 "\n"
 "Tas noder, piemēram, eksportējot vai pārvietojot Orage tikšanās uz citu sistēmu."
 
 #: src/interface.c:1246
 msgid "Orage files"
-msgstr "Orage faili"
+msgstr "Orage datnes"
 
 #: src/interface.c:1253
 msgid "Orage main calendar file"
-msgstr "Orage galvenais kalendāra fails"
+msgstr "Orage galvenā kalendāra datne"
 
 #: src/interface.c:1262 src/interface.c:1364
 msgid "Current file:"
-msgstr "Pašreizējais fails:"
+msgstr "Pašreizējā datne:"
 
 #: src/interface.c:1275 src/interface.c:1377
 msgid "New file:"
-msgstr "Jaunais fails:"
+msgstr "Jaunā datne:"
 
 #: src/interface.c:1305 src/interface.c:1406
 msgid "Action options:"
@@ -456,9 +456,9 @@ msgid ""
 "\n"
 "External filesystem is not modified. The new file must already exist."
 msgstr ""
-"<b>Tikai Orage iekšējā faila pārdēvēšana.</b>\n"
+"<b>Tikai Orage iekšējās datnes pārdēvēšana.</b>\n"
 "\n"
-"Ārējā failu sistēma netiek mainīta. Jaunajam failam jau jāeksistē."
+"Ārējā datņu sistēma netiek mainīta. Jaunajai datnei jau jāeksistē."
 
 #: src/interface.c:1323 src/interface.c:1418
 msgid "Copy"
@@ -466,7 +466,7 @@ msgstr "Kopēt"
 
 #: src/interface.c:1330
 msgid "Current file is copied and stays unmodified in the old place."
-msgstr "Pašreizējais fails tiek nokopēts un paliek nemainīts vecajā vietā."
+msgstr "Pašreizējā datne tiek nokopēta un paliek nemainīts vecajā vietā."
 
 #: src/interface.c:1334 src/interface.c:1426
 msgid "Move"
@@ -474,23 +474,23 @@ msgstr "Pārvietot"
 
 #: src/interface.c:1341
 msgid "Current file is moved and vanishes from the old place."
-msgstr "Pašreizējais fails tiek pārvietots un pazūd no vecās vietas."
+msgstr "Pašreizējā datne tiek pārvietota un pazūd no vecās vietas."
 
 #: src/interface.c:1355
 msgid "Archive file"
-msgstr "Arhīva fails"
+msgstr "Arhīva datne"
 
 #: src/interface.c:1452
 msgid "Foreign files"
-msgstr "Ārējie faili"
+msgstr "Ārējās datnes"
 
 #: src/interface.c:1459
 msgid "Add new foreign file"
-msgstr "Pievienot jaunu ārējo failu"
+msgstr "Pievienot jaunu ārējo datni"
 
 #: src/interface.c:1467
 msgid "Foreign file:"
-msgstr "Ārējais fails:"
+msgstr "Ārējā datne:"
 
 #: src/interface.c:1484 src/orage-appointment-window.c:2404
 #: src/parameters.c:1387
@@ -511,13 +511,14 @@ msgid ""
 "\n"
 "<b>Warning:</b> modifying foreign files may make them incompatible with the original application."
 msgstr ""
-"<b>Iespējojiet tikai lasīšanas režīmu</b>, ja vēlaties nodrošināt, ka Orage nekad nemaina šo failu.\n"
+"<b>Iespējojiet tikai lasīšanas režīmu</b>, ja vēlaties nodrošināt, ka Orage nekad nemaina šo datni.\n"
 "\n"
-"<b>Brīdinājums:</b> mainot ārējos failus, tie var kļūt nesaderīgi ar sākotnējo lietotni."
+"<b>Brīdinājums:</b> mainot ārējās datnes, tie var kļūt nesaderīgi ar sākotnējo lietotni."
 
 #: src/interface.c:1524
 msgid "This internal name is displayed to user instead of file name."
-msgstr "Šis iekšējais nosaukums tiek rādīts lietotājam faila nosaukuma vietā."
+msgstr ""
+"Šis iekšējais nosaukums tiek rādīts lietotājam datnes nosaukuma vietā."
 
 #: src/interface.c:1538
 msgid "Exchange data - Orage"
@@ -595,19 +596,19 @@ msgstr "Padarīt Orage redzamu/neredzamu"
 
 #: src/orage-application.c:816
 msgid "Add a foreign file"
-msgstr "Pievienot ārēju failu"
+msgstr "Pievienot ārēju datni"
 
 #: src/orage-application.c:825
 msgid "Remove a foreign file"
-msgstr "Noņemt ārēju failu"
+msgstr "Noņemt ārēju datni"
 
 #: src/orage-application.c:834
 msgid "Import appointments from file to Orage"
-msgstr "Importēt tikšanās no faila uz Orage"
+msgstr "Importēt tikšanās no datnes uz Orage"
 
 #: src/orage-application.c:843
 msgid "Export appointments from Orage to file"
-msgstr "Eksportēt tikšanās no Orage uz failu"
+msgstr "Eksportēt tikšanās no Orage uz datni"
 
 #: src/orage-application.c:852
 msgid "Select logging backend (glib|orage)"
@@ -633,7 +634,7 @@ msgstr "Termiņš"
 
 #: src/orage-appointment-window.c:940
 msgid "Sound Files"
-msgstr "Skaņu faili"
+msgstr "Skaņu datnes"
 
 #: src/orage-appointment-window.c:981
 msgid "The appointment information has been modified."
@@ -657,11 +658,11 @@ msgstr "Nav iestatīts"
 
 #: src/orage-appointment-window.c:1471
 msgid "Add new appointment to this file."
-msgstr "Pievienot šim failam jaunu tikšanos."
+msgstr "Pievienot šai datnei jaunu tikšanos."
 
 #: src/orage-appointment-window.c:1472 src/orage-appointment-window.c:1533
 msgid "Orage default file"
-msgstr "Orage noklusējuma fails"
+msgstr "Orage noklusējuma datne"
 
 #: src/orage-appointment-window.c:1578
 msgid "Appointment addition failed."
@@ -671,7 +672,7 @@ msgstr "Tikšanās pievienošana neizdevās."
 msgid ""
 "Error happened when adding appointment. Look more details from the log file."
 msgstr ""
-"Pievienojot tikšanos, radās kļūda. Sīkāka informācija ir žurnāla failā."
+"Pievienojot tikšanos, radās kļūda. Sīkāka informācija ir žurnāla datnē."
 
 #: src/orage-appointment-window.c:1591
 msgid "Appointment update failed."
@@ -682,7 +683,7 @@ msgid ""
 "Look more details from the log file. (Perhaps file was updated external from"
 " Orage?)"
 msgstr ""
-"Sīkāka informācija ir žurnāla failā. (Varbūt fails tika atjaunināts ārpus "
+"Sīkāka informācija ir žurnāla datnē. (Varbūt datne tika atjaunināta ārpus "
 "Orage?)"
 
 #: src/orage-appointment-window.c:1644
@@ -966,7 +967,7 @@ msgstr "Saglabāt un aizvērt"
 
 #: src/orage-appointment-window.c:3524
 msgid "Revert"
-msgstr "Atsaukt"
+msgstr "Atgriezt"
 
 #: src/orage-appointment-window.c:3549
 msgid "Free"
@@ -1051,7 +1052,7 @@ msgstr "Pieejamība"
 #: src/orage-appointment-window.c:3683 src/orage-window-classic.c:491
 #: src/orage-window-next.c:897
 msgid "Done"
-msgstr "Paveikts"
+msgstr "Gatavs"
 
 #. categories
 #: src/orage-appointment-window.c:3707
@@ -1260,7 +1261,7 @@ msgstr "Saglabāt pašreizējos iestatījumus kā noklusējuma atgādinājumu."
 
 #: src/orage-appointment-window.c:4132
 msgid "_Revert"
-msgstr "_Atjaunot sākotnējo"
+msgstr "_Atgriezt"
 
 #: src/orage-appointment-window.c:4141
 msgid "Set current settings from default alarm."
@@ -1397,7 +1398,7 @@ msgstr "Nē"
 
 #: src/orage-import.c:259
 msgid "Import calendar file"
-msgstr "Importēt kalendāra failu"
+msgstr "Importēt kalendāra datni"
 
 #: src/orage-import.c:261
 msgid "_Import"
@@ -1544,7 +1545,7 @@ msgstr "Izveidot jaunu tikšanos"
 
 #: src/orage-window-next.c:133
 msgid "Reload external files"
-msgstr "Pārlādēt ārējos failus"
+msgstr "Pārlādēt ārējās datnes"
 
 #: src/orage-window-next.c:135
 msgid "Import/export data"
@@ -1835,7 +1836,7 @@ msgstr ""
 
 #: src/parameters.c:1261
 msgid "Foreign file default visual alarm"
-msgstr "Ārējā faila noklusējuma vizuālais atgādinājums"
+msgstr "Ārējās datnes noklusējuma vizuālais atgādinājums"
 
 #: src/parameters.c:1268
 msgid "Orage window"
@@ -4266,8 +4267,8 @@ msgid ""
 "are left untouched."
 msgstr ""
 "Orage nav grupu kalendāra iespēju, to var izmantot tikai viens lietotājs. "
-"Tas pieņem importējamo ical failu sarakstu. Šo failu saturs tiek nolasīts un"
-" pārveidots Orage formātā, taču paši faili netiek mainīti."
+"Tas pieņem importējamo ical datņu sarakstu. Šo datņu saturs tiek nolasīts un"
+" pārveidots Orage formātā, taču pašas datnes netiek mainītas."
 
 #: org.xfce.orage.appdata.xml.in:35
 msgid "Orage Team"
