@@ -207,7 +207,7 @@ msgstr "Meklēt tekstu "
 
 #: src/event-list.c:1464
 msgid "Flags"
-msgstr "Karodziņi"
+msgstr "Karogi"
 
 #. title
 #: src/event-list.c:1472 src/orage-appointment-window.c:3593
@@ -234,7 +234,7 @@ msgid ""
 msgstr ""
 "Veiciet dubultklikšķi uz rindas, lai to rediģētu.\n"
 "\n"
-"<b>Karodziņi secībā:</b>\n"
+"<b>Karogi secībā:</b>\n"
 "1. Atgādinājums:\n"
 "   n = nav atgādinājuma, A = iestatīts atgādinājums, P = iestatīts pastāvīgs atgādinājums\n"
 "2. Atkārtošanās:\n"
@@ -282,7 +282,7 @@ msgstr "_Noņemt"
 
 #: src/interface.c:703
 msgid "***** No foreign files *****"
-msgstr "***** Nav ārējo datni *****"
+msgstr "***** Nav ārējo datņu *****"
 
 #: src/interface.c:718
 msgid "Foreign file add failed"
@@ -466,7 +466,7 @@ msgstr "Kopēt"
 
 #: src/interface.c:1330
 msgid "Current file is copied and stays unmodified in the old place."
-msgstr "Pašreizējā datne tiek nokopēta un paliek nemainīts vecajā vietā."
+msgstr "Pašreizējā datne tiek nokopēta un paliek nemainīta vecajā vietā."
 
 #: src/interface.c:1334 src/interface.c:1426
 msgid "Move"
@@ -513,7 +513,7 @@ msgid ""
 msgstr ""
 "<b>Iespējojiet tikai lasīšanas režīmu</b>, ja vēlaties nodrošināt, ka Orage nekad nemaina šo datni.\n"
 "\n"
-"<b>Brīdinājums:</b> mainot ārējās datnes, tie var kļūt nesaderīgi ar sākotnējo lietotni."
+"<b>Brīdinājums:</b> mainot ārējās datnes, tās var kļūt nesaderīgas ar sākotnējo lietotni."
 
 #: src/interface.c:1524
 msgid "This internal name is displayed to user instead of file name."
