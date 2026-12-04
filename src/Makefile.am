@@ -72,6 +72,7 @@ orage_CFLAGS =							\
 	$(LIBXFCE4UTIL_CFLAGS)					\
 	$(LIBXFCE4UI_CFLAGS)					\
 	$(LIBICAL_CFLAGS)					\
+	$(LIBICALSS_CFLAGS)					\
 	$(GIO_CFLAGS)
 
 orage_LDADD =							\
