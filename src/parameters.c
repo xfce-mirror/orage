@@ -791,6 +791,7 @@ static void create_parameter_dialog_calendar_setup_tab(Itf *dialog)
 {
     GtkWidget *hbox, *vbox, *label, *table;
     gint row;
+    const gchar *show_events_tooltip;
 
     dialog->calendar_vbox = gtk_grid_new ();
     dialog->calendar_tab = 
@@ -888,15 +889,19 @@ static void create_parameter_dialog_calendar_setup_tab(Itf *dialog)
             dialog->show_todos_checkbutton), g_par.show_todos);
 
     hbox = gtk_grid_new ();
+    show_events_tooltip = _("Number of days to show in the event window. "
+                            "Set to 0 to disable the display, 1 to show "
+                            "only the selected day, or a higher value "
+                            "to include additional days.");
     label = gtk_label_new(_("Number of days to show in event window"));
     g_object_set (label, "margin-start", 5, NULL);
+    gtk_widget_set_tooltip_text (label, show_events_tooltip);
     gtk_grid_attach_next_to (GTK_GRID (hbox), label, NULL, GTK_POS_RIGHT, 1, 1);
     dialog->show_events_spin = gtk_spin_button_new_with_range(0, 31, 1);
     g_object_set (dialog->show_events_spin, "margin-start", 10, NULL);
+    gtk_widget_set_tooltip_text (dialog->show_events_spin, show_events_tooltip);
     gtk_spin_button_set_value(GTK_SPIN_BUTTON(dialog->show_events_spin)
             , g_par.show_event_days);
-    gtk_widget_set_tooltip_text(dialog->show_events_spin
-            , _("0 = do not show event list at all"));
     gtk_grid_attach_next_to (GTK_GRID (hbox), dialog->show_events_spin, NULL,
                              GTK_POS_RIGHT, 1, 1);
     gtk_grid_attach_next_to (GTK_GRID (vbox), hbox, NULL, GTK_POS_BOTTOM, 1, 1);
