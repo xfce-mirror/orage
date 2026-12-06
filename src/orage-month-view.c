@@ -104,7 +104,9 @@ static void on_month_cell_clicked (OrageMonthCell *cell, gpointer user_data)
     orage_month_view_select_all ((OrageMonthView *)user_data, FALSE);
     orage_month_cell_set_selected (cell, TRUE);
 
-    g_signal_emit (user_data, signals[SIGNAL_DATE_SELECTED], 0, cell);
+    GDateTime *gdt = orage_month_cell_get_date (cell);
+    g_signal_emit (user_data, signals[SIGNAL_DATE_SELECTED], 0, gdt);
+    g_date_time_unref (gdt);
 }
 
 static void on_month_cell_right_clicked (OrageMonthCell *cell,
@@ -113,15 +115,19 @@ static void on_month_cell_right_clicked (OrageMonthCell *cell,
     orage_month_view_select_all ((OrageMonthView *)user_data, FALSE);
     orage_month_cell_set_selected (cell, TRUE);
 
+    GDateTime *gdt = orage_month_cell_get_date (cell);
     g_signal_emit (user_data, signals[SIGNAL_DATE_SELECTED_RIGHT_CLICKED], 0,
-                   cell);
+                   gdt);
+    g_date_time_unref (gdt);
 }
 
 static void on_month_cell_double_clicked (OrageMonthCell *cell,
                                           gpointer user_data)
 {
+    GDateTime *gdt = orage_month_cell_get_date (cell);
     g_signal_emit (user_data, signals[SIGNAL_DATE_SELECTED_DOUBLE_CLICKED], 0,
-                   cell);
+                   gdt);
+    g_date_time_unref (gdt);
 }
 
 static void on_date_dialog_response (GtkDialog *dialog,
@@ -190,6 +196,55 @@ static gboolean on_date_label_clicked (G_GNUC_UNUSED GtkWidget *widget,
     }
 
     return TRUE;
+}
+
+static gboolean on_mouse_scroll_event (GtkWidget *widget,
+                                       GdkEventScroll *event,
+                                       gpointer user_data)
+{
+    OrageMonthView *self = ORAGE_MONTH_VIEW (widget);
+    gint days_to_add = 0;
+    gdouble x;
+    gdouble y;
+
+    switch (event->direction)
+    {
+        case GDK_SCROLL_UP:
+            days_to_add = 1;
+            break;
+
+        case GDK_SCROLL_DOWN:
+            days_to_add = -1;
+            break;
+
+        case GDK_SCROLL_LEFT:
+            break;
+
+        case GDK_SCROLL_RIGHT:
+            break;
+
+        case GDK_SCROLL_SMOOTH:
+            gdk_event_get_scroll_deltas ((GdkEvent *)event, &x, &y);
+            if (y > 0)
+                days_to_add = 1;
+            else if (y < 0)
+                days_to_add = -1;
+
+            break;
+
+        default:
+            break;
+    }
+
+    if (days_to_add)
+    {
+        GDateTime *gdt = g_date_time_add_days (self->date, days_to_add);
+        orage_month_view_mark_date (self, gdt);
+        g_signal_emit (user_data, signals[SIGNAL_DATE_SELECTED], 0, gdt);
+        g_date_time_unref (gdt);
+    }
+
+    return GDK_EVENT_STOP;
 }
 
 static GDateTime *orage_month_view_get_first_day_of_month (OrageMonthView *self)
@@ -405,27 +460,27 @@ static void orage_month_view_class_init (OrageMonthViewClass *klass)
                           G_TYPE_FROM_CLASS (klass),
                           G_SIGNAL_RUN_FIRST,
                           0, NULL, NULL,
-                          g_cclosure_marshal_VOID__OBJECT,
+                          g_cclosure_marshal_VOID__BOXED,
                           G_TYPE_NONE, 1,
-                          ORAGE_MONTH_CELL_TYPE);
+                          G_TYPE_DATE_TIME);
 
     signals[SIGNAL_DATE_SELECTED_RIGHT_CLICKED] =
             g_signal_new ("date-selected-right-clicked",
                           G_TYPE_FROM_CLASS (klass),
                           G_SIGNAL_RUN_FIRST,
                           0, NULL, NULL,
-                          g_cclosure_marshal_VOID__OBJECT,
+                          g_cclosure_marshal_VOID__BOXED,
                           G_TYPE_NONE, 1,
-                          ORAGE_MONTH_CELL_TYPE);
+                          G_TYPE_DATE_TIME);
 
     signals[SIGNAL_DATE_SELECTED_DOUBLE_CLICKED] =
             g_signal_new ("date-selected-double-clicked",
                           G_TYPE_FROM_CLASS (klass),
                           G_SIGNAL_RUN_FIRST,
                           0, NULL, NULL,
-                          g_cclosure_marshal_VOID__OBJECT,
+                          g_cclosure_marshal_VOID__BOXED,
                           G_TYPE_NONE, 1,
-                          ORAGE_MONTH_CELL_TYPE);
+                          G_TYPE_DATE_TIME);
 
     signals[SIGNAL_RELOAD_REQUESTED] =
             g_signal_new ("reload-requested",
@@ -450,6 +505,7 @@ static void orage_month_view_class_init (OrageMonthViewClass *klass)
 static void orage_month_view_init (OrageMonthView *self)
 {
     GtkStyleContext *style_context;
+    GtkSizeGroup *weekday_group;
     GtkSizeGroup *date_group;
     GtkWidget *cell;
     GtkWidget *event_box;
@@ -462,6 +518,7 @@ static void orage_month_view_init (OrageMonthView *self)
     self->first_weekday = MONDAY;
     self->first_weekday2 = self->first_weekday;
 
+    weekday_group = gtk_size_group_new (GTK_SIZE_GROUP_HORIZONTAL);
     date_group = gtk_size_group_new (GTK_SIZE_GROUP_BOTH);
 
     self->main_box = gtk_box_new (GTK_ORIENTATION_VERTICAL, 2);
@@ -480,7 +537,6 @@ static void orage_month_view_init (OrageMonthView *self)
                                     "halign", GTK_ALIGN_FILL,
                                     "valign", GTK_ALIGN_FILL,
                                     NULL);
-
     /* Setup title row. */
     cell = gtk_label_new (_("Week"));
     gtk_grid_attach (GTK_GRID (self->month_grid), cell, 0, 0, 1, 1);
@@ -491,6 +547,7 @@ static void orage_month_view_init (OrageMonthView *self)
     {
         cell = gtk_label_new (NULL);
         g_object_set (cell, "hexpand", TRUE, "halign", GTK_ALIGN_FILL, NULL);
+        gtk_size_group_add_widget (weekday_group, cell);
         gtk_grid_attach (GTK_GRID (self->month_grid), cell, col + 1, 0, 1, 1);
         style_context = gtk_widget_get_style_context (cell);
         gtk_style_context_add_class (style_context, CSS_MONTH_HEADER);
@@ -502,6 +559,8 @@ static void orage_month_view_init (OrageMonthView *self)
 
         self->label_weekday[col] = cell;
     }
+
+    g_object_unref (weekday_group);
 
     /* Setup date rows. */
     for (row = 0; row < 6; row++)
@@ -544,12 +603,15 @@ static void orage_month_view_init (OrageMonthView *self)
         }
     }
 
+    g_object_unref (date_group);
     gtk_box_pack_start (GTK_BOX (self->main_box), self->month_grid, TRUE, TRUE,
                         0);
     gtk_box_pack_start (GTK_BOX (&self->parent), self->main_box, TRUE, TRUE, 0);
 
     g_signal_connect (event_box, "button-press-event",
                       G_CALLBACK (on_date_label_clicked), self);
+    g_signal_connect (self, "scroll-event",
+                      G_CALLBACK (on_mouse_scroll_event), self);
 }
 
 GtkWidget *orage_month_view_new (const FirstDayOfWeek first_day)
@@ -592,17 +654,17 @@ void orage_month_view_reset_month_cells (OrageMonthView *self)
     g_date_time_unref (gdt);
 }
 
-void orage_month_view_set_month (OrageMonthView *self, GDateTime *gdt)
+OrageMonthViewDateChange orage_month_view_set_month (OrageMonthView *self, GDateTime *gdt)
 {
     if (orage_gdatetime_compare_year_month (self->date, gdt) == 0)
-        return;
+        return ORAGE_MONTH_VIEW_NO_CHANGE;
 
     g_date_time_unref (self->date);
     self->date = g_date_time_ref (gdt);
 
     orage_month_view_update_variable_fields (self);
 
-    g_signal_emit (self, signals[SIGNAL_RELOAD_REQUESTED], 0);
+    return ORAGE_MONTH_VIEW_MONTH_CHANGED;
 }
 
 GDateTime *orage_month_view_get_date (OrageMonthView *self)
@@ -610,7 +672,8 @@ GDateTime *orage_month_view_get_date (OrageMonthView *self)
     return self->date;
 }
 
-void orage_month_view_mark_date (OrageMonthView *self, GDateTime *gdt)
+OrageMonthViewDateChange orage_month_view_mark_date (OrageMonthView *self,
+                                                     GDateTime *gdt)
 {
     guint row;
     guint col;
@@ -620,7 +683,7 @@ void orage_month_view_mark_date (OrageMonthView *self, GDateTime *gdt)
     gboolean month_changed;
 
     if (orage_gdatetime_compare_date (self->date, gdt) == 0)
-        return;
+        return ORAGE_MONTH_VIEW_NO_CHANGE;
 
     month_changed = (orage_gdatetime_compare_year_month (self->date, gdt) != 0);
 
@@ -641,8 +704,8 @@ void orage_month_view_mark_date (OrageMonthView *self, GDateTime *gdt)
         }
     }
 
-    if (month_changed)
-        g_signal_emit (self, signals[SIGNAL_RELOAD_REQUESTED], 0);
+    return month_changed ? ORAGE_MONTH_VIEW_MONTH_CHANGED
+                         : ORAGE_MONTH_VIEW_NO_CHANGE;
 }
 
 GDateTime *orage_month_view_get_first_date (OrageMonthView *self)
