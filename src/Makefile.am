@@ -81,6 +81,7 @@ orage_LDADD =							\
 	$(LIBXFCE4UTIL_LIBS)					\
 	$(LIBXFCE4UI_LIBS)					\
 	$(LIBICAL_LIBS)						\
+	$(LIBICALSS_LIBS)					\
 	$(GIO_LIBS)						\
 	-lm							\
 	$(INTLLIBS)
