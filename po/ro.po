@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xfce-apps.orage\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-07-27 01:00+0200\n"
+"POT-Creation-Date: 2026-12-07 00:56+0100\n"
 "PO-Revision-Date: 2022-02-01 14:01+0000\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2026\n"
 "Language-Team: Romanian (https://app.transifex.com/xfce/teams/16840/ro/)\n"
@@ -61,7 +61,7 @@ msgid "Yes, remove them"
 msgstr "Da, elimină-le"
 
 #: src/event-list.c:1077 src/orage-appointment-window.c:1744
-#: src/orage-appointment-window.c:1759 src/orage-month-view.c:175
+#: src/orage-appointment-window.c:1759 src/orage-month-view.c:181
 #: src/orage-week-window.c:565
 msgid "Pick the date"
 msgstr "Alegeți o dată..."
@@ -79,7 +79,7 @@ msgstr "Azi"
 #. File menu
 #: src/event-list.c:1134 src/interface.c:865
 #: src/orage-appointment-window.c:2877 src/orage-week-window.c:388
-#: src/orage-window-classic.c:281 src/orage-window-next.c:130
+#: src/orage-window-classic.c:281 src/orage-window-next.c:129
 msgid "_File"
 msgstr "_Fișier"
 
@@ -90,7 +90,7 @@ msgstr "D_uplică"
 #. ********* View menu *********
 #. View menu
 #: src/event-list.c:1157 src/orage-week-window.c:398
-#: src/orage-window-classic.c:310 src/orage-window-next.c:142
+#: src/orage-window-classic.c:310 src/orage-window-next.c:141
 msgid "_View"
 msgstr "_Vizualizare"
 
@@ -100,7 +100,7 @@ msgid "_Go"
 msgstr "_Du-te"
 
 #: src/event-list.c:1222 src/orage-week-window.c:485
-#: src/orage-window-next.c:131
+#: src/orage-window-next.c:130
 msgid "New"
 msgstr "Nou"
 
@@ -121,7 +121,7 @@ msgid "Forward"
 msgstr "Înainte"
 
 #: src/event-list.c:1240 src/orage-week-window.c:503
-#: src/orage-window-next.c:133
+#: src/orage-window-next.c:132
 msgid "Refresh"
 msgstr "Actualizare"
 
@@ -130,7 +130,7 @@ msgid "Find"
 msgstr "Caută"
 
 #: src/event-list.c:1247 src/interface.c:883 src/orage-week-window.c:508
-#: src/orage-window-next.c:136
+#: src/orage-window-next.c:135
 msgid "Close"
 msgstr "Închide"
 
@@ -214,7 +214,7 @@ msgstr "Indicatori"
 #. title
 #: src/event-list.c:1472 src/orage-appointment-window.c:3593
 #: src/orage-window-classic.c:487 src/orage-window-classic.c:504
-#: src/orage-window-next.c:893 src/orage-window-next.c:911
+#: src/orage-window-next.c:895 src/orage-window-next.c:913
 msgid "Title"
 msgstr "Titlu"
 
@@ -495,7 +495,7 @@ msgid "Foreign file:"
 msgstr "Fișier extern:"
 
 #: src/interface.c:1484 src/orage-appointment-window.c:2404
-#: src/parameters.c:1387
+#: src/parameters.c:1392
 msgid "_Add"
 msgstr "_Adaugă"
 
@@ -544,84 +544,84 @@ msgstr ""
 "vyper <xvirusxx@gmail.com>, 2022\n"
 "Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2024, 2025, 2026"
 
-#: src/orage-application.c:168
+#: src/orage-application.c:169
 msgid "Released under the terms of the GNU General Public License."
 msgstr "Publicată în conformitate cu termenii Licenței Publice Generale GNU."
 
-#: src/orage-application.c:170
+#: src/orage-application.c:171
 #, c-format
 msgid "Compiled against GTK+-%d.%d.%d, using GTK+-%d.%d.%d."
 msgstr "Compilată cu GTK+-%d.%d.%d, utilizând GTK+-%d.%d.%d."
 
-#: src/orage-application.c:175
+#: src/orage-application.c:176
 #, c-format
 msgid "Compiled against libxfce4ui-%d.%d.%d, using libxfce4ui-%d.%d.%d."
 msgstr "Compilată cu libxfce4ui-%d.%d.%d, folosind libxfce4ui-%d.%d.%d."
 
-#: src/orage-application.c:180
+#: src/orage-application.c:181
 #, c-format
 msgid "Compiled against libical-%d.%d.%d."
 msgstr "Compilată cu libical-%d.%d.%d."
 
-#: src/orage-application.c:185
+#: src/orage-application.c:186
 #, c-format
 msgid "Compiled against libnotify-%d.%d.%d."
 msgstr "Compilată cu libnotify-%d.%d.%d."
 
-#: src/orage-application.c:188
+#: src/orage-application.c:189
 msgid "Not using libnotify."
 msgstr "Nu utilizează libnotify."
 
-#: src/orage-application.c:193
+#: src/orage-application.c:194
 msgid "Using automatic archiving."
 msgstr "Se utilizează arhivarea automată."
 
-#: src/orage-application.c:195
+#: src/orage-application.c:196
 msgid "Not using archiving."
 msgstr "Nu se utilizează arhivarea."
 
-#: src/orage-application.c:199
+#: src/orage-application.c:200
 #, c-format
 msgid "Please report bugs to <%s>."
 msgstr "Raportați problemele la <%s>."
 
-#: src/orage-application.c:780
+#: src/orage-application.c:783
 msgid "Open today's tasks"
 msgstr "Deschide sarcinile de azi"
 
-#: src/orage-application.c:789
+#: src/orage-application.c:792
 msgid "Add new appointment"
 msgstr "Adaugă o programare nouă"
 
-#: src/orage-application.c:798
+#: src/orage-application.c:801
 msgid "Show preferences form"
 msgstr "Afișează formularul de preferințe"
 
-#: src/orage-application.c:807
+#: src/orage-application.c:810
 msgid "Make Orage visible/unvisible"
 msgstr "Face Orage, vizibil/invizibil"
 
-#: src/orage-application.c:816
+#: src/orage-application.c:819
 msgid "Add a foreign file"
 msgstr "Adaugă un fișier extern"
 
-#: src/orage-application.c:825
+#: src/orage-application.c:828
 msgid "Remove a foreign file"
 msgstr "Elimină un fișier extern"
 
-#: src/orage-application.c:834
+#: src/orage-application.c:837
 msgid "Import appointments from file to Orage"
 msgstr "Importă programările din fișier în Orage"
 
-#: src/orage-application.c:843
+#: src/orage-application.c:846
 msgid "Export appointments from Orage to file"
 msgstr "Exportă programările din Orage în fișier"
 
-#: src/orage-application.c:852
+#: src/orage-application.c:855
 msgid "Select logging backend (glib|orage)"
 msgstr "Selectați sistemul de jurnalizare (glib|orage)"
 
-#: src/orage-application.c:861
+#: src/orage-application.c:864
 msgid "Show version of Orage"
 msgstr "Afișează versiunea de Orage"
 
@@ -630,12 +630,12 @@ msgstr "Afișează versiunea de Orage"
 #. end time
 #: src/orage-appointment-window.c:525 src/orage-appointment-window.c:565
 #: src/orage-appointment-window.c:3627 src/orage-window-classic.c:507
-#: src/orage-window-next.c:914
+#: src/orage-window-next.c:916
 msgid "End"
 msgstr "Sfârșit"
 
 #: src/orage-appointment-window.c:545 src/orage-window-classic.c:490
-#: src/orage-window-next.c:896
+#: src/orage-window-next.c:898
 msgid "Due"
 msgstr "Data limită"
 
@@ -775,31 +775,31 @@ msgstr "al patrulea"
 msgid "last"
 msgstr "ultimul"
 
-#: src/orage-appointment-window.c:3209 src/orage-month-view.c:284
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Monday"
 msgstr "Luni"
 
-#: src/orage-appointment-window.c:3209 src/orage-month-view.c:284
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Tuesday"
 msgstr "Marţi"
 
-#: src/orage-appointment-window.c:3209 src/orage-month-view.c:284
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Wednesday"
 msgstr "Miercuri"
 
-#: src/orage-appointment-window.c:3209 src/orage-month-view.c:284
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Thursday"
 msgstr "Joi"
 
-#: src/orage-appointment-window.c:3209 src/orage-month-view.c:284
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Friday"
 msgstr "Vineri"
 
-#: src/orage-appointment-window.c:3210 src/orage-month-view.c:285
+#: src/orage-appointment-window.c:3210 src/orage-month-view.c:340
 msgid "Saturday"
 msgstr "Sâmbătă"
 
-#: src/orage-appointment-window.c:3210 src/orage-month-view.c:285
+#: src/orage-appointment-window.c:3210 src/orage-month-view.c:340
 msgid "Sunday"
 msgstr "Duminică"
 
@@ -935,8 +935,8 @@ msgstr "Repetă până la"
 #. start time
 #: src/orage-appointment-window.c:3475 src/orage-appointment-window.c:3612
 #: src/orage-week-window.c:967 src/orage-window-classic.c:489
-#: src/orage-window-classic.c:506 src/orage-window-next.c:895
-#: src/orage-window-next.c:913
+#: src/orage-window-classic.c:506 src/orage-window-next.c:897
+#: src/orage-window-next.c:915
 msgid "Start"
 msgstr "Început"
 
@@ -1020,7 +1020,7 @@ msgstr ""
 
 #. location
 #: src/orage-appointment-window.c:3599 src/orage-window-classic.c:453
-#: src/orage-window-next.c:861 src/timezone_selection.c:230
+#: src/orage-window-next.c:863 src/timezone_selection.c:230
 #: src/timezone_selection.c:235
 msgid "Location"
 msgstr "Locație"
@@ -1058,7 +1058,7 @@ msgid "Availability"
 msgstr "Disponibilitate"
 
 #: src/orage-appointment-window.c:3683 src/orage-window-classic.c:491
-#: src/orage-window-next.c:897
+#: src/orage-window-next.c:899
 msgid "Done"
 msgstr "Finalizat"
 
@@ -1104,7 +1104,7 @@ msgstr ""
 
 #. note
 #: src/orage-appointment-window.c:3754 src/orage-window-classic.c:466
-#: src/orage-window-next.c:871
+#: src/orage-window-next.c:873
 msgid "Note"
 msgstr "Notă"
 
@@ -1423,12 +1423,12 @@ msgstr "_Renunță"
 #. * calendar month view page, in "month year" format (for example,
 #. * "January 2025"). To use the "year month" format (e.g., "2025 January"),
 #. * use "%Y %B" instead.
-#: src/orage-month-view.c:217
+#: src/orage-month-view.c:272
 msgid "%B %Y"
 msgstr "%B %Y"
 
 #. Setup title row.
-#: src/orage-month-view.c:485 src/orage-window-next.c:1119
+#: src/orage-month-view.c:541 src/orage-window-next.c:1121
 msgid "Week"
 msgstr "Săptămâna"
 
@@ -1460,7 +1460,7 @@ msgstr "Comanda pentru sincronizare."
 msgid "Synchronization period in minutes."
 msgstr "Perioada de sincronizare în minute."
 
-#: src/orage-sync-edit-dialog.c:166 src/parameters.c:1430 src/reminder.c:696
+#: src/orage-sync-edit-dialog.c:166 src/parameters.c:1435 src/reminder.c:696
 msgid "_Close"
 msgstr "În_chide"
 
@@ -1499,40 +1499,40 @@ msgstr "Numărul de zile de afișat"
 msgid "Orage - day view"
 msgstr "Orage - vizualizare zi"
 
-#: src/orage-window-classic.c:294 src/orage-window-next.c:135
+#: src/orage-window-classic.c:294 src/orage-window-next.c:134
 msgid "_Exchange data"
 msgstr "_Schimb de date"
 
 #. Edit menu
-#: src/orage-window-classic.c:304 src/orage-window-next.c:139
+#: src/orage-window-classic.c:304 src/orage-window-next.c:138
 msgid "_Edit"
 msgstr "_Editare"
 
-#: src/orage-window-classic.c:313 src/orage-window-next.c:143
+#: src/orage-window-classic.c:313 src/orage-window-next.c:142
 msgid "View selected _date"
 msgstr "Afișează _data selectată"
 
-#: src/orage-window-classic.c:316 src/orage-window-next.c:144
+#: src/orage-window-classic.c:316 src/orage-window-next.c:143
 msgid "View selected _week"
 msgstr "Aafișează _săptămâna selectată"
 
-#: src/orage-window-classic.c:321 src/orage-window-next.c:145
+#: src/orage-window-classic.c:321 src/orage-window-next.c:144
 msgid "Select _Today"
 msgstr "_Ziua de azi"
 
 #. Help menu
 #. the rest
-#: src/orage-window-classic.c:324 src/orage-window-next.c:147
-#: src/orage-window-next.c:148 src/parameters.c:1427
+#: src/orage-window-classic.c:324 src/orage-window-next.c:146
+#: src/orage-window-next.c:147 src/parameters.c:1432
 msgid "_Help"
 msgstr "_Ajutor"
 
-#: src/orage-window-classic.c:386 src/orage-window-next.c:790
+#: src/orage-window-classic.c:386 src/orage-window-next.c:792
 #: src/reminder.c:1028
 msgid "No title defined"
 msgstr "Niciun titlu definit"
 
-#: src/orage-window-classic.c:476 src/orage-window-next.c:879
+#: src/orage-window-classic.c:476 src/orage-window-next.c:881
 msgid "Never"
 msgstr "Niciodată"
 
@@ -1550,93 +1550,93 @@ msgstr "<b>Evenimente în %s:</b>"
 msgid "<b>Events for %s - %s:</b>"
 msgstr "<b>Evenimentepentrur %s - %s:</b>"
 
-#: src/orage-window-next.c:131
+#: src/orage-window-next.c:130
 msgid "Create a new appointment"
 msgstr "Creează o programare nouă"
 
-#: src/orage-window-next.c:133
+#: src/orage-window-next.c:132
 msgid "Reload external files"
 msgstr "Reîncarcă fișierele externe"
 
-#: src/orage-window-next.c:135
+#: src/orage-window-next.c:134
 msgid "Import/export data"
 msgstr "Importare/exportare de date"
 
-#: src/orage-window-next.c:136
+#: src/orage-window-next.c:135
 msgid "Close window"
 msgstr "Închide fereastra"
 
-#: src/orage-window-next.c:137
+#: src/orage-window-next.c:136
 msgid "_Quit"
 msgstr "_Ieșire"
 
-#: src/orage-window-next.c:137
+#: src/orage-window-next.c:136
 msgid "Quit program"
 msgstr "Părăsește programul"
 
-#: src/orage-window-next.c:140
+#: src/orage-window-next.c:139
 msgid "_Preferences"
 msgstr "_Preferințe"
 
-#: src/orage-window-next.c:140 plugin/org.xfce.orage-settings.desktop.in:4
+#: src/orage-window-next.c:139 plugin/org.xfce.orage-settings.desktop.in:4
 msgid "Orage preferences"
 msgstr "Preferințe Orage"
 
-#: src/orage-window-next.c:143
+#: src/orage-window-next.c:142
 msgid "View selected date"
 msgstr "Afișează data selectată"
 
-#: src/orage-window-next.c:145
+#: src/orage-window-next.c:144
 msgid "Go to today"
 msgstr "Du-te la data de azi"
 
-#: src/orage-window-next.c:148
+#: src/orage-window-next.c:147
 msgid "Display Orage user manual"
 msgstr "Afișează manualul de utilizare Orage"
 
-#: src/orage-window-next.c:149
+#: src/orage-window-next.c:148
 msgid "_About"
 msgstr "_Despre"
 
-#: src/orage-window-next.c:149
+#: src/orage-window-next.c:148
 msgid "Display information about Orage"
 msgstr "Afișează informații despre Orage"
 
-#: src/orage-window-next.c:376
+#: src/orage-window-next.c:375
 msgid "New event"
 msgstr "Eveniment nou"
 
-#: src/orage-window-next.c:454
+#: src/orage-window-next.c:450
 #, c-format
 msgid "Events for %s:"
 msgstr "Evenimente pentru %s:"
 
-#: src/orage-window-next.c:460
+#: src/orage-window-next.c:456
 #, c-format
 msgid "Events for %s - %s:"
 msgstr "Evenimente pentru %s - %s:"
 
-#: src/orage-window-next.c:663
+#: src/orage-window-next.c:665
 msgid "To do:"
 msgstr "De făcut:"
 
-#: src/orage-window-next.c:1083
+#: src/orage-window-next.c:1085
 msgid "Previous"
 msgstr "Precedentă"
 
-#: src/orage-window-next.c:1103
+#: src/orage-window-next.c:1105
 msgid "Next"
 msgstr "Următoarea"
 
-#: src/orage-window-next.c:1117
+#: src/orage-window-next.c:1119
 msgid "Day"
 msgstr "Ziua"
 
-#: src/orage-window-next.c:1122
+#: src/orage-window-next.c:1124
 msgid "Month"
 msgstr "Luna"
 
-#: src/orage-window-next.c:1125
+#: src/orage-window-next.c:1127
 msgid "Year"
 msgstr "Anul"
 
@@ -1684,135 +1684,141 @@ msgstr ""
 "Această comandă va fi executată în shell pentru a genera sunetele asociate "
 "alarmelor."
 
-#: src/parameters.c:804
+#: src/parameters.c:805
 msgid "Calendar window"
 msgstr "Fereastra calendarului"
 
-#: src/parameters.c:811
+#: src/parameters.c:812
 msgid "Calendar visual details"
 msgstr "Detalii vizuale ale calendarului"
 
-#: src/parameters.c:818
+#: src/parameters.c:819
 msgid "Use new user interface"
 msgstr "Utilizează noua interfață de utilizator"
 
-#: src/parameters.c:820
+#: src/parameters.c:821
 msgid "Enable the new interface layout (requires restart)."
 msgstr "Activează noul aspect al interfeței (este necesară repornirea)."
 
-#: src/parameters.c:825
+#: src/parameters.c:826
 msgid "Show borders"
 msgstr "Afișează marginile"
 
-#: src/parameters.c:834
+#: src/parameters.c:835
 msgid "Show menu"
 msgstr "Afișează meniul"
 
-#: src/parameters.c:839
+#: src/parameters.c:840
 msgid "Show day names"
 msgstr "Afișează numele zilelor"
 
-#: src/parameters.c:848
+#: src/parameters.c:849
 msgid "Show week numbers"
 msgstr "Afișează numărul săptămânii"
 
-#: src/parameters.c:853
+#: src/parameters.c:854
 msgid "Show month and year"
 msgstr "Afișează luna și anul"
 
-#: src/parameters.c:877
+#: src/parameters.c:878
 msgid "Calendar info boxes"
 msgstr "Rubrici cu informații despre calendar"
 
-#: src/parameters.c:884
+#: src/parameters.c:885
 msgid "Show todo list"
 msgstr "Afișează lista sarcinilor(lucruri de făcut)"
 
-#: src/parameters.c:891
+#: src/parameters.c:892
+msgid ""
+"Number of days to show in the event window. Set to 0 to disable the display,"
+" 1 to show only the selected day, or a higher value to include additional "
+"days."
+msgstr ""
+"Numărul de zile care vor fi afișate în fereastra evenimentului. Puneți 0 "
+"pentru a dezactiva afișarea, 1 pentru a afișa doar ziua selectată sau o "
+"valoare mai mare pentru a include zile suplimentare."
+
+#: src/parameters.c:896
 msgid "Number of days to show in event window"
 msgstr "Numărul de zile de afișat în fereastra evenimentului"
 
-#: src/parameters.c:899
-msgid "0 = do not show event list at all"
-msgstr "0 = nu afișează deloc lista de evenimente"
-
-#: src/parameters.c:913
+#: src/parameters.c:918
 msgid "Calendar visibility"
 msgstr "Vizibilitatea calendarului"
 
-#: src/parameters.c:919
+#: src/parameters.c:924
 msgid "Show on all desktops"
 msgstr "Afișează pe toate birourile"
 
-#: src/parameters.c:924
+#: src/parameters.c:929
 msgid "Keep on top"
 msgstr "Mereu deasupra"
 
-#: src/parameters.c:932
+#: src/parameters.c:937
 msgid "Show in taskbar"
 msgstr "Afișează în bara de activități"
 
-#: src/parameters.c:937
+#: src/parameters.c:942
 msgid "Show in pager"
 msgstr "Afișează în selectorul spațiilor de lucru"
 
-#: src/parameters.c:945
+#: src/parameters.c:950
 msgid "Show in systray"
 msgstr "Afițează în zona de notificare"
 
-#: src/parameters.c:973
+#: src/parameters.c:978
 msgid "Calendar start"
 msgstr "Vizibilitate la pornire"
 
-#: src/parameters.c:979
+#: src/parameters.c:984
 msgid "Show"
 msgstr "Vizibil"
 
-#: src/parameters.c:995
+#: src/parameters.c:1000
 msgid "Hide"
 msgstr "Ascuns"
 
-#: src/parameters.c:1012
+#: src/parameters.c:1017
 msgid "Minimized"
 msgstr "Minimizat"
 
-#: src/parameters.c:1038
+#: src/parameters.c:1043
 msgid "On calendar window open"
 msgstr "În fereastra de calendar deschisă"
 
-#: src/parameters.c:1044
+#: src/parameters.c:1049
 msgid "Select today's date"
 msgstr "Selectează data de azi"
 
-#: src/parameters.c:1061
+#: src/parameters.c:1066
 msgid "Select previously selected date"
 msgstr "Selectează data selectată anterior"
 
-#: src/parameters.c:1085
+#: src/parameters.c:1090
 msgid "Calendar day double click shows"
 msgstr "Dublul clic pe ziua din calendar afișează"
 
-#: src/parameters.c:1091
+#: src/parameters.c:1096
 msgid "Days view"
 msgstr "Vizualizarea zilelor"
 
-#: src/parameters.c:1107
+#: src/parameters.c:1112
 msgid "Event list"
 msgstr "Lista evenimentelor"
 
-#: src/parameters.c:1140
+#: src/parameters.c:1145
 msgid "Extra settings"
 msgstr "Opțiuni suplimentare"
 
-#: src/parameters.c:1147
+#: src/parameters.c:1152
 msgid "Event list window"
 msgstr "Fereastra listei de evenimente"
 
-#: src/parameters.c:1154
+#: src/parameters.c:1159
 msgid "Number of extra days to show in event list"
 msgstr "Numărul de zile suplimentare de afișat în lista de evenimente"
 
-#: src/parameters.c:1164
+#: src/parameters.c:1169
 msgid ""
 "This is just the default value, you can change it in the actual eventlist "
 "window."
@@ -1820,27 +1826,27 @@ msgstr ""
 "Aceasta este doar valoarea implicită, o puteți modifica în fereastra listei "
 "de evenimente."
 
-#: src/parameters.c:1172
+#: src/parameters.c:1177
 msgid "Show only first repeating event"
 msgstr "Afișează doar primul eveniment care se repetă"
 
-#: src/parameters.c:1189
+#: src/parameters.c:1194
 msgid "Day view window default first day"
 msgstr "Prima zi implicită din fereastra de vizualizare a zilei"
 
-#: src/parameters.c:1196
+#: src/parameters.c:1201
 msgid "First day of week"
 msgstr "Prima zi a săptămânii"
 
-#: src/parameters.c:1213
+#: src/parameters.c:1218
 msgid "Selected day"
 msgstr "Ziua selectată"
 
-#: src/parameters.c:1236 src/parameters.c:1243
+#: src/parameters.c:1241 src/parameters.c:1248
 msgid "Use wakeup timer"
 msgstr "Utilizează temporarizator de activare"
 
-#: src/parameters.c:1251
+#: src/parameters.c:1256
 msgid ""
 "Use this timer if Orage has problems waking up properly after suspend or "
 "hibernate. (For example tray icon not refreshed or alarms not firing.)"
@@ -1849,27 +1855,27 @@ msgstr ""
 "după suspendare sau hibernare. (De exemplu, pictograma zona de notificare nu"
 " este reîmprospătată sau alarmele nu se declanșează.)"
 
-#: src/parameters.c:1261
+#: src/parameters.c:1266
 msgid "Foreign file default visual alarm"
 msgstr "Alarmă vizuală implicită pentru fișier extern"
 
-#: src/parameters.c:1268
+#: src/parameters.c:1273
 msgid "Orage window"
 msgstr "Fereastra Orage"
 
-#: src/parameters.c:1285
+#: src/parameters.c:1290
 msgid "Notify notification"
 msgstr "Notificarea notificării"
 
-#: src/parameters.c:1308
+#: src/parameters.c:1313
 msgid "Always quit when asked to close"
 msgstr "Iese întotdeauna atunci când i se cere să închidă"
 
-#: src/parameters.c:1315
+#: src/parameters.c:1320
 msgid "Always quit"
 msgstr "Iese întotdeauna"
 
-#: src/parameters.c:1322
+#: src/parameters.c:1327
 msgid ""
 "By default Orage stays open in the background when asked to close. This "
 "option changes Orage to quit and never stay in background when it is asked "
@@ -1879,15 +1885,15 @@ msgstr ""
 "închidă. Această opțiune modifică Orage pentru a ieși și a nu rămâne "
 "niciodată în fundal atunci când i se cere să se închidă."
 
-#: src/parameters.c:1375
+#: src/parameters.c:1380
 msgid "Synchronization settings"
 msgstr "Opțiuni de sincronizare"
 
-#: src/parameters.c:1381
+#: src/parameters.c:1386
 msgid "Synchronization sources"
 msgstr "Surse de sincronizare"
 
-#: src/parameters.c:1407 org.xfce.orage.desktop.in:26
+#: src/parameters.c:1412 org.xfce.orage.desktop.in:26
 msgid "Orage Preferences"
 msgstr "Preferințe Orage"
 
@@ -4235,12 +4241,12 @@ msgid "Change mode"
 msgstr "Schimbare mod"
 
 #: src/timezone_selection.c:288 src/timezone_selection.c:297
-#: src/timezone_selection.c:308 src/timezone_selection.c:347
+#: src/timezone_selection.c:308 src/timezone_selection.c:346
 msgid "UTC"
 msgstr "UTC"
 
 #. NOTE: this exists only if ical timezones are being used
-#: src/timezone_selection.c:298 src/timezone_selection.c:352
+#: src/timezone_selection.c:298 src/timezone_selection.c:351
 msgid "floating"
 msgstr "flotant"
 
