@@ -1731,6 +1731,9 @@ msgid ""
 " 1 to show only the selected day, or a higher value to include additional "
 "days."
 msgstr ""
+"Počet dní ke zobrazení v okně událostí. Nastavením hodnoty 0 zobrazení "
+"zakážete. Hodnota 1 zobrazí pouze vybraný den, vyšší hodnoty zahrnou i další"
+" dny."
 
 #: src/parameters.c:896
 msgid "Number of days to show in event window"
