@@ -1727,6 +1727,9 @@ msgid ""
 " 1 to show only the selected day, or a higher value to include additional "
 "days."
 msgstr ""
+"Kiek dienų rodyti įvykių lange. Nustatykite į 0, kad išjungtumėte rodymą; 1,"
+" kad rodytumėte tik pasirinktą dieną, arba didesnę reikšmę, kad įtrauktumėte"
+" papildomas dienas."
 
 #: src/parameters.c:896
 msgid "Number of days to show in event window"
