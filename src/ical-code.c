@@ -1016,7 +1016,7 @@ static icalcomponent *appt_add_alarm_internal_base(xfical_appt *appt
         icalcomponent_add_property(ialarm
                 , icalproperty_vanew_trigger(trg
                         , icalparameter_new_related(ICAL_RELATED_END)
-                        , 0));
+                        , NULL));
     if (appt->alarm_persistent)
         icalcomponent_add_property(ialarm
                 , icalproperty_new_from_string("X-ORAGE-PERSISTENT-ALARM:YES"));
@@ -1158,11 +1158,6 @@ static void appt_add_recur_internal (const xfical_appt *appt,
             break;
         default:
             g_warning ("%s: Unsupported freq", G_STRFUNC);
-#if ICAL_CHECK_VERSION(4, 0, 0)
-            icalrecurrencetype_unref(rrule);
-#else
-            icalrecurrencetype_clear(&rrule);
-#endif
     }
     if (add_interval) { /* not default, need to insert it */
         recur_p += g_sprintf(recur_p, ";INTERVAL=%d", appt->interval);
@@ -1269,10 +1264,12 @@ static void appt_add_recur_internal (const xfical_appt *appt,
 
 #if ICAL_CHECK_VERSION(4, 0, 0)
     rrule = icalrecurrencetype_new_from_string(recur_str);
+    icalcomponent_add_property(icmp, icalproperty_new_rrule(rrule));
+    icalrecurrencetype_unref (rrule);
 #else
     rrule = icalrecurrencetype_from_string(recur_str);
-#endif
     icalcomponent_add_property(icmp, icalproperty_new_rrule(rrule));
+#endif
     if (appt->type == XFICAL_TYPE_TODO) {
         if (appt->recur_todo_base_start)
             icalcomponent_add_property(icmp
@@ -1311,7 +1308,7 @@ static void appt_add_starttime_internal (const xfical_appt *appt,
                 icalcomponent_add_property(icmp
                         , icalproperty_vanew_dtstart(wtime
                                 , icalparameter_new_tzid(appt->start_tz_loc)
-                                , 0));
+                                , NULL));
             }
         }
         else { /* floating time */
@@ -1366,12 +1363,12 @@ static void appt_add_endtime_internal (const xfical_appt *appt,
                     icalcomponent_add_property(icmp
                         , icalproperty_vanew_dtend(wtime
                                 , icalparameter_new_tzid(appt->end_tz_loc)
-                                , 0));
+                                , NULL));
                 else if (appt->type == XFICAL_TYPE_TODO)
                     icalcomponent_add_property(icmp
                         , icalproperty_vanew_due(wtime
                                 , icalparameter_new_tzid(appt->end_tz_loc)
-                                , 0));
+                                , NULL));
                 end_time_done = TRUE;
             }
         }
