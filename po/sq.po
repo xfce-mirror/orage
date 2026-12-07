@@ -1727,6 +1727,9 @@ msgid ""
 " 1 to show only the selected day, or a higher value to include additional "
 "days."
 msgstr ""
+"Numër ditësh për t’u shfaqur te dritarja e veprimtarive. Vëreni si 0 që të "
+"çaktivizohet shfaqja, 1 që të shfaqet vetëm dita e përzgjedhur, ose një "
+"vlerë më të madhe për të përfshirë ditë të tjera."
 
 #: src/parameters.c:896
 msgid "Number of days to show in event window"
