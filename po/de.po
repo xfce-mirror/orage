@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xfce-apps.orage\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-07-27 01:00+0200\n"
+"POT-Creation-Date: 2026-12-07 00:56+0100\n"
 "PO-Revision-Date: 2022-02-01 14:01+0000\n"
 "Last-Translator: Andreas Eitel <github-aneitel@online.de>, 2026\n"
 "Language-Team: German (https://app.transifex.com/xfce/teams/16840/de/)\n"
@@ -66,7 +66,7 @@ msgid "Yes, remove them"
 msgstr "Ja, entfernen"
 
 #: src/event-list.c:1077 src/orage-appointment-window.c:1744
-#: src/orage-appointment-window.c:1759 src/orage-month-view.c:175
+#: src/orage-appointment-window.c:1759 src/orage-month-view.c:181
 #: src/orage-week-window.c:565
 msgid "Pick the date"
 msgstr "Wählen Sie das Datum aus"
@@ -84,7 +84,7 @@ msgstr "Heute"
 #. File menu
 #: src/event-list.c:1134 src/interface.c:865
 #: src/orage-appointment-window.c:2877 src/orage-week-window.c:388
-#: src/orage-window-classic.c:281 src/orage-window-next.c:130
+#: src/orage-window-classic.c:281 src/orage-window-next.c:129
 msgid "_File"
 msgstr "_Datei"
 
@@ -95,7 +95,7 @@ msgstr "D_uplizieren"
 #. ********* View menu *********
 #. View menu
 #: src/event-list.c:1157 src/orage-week-window.c:398
-#: src/orage-window-classic.c:310 src/orage-window-next.c:142
+#: src/orage-window-classic.c:310 src/orage-window-next.c:141
 msgid "_View"
 msgstr "_Ansicht"
 
@@ -105,7 +105,7 @@ msgid "_Go"
 msgstr "_Gehe zu"
 
 #: src/event-list.c:1222 src/orage-week-window.c:485
-#: src/orage-window-next.c:131
+#: src/orage-window-next.c:130
 msgid "New"
 msgstr "Neu"
 
@@ -126,7 +126,7 @@ msgid "Forward"
 msgstr "Vor"
 
 #: src/event-list.c:1240 src/orage-week-window.c:503
-#: src/orage-window-next.c:133
+#: src/orage-window-next.c:132
 msgid "Refresh"
 msgstr "Auffrischen"
 
@@ -135,7 +135,7 @@ msgid "Find"
 msgstr "Finden"
 
 #: src/event-list.c:1247 src/interface.c:883 src/orage-week-window.c:508
-#: src/orage-window-next.c:136
+#: src/orage-window-next.c:135
 msgid "Close"
 msgstr "Schließen"
 
@@ -219,7 +219,7 @@ msgstr "Kennzeichen"
 #. title
 #: src/event-list.c:1472 src/orage-appointment-window.c:3593
 #: src/orage-window-classic.c:487 src/orage-window-classic.c:504
-#: src/orage-window-next.c:893 src/orage-window-next.c:911
+#: src/orage-window-next.c:895 src/orage-window-next.c:913
 msgid "Title"
 msgstr "Titel"
 
@@ -500,7 +500,7 @@ msgid "Foreign file:"
 msgstr "Fremddatei:"
 
 #: src/interface.c:1484 src/orage-appointment-window.c:2404
-#: src/parameters.c:1387
+#: src/parameters.c:1392
 msgid "_Add"
 msgstr "_Hinzufügen"
 
@@ -547,86 +547,86 @@ msgstr ""
 "Tobias Bannert\n"
 "Ingo Brückl"
 
-#: src/orage-application.c:168
+#: src/orage-application.c:169
 msgid "Released under the terms of the GNU General Public License."
 msgstr "Veröffentlicht unter den Bedingungen der GNU General Public License."
 
-#: src/orage-application.c:170
+#: src/orage-application.c:171
 #, c-format
 msgid "Compiled against GTK+-%d.%d.%d, using GTK+-%d.%d.%d."
 msgstr "Kompiliert gegen GTK+-%d.%d.%d, unter Verwendung von GTK+-%d.%d.%d."
 
-#: src/orage-application.c:175
+#: src/orage-application.c:176
 #, c-format
 msgid "Compiled against libxfce4ui-%d.%d.%d, using libxfce4ui-%d.%d.%d."
 msgstr ""
 "Kompiliert gegen libxfce4ui-%d.%d.%d, unter Verwendung von "
 "libxfce4ui-%d.%d.%d."
 
-#: src/orage-application.c:180
+#: src/orage-application.c:181
 #, c-format
 msgid "Compiled against libical-%d.%d.%d."
 msgstr "Kompiliert gegen libical-%d.%d.%d."
 
-#: src/orage-application.c:185
+#: src/orage-application.c:186
 #, c-format
 msgid "Compiled against libnotify-%d.%d.%d."
 msgstr "Kompiliert gegen libnotify-%d.%d.%d."
 
-#: src/orage-application.c:188
+#: src/orage-application.c:189
 msgid "Not using libnotify."
 msgstr "libnotify wird nicht verwendet."
 
-#: src/orage-application.c:193
+#: src/orage-application.c:194
 msgid "Using automatic archiving."
 msgstr "Verwendung der automatischen Archivierung."
 
-#: src/orage-application.c:195
+#: src/orage-application.c:196
 msgid "Not using archiving."
 msgstr "Keine Archivierung verwenden."
 
-#: src/orage-application.c:199
+#: src/orage-application.c:200
 #, c-format
 msgid "Please report bugs to <%s>."
 msgstr "Fehler bitte an »%s« melden."
 
-#: src/orage-application.c:780
+#: src/orage-application.c:783
 msgid "Open today's tasks"
 msgstr "Heutige Aufgaben öffnen"
 
-#: src/orage-application.c:789
+#: src/orage-application.c:792
 msgid "Add new appointment"
 msgstr "Neuen Termin hinzufügen"
 
-#: src/orage-application.c:798
+#: src/orage-application.c:801
 msgid "Show preferences form"
 msgstr "Einstellungsformular anzeigen"
 
-#: src/orage-application.c:807
+#: src/orage-application.c:810
 msgid "Make Orage visible/unvisible"
 msgstr "Orage sichtbar/unsichtbar machen"
 
-#: src/orage-application.c:816
+#: src/orage-application.c:819
 msgid "Add a foreign file"
 msgstr "Fremddatei hinzufügen"
 
-#: src/orage-application.c:825
+#: src/orage-application.c:828
 msgid "Remove a foreign file"
 msgstr "Fremddatei entfernen"
 
-#: src/orage-application.c:834
+#: src/orage-application.c:837
 msgid "Import appointments from file to Orage"
 msgstr "Termine aus einer Datei in Orage importieren"
 
-#: src/orage-application.c:843
+#: src/orage-application.c:846
 msgid "Export appointments from Orage to file"
 msgstr "Termine aus Orage in eine Datei exportieren"
 
-#: src/orage-application.c:852
+#: src/orage-application.c:855
 msgid "Select logging backend (glib|orage)"
 msgstr "Wählen Sie das Protokollierungs-Backend (glib|orage)"
 
-#: src/orage-application.c:861
+#: src/orage-application.c:864
 msgid "Show version of Orage"
 msgstr "Version von Orage anzeigen"
 
@@ -635,12 +635,12 @@ msgstr "Version von Orage anzeigen"
 #. end time
 #: src/orage-appointment-window.c:525 src/orage-appointment-window.c:565
 #: src/orage-appointment-window.c:3627 src/orage-window-classic.c:507
-#: src/orage-window-next.c:914
+#: src/orage-window-next.c:916
 msgid "End"
 msgstr "Ende"
 
 #: src/orage-appointment-window.c:545 src/orage-window-classic.c:490
-#: src/orage-window-next.c:896
+#: src/orage-window-next.c:898
 msgid "Due"
 msgstr "Fälligkeit"
 
@@ -781,31 +781,31 @@ msgstr "vierte"
 msgid "last"
 msgstr "letzte"
 
-#: src/orage-appointment-window.c:3209 src/orage-month-view.c:284
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Monday"
 msgstr "Montag"
 
-#: src/orage-appointment-window.c:3209 src/orage-month-view.c:284
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Tuesday"
 msgstr "Dienstag"
 
-#: src/orage-appointment-window.c:3209 src/orage-month-view.c:284
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Wednesday"
 msgstr "Mittwoch"
 
-#: src/orage-appointment-window.c:3209 src/orage-month-view.c:284
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Thursday"
 msgstr "Donnerstag"
 
-#: src/orage-appointment-window.c:3209 src/orage-month-view.c:284
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Friday"
 msgstr "Freitag"
 
-#: src/orage-appointment-window.c:3210 src/orage-month-view.c:285
+#: src/orage-appointment-window.c:3210 src/orage-month-view.c:340
 msgid "Saturday"
 msgstr "Samstag"
 
-#: src/orage-appointment-window.c:3210 src/orage-month-view.c:285
+#: src/orage-appointment-window.c:3210 src/orage-month-view.c:340
 msgid "Sunday"
 msgstr "Sonntag"
 
@@ -941,8 +941,8 @@ msgstr "Wiederholen bis "
 #. start time
 #: src/orage-appointment-window.c:3475 src/orage-appointment-window.c:3612
 #: src/orage-week-window.c:967 src/orage-window-classic.c:489
-#: src/orage-window-classic.c:506 src/orage-window-next.c:895
-#: src/orage-window-next.c:913
+#: src/orage-window-classic.c:506 src/orage-window-next.c:897
+#: src/orage-window-next.c:915
 msgid "Start"
 msgstr "Beginn"
 
@@ -1026,7 +1026,7 @@ msgstr ""
 
 #. location
 #: src/orage-appointment-window.c:3599 src/orage-window-classic.c:453
-#: src/orage-window-next.c:861 src/timezone_selection.c:230
+#: src/orage-window-next.c:863 src/timezone_selection.c:230
 #: src/timezone_selection.c:235
 msgid "Location"
 msgstr "Ort"
@@ -1064,7 +1064,7 @@ msgid "Availability"
 msgstr "Verfügbarkeit"
 
 #: src/orage-appointment-window.c:3683 src/orage-window-classic.c:491
-#: src/orage-window-next.c:897
+#: src/orage-window-next.c:899
 msgid "Done"
 msgstr "Fertig"
 
@@ -1110,7 +1110,7 @@ msgstr ""
 
 #. note
 #: src/orage-appointment-window.c:3754 src/orage-window-classic.c:466
-#: src/orage-window-next.c:871
+#: src/orage-window-next.c:873
 msgid "Note"
 msgstr "Bemerkung"
 
@@ -1434,12 +1434,12 @@ msgstr "_Abbruch"
 #. * calendar month view page, in "month year" format (for example,
 #. * "January 2025"). To use the "year month" format (e.g., "2025 January"),
 #. * use "%Y %B" instead.
-#: src/orage-month-view.c:217
+#: src/orage-month-view.c:272
 msgid "%B %Y"
 msgstr "%B %Y"
 
 #. Setup title row.
-#: src/orage-month-view.c:485 src/orage-window-next.c:1119
+#: src/orage-month-view.c:541 src/orage-window-next.c:1121
 msgid "Week"
 msgstr "Woche"
 
@@ -1471,7 +1471,7 @@ msgstr "Befehl zur Synchronisierung."
 msgid "Synchronization period in minutes."
 msgstr "Synchronisationszeitraum in Minuten."
 
-#: src/orage-sync-edit-dialog.c:166 src/parameters.c:1430 src/reminder.c:696
+#: src/orage-sync-edit-dialog.c:166 src/parameters.c:1435 src/reminder.c:696
 msgid "_Close"
 msgstr "S_chließen"
 
@@ -1510,40 +1510,40 @@ msgstr "Anzahl der anzuzeigenden Tage"
 msgid "Orage - day view"
 msgstr "Orage - Tagesansicht"
 
-#: src/orage-window-classic.c:294 src/orage-window-next.c:135
+#: src/orage-window-classic.c:294 src/orage-window-next.c:134
 msgid "_Exchange data"
 msgstr "_Tauschdaten"
 
 #. Edit menu
-#: src/orage-window-classic.c:304 src/orage-window-next.c:139
+#: src/orage-window-classic.c:304 src/orage-window-next.c:138
 msgid "_Edit"
 msgstr "_Bearbeiten"
 
-#: src/orage-window-classic.c:313 src/orage-window-next.c:143
+#: src/orage-window-classic.c:313 src/orage-window-next.c:142
 msgid "View selected _date"
 msgstr "Ausgewähltes _Datum anzeigen"
 
-#: src/orage-window-classic.c:316 src/orage-window-next.c:144
+#: src/orage-window-classic.c:316 src/orage-window-next.c:143
 msgid "View selected _week"
 msgstr "Ausgewählte _Woche anzeigen"
 
-#: src/orage-window-classic.c:321 src/orage-window-next.c:145
+#: src/orage-window-classic.c:321 src/orage-window-next.c:144
 msgid "Select _Today"
 msgstr "Heutiger _Tag"
 
 #. Help menu
 #. the rest
-#: src/orage-window-classic.c:324 src/orage-window-next.c:147
-#: src/orage-window-next.c:148 src/parameters.c:1427
+#: src/orage-window-classic.c:324 src/orage-window-next.c:146
+#: src/orage-window-next.c:147 src/parameters.c:1432
 msgid "_Help"
 msgstr "_Hilfe"
 
-#: src/orage-window-classic.c:386 src/orage-window-next.c:790
+#: src/orage-window-classic.c:386 src/orage-window-next.c:792
 #: src/reminder.c:1028
 msgid "No title defined"
 msgstr "Kein Titel definiert"
 
-#: src/orage-window-classic.c:476 src/orage-window-next.c:879
+#: src/orage-window-classic.c:476 src/orage-window-next.c:881
 msgid "Never"
 msgstr "Nie"
 
@@ -1561,93 +1561,93 @@ msgstr "<b>Ereignisse am %s:</b>"
 msgid "<b>Events for %s - %s:</b>"
 msgstr "<b>Ereignisse von %s bis %s:</b>"
 
-#: src/orage-window-next.c:131
+#: src/orage-window-next.c:130
 msgid "Create a new appointment"
 msgstr "Einen neuen Termin erstellen"
 
-#: src/orage-window-next.c:133
+#: src/orage-window-next.c:132
 msgid "Reload external files"
 msgstr "Externe Dateien neu laden"
 
-#: src/orage-window-next.c:135
+#: src/orage-window-next.c:134
 msgid "Import/export data"
 msgstr "Daten importieren/exportieren"
 
-#: src/orage-window-next.c:136
+#: src/orage-window-next.c:135
 msgid "Close window"
 msgstr "Fenster schließen"
 
-#: src/orage-window-next.c:137
+#: src/orage-window-next.c:136
 msgid "_Quit"
 msgstr "_Beenden"
 
-#: src/orage-window-next.c:137
+#: src/orage-window-next.c:136
 msgid "Quit program"
 msgstr "Programm beenden"
 
-#: src/orage-window-next.c:140
+#: src/orage-window-next.c:139
 msgid "_Preferences"
 msgstr "_Einstellungen"
 
-#: src/orage-window-next.c:140 plugin/org.xfce.orage-settings.desktop.in:4
+#: src/orage-window-next.c:139 plugin/org.xfce.orage-settings.desktop.in:4
 msgid "Orage preferences"
 msgstr "Einstellungen für Orage"
 
-#: src/orage-window-next.c:143
+#: src/orage-window-next.c:142
 msgid "View selected date"
 msgstr "Ausgewähltes Datum anzeigen"
 
-#: src/orage-window-next.c:145
+#: src/orage-window-next.c:144
 msgid "Go to today"
 msgstr "Zu heute gehen"
 
-#: src/orage-window-next.c:148
+#: src/orage-window-next.c:147
 msgid "Display Orage user manual"
 msgstr "Orage Benutzerhandbuch anzeigen"
 
-#: src/orage-window-next.c:149
+#: src/orage-window-next.c:148
 msgid "_About"
 msgstr "_Info"
 
-#: src/orage-window-next.c:149
+#: src/orage-window-next.c:148
 msgid "Display information about Orage"
 msgstr "Informationen über Orage anzeigen"
 
-#: src/orage-window-next.c:376
+#: src/orage-window-next.c:375
 msgid "New event"
 msgstr "Neues Ereignis"
 
-#: src/orage-window-next.c:454
+#: src/orage-window-next.c:450
 #, c-format
 msgid "Events for %s:"
 msgstr "Ereignisse für %s:"
 
-#: src/orage-window-next.c:460
+#: src/orage-window-next.c:456
 #, c-format
 msgid "Events for %s - %s:"
 msgstr "Ereignisse für %s - %s:"
 
-#: src/orage-window-next.c:663
+#: src/orage-window-next.c:665
 msgid "To do:"
 msgstr "Zu erledigen:"
 
-#: src/orage-window-next.c:1083
+#: src/orage-window-next.c:1085
 msgid "Previous"
 msgstr "Vorheriger Titel"
 
-#: src/orage-window-next.c:1103
+#: src/orage-window-next.c:1105
 msgid "Next"
 msgstr "Nächster Titel"
 
-#: src/orage-window-next.c:1117
+#: src/orage-window-next.c:1119
 msgid "Day"
 msgstr "Tag"
 
-#: src/orage-window-next.c:1122
+#: src/orage-window-next.c:1124
 msgid "Month"
 msgstr "Monat"
 
-#: src/orage-window-next.c:1125
+#: src/orage-window-next.c:1127
 msgid "Year"
 msgstr "Jahr"
 
@@ -1694,138 +1694,141 @@ msgid "This command is given to shell to make sound in alarms."
 msgstr ""
 "Dieser Befehl wird verwendet, um einen Klang bei Erinnerungen abzuspielen."
 
-#: src/parameters.c:804
+#: src/parameters.c:805
 msgid "Calendar window"
 msgstr "Kalenderfenster"
 
-#: src/parameters.c:811
+#: src/parameters.c:812
 msgid "Calendar visual details"
 msgstr "Aussehen des Kalenders"
 
-#: src/parameters.c:818
+#: src/parameters.c:819
 msgid "Use new user interface"
 msgstr "Neue Benutzeroberfläche verwenden"
 
-#: src/parameters.c:820
+#: src/parameters.c:821
 msgid "Enable the new interface layout (requires restart)."
 msgstr ""
 "Aktivieren Sie das neue Layout der Benutzeroberfläche (erfordert einen "
 "Neustart)."
 
-#: src/parameters.c:825
+#: src/parameters.c:826
 msgid "Show borders"
 msgstr "Rahmen anzeigen"
 
-#: src/parameters.c:834
+#: src/parameters.c:835
 msgid "Show menu"
 msgstr "Menü anzeigen"
 
-#: src/parameters.c:839
+#: src/parameters.c:840
 msgid "Show day names"
 msgstr "Wochentagnamen anzeigen"
 
-#: src/parameters.c:848
+#: src/parameters.c:849
 msgid "Show week numbers"
 msgstr "Wochenzahlen zeigen"
 
-#: src/parameters.c:853
+#: src/parameters.c:854
 msgid "Show month and year"
 msgstr "Monat und Jahr zeigen"
 
-#: src/parameters.c:877
+#: src/parameters.c:878
 msgid "Calendar info boxes"
 msgstr "Kalender-Infokästen"
 
-#: src/parameters.c:884
+#: src/parameters.c:885
 msgid "Show todo list"
 msgstr "Liste zu erledigender Aufgaben anzeigen"
 
-#: src/parameters.c:891
+#: src/parameters.c:892
+msgid ""
+"Number of days to show in the event window. Set to 0 to disable the display,"
+" 1 to show only the selected day, or a higher value to include additional "
+"days."
+msgstr ""
+
+#: src/parameters.c:896
 msgid "Number of days to show in event window"
 msgstr "Anzahl der Tage, die im Ereignisfenster angezeigt werden"
 
-#: src/parameters.c:899
-msgid "0 = do not show event list at all"
-msgstr "0 = keine Tage anzeigen"
-
-#: src/parameters.c:913
+#: src/parameters.c:918
 msgid "Calendar visibility"
 msgstr "Kalendersichtbarkeit"
 
-#: src/parameters.c:919
+#: src/parameters.c:924
 msgid "Show on all desktops"
 msgstr "Auf allen Arbeitsflächen zeigen"
 
-#: src/parameters.c:924
+#: src/parameters.c:929
 msgid "Keep on top"
 msgstr "Immer oberhalb"
 
-#: src/parameters.c:932
+#: src/parameters.c:937
 msgid "Show in taskbar"
 msgstr "In der Taskleiste zeigen"
 
-#: src/parameters.c:937
+#: src/parameters.c:942
 msgid "Show in pager"
 msgstr "In Arbeitsflächenübersicht zeigen"
 
-#: src/parameters.c:945
+#: src/parameters.c:950
 msgid "Show in systray"
 msgstr "In der Systemleiste zeigen"
 
-#: src/parameters.c:973
+#: src/parameters.c:978
 msgid "Calendar start"
 msgstr "Kalender beim Start..."
 
-#: src/parameters.c:979
+#: src/parameters.c:984
 msgid "Show"
 msgstr "Anzeigen"
 
-#: src/parameters.c:995
+#: src/parameters.c:1000
 msgid "Hide"
 msgstr "Verstecken"
 
-#: src/parameters.c:1012
+#: src/parameters.c:1017
 msgid "Minimized"
 msgstr "Minimiert"
 
-#: src/parameters.c:1038
+#: src/parameters.c:1043
 msgid "On calendar window open"
 msgstr "Bei Öffnen des Kalenderfensters"
 
-#: src/parameters.c:1044
+#: src/parameters.c:1049
 msgid "Select today's date"
 msgstr "Aktuelles Datum wählen"
 
-#: src/parameters.c:1061
+#: src/parameters.c:1066
 msgid "Select previously selected date"
 msgstr "Zuvor gewähltes Datum auswählen."
 
-#: src/parameters.c:1085
+#: src/parameters.c:1090
 msgid "Calendar day double click shows"
 msgstr "Doppelklick auf Kalendertag zeigt"
 
-#: src/parameters.c:1091
+#: src/parameters.c:1096
 msgid "Days view"
 msgstr "Tagesansicht"
 
-#: src/parameters.c:1107
+#: src/parameters.c:1112
 msgid "Event list"
 msgstr "Ereignisliste"
 
-#: src/parameters.c:1140
+#: src/parameters.c:1145
 msgid "Extra settings"
 msgstr "Spezialeinstellungen"
 
-#: src/parameters.c:1147
+#: src/parameters.c:1152
 msgid "Event list window"
 msgstr "Terminübersicht"
 
-#: src/parameters.c:1154
+#: src/parameters.c:1159
 msgid "Number of extra days to show in event list"
 msgstr ""
 "Anzahl zusätzlicher Tage, die in der Ereignisliste angezeigt werden sollen"
 
-#: src/parameters.c:1164
+#: src/parameters.c:1169
 msgid ""
 "This is just the default value, you can change it in the actual eventlist "
 "window."
@@ -1833,27 +1836,27 @@ msgstr ""
 "Dies ist der Standardwert, Sie können ihn im jeweiligen Ereignisfenster "
 "ändern."
 
-#: src/parameters.c:1172
+#: src/parameters.c:1177
 msgid "Show only first repeating event"
 msgstr "Nur erste Wiederholung eines Ereignisses anzeigen "
 
-#: src/parameters.c:1189
+#: src/parameters.c:1194
 msgid "Day view window default first day"
 msgstr "Erster Tag in Wochenansicht"
 
-#: src/parameters.c:1196
+#: src/parameters.c:1201
 msgid "First day of week"
 msgstr "Erster Tag der Woche"
 
-#: src/parameters.c:1213
+#: src/parameters.c:1218
 msgid "Selected day"
 msgstr "Ausgewählter Tag"
 
-#: src/parameters.c:1236 src/parameters.c:1243
+#: src/parameters.c:1241 src/parameters.c:1248
 msgid "Use wakeup timer"
 msgstr "Zeitschalter verwenden"
 
-#: src/parameters.c:1251
+#: src/parameters.c:1256
 msgid ""
 "Use this timer if Orage has problems waking up properly after suspend or "
 "hibernate. (For example tray icon not refreshed or alarms not firing.)"
@@ -1863,27 +1866,27 @@ msgstr ""
 "Taskleistensymbol nicht aktualisiert wird oder Benachrichtigungen nicht "
 "ausgelöst werden.)"
 
-#: src/parameters.c:1261
+#: src/parameters.c:1266
 msgid "Foreign file default visual alarm"
 msgstr "Visuelle Standarderinnerung für Fremddateien"
 
-#: src/parameters.c:1268
+#: src/parameters.c:1273
 msgid "Orage window"
 msgstr "Orage-Fenster"
 
-#: src/parameters.c:1285
+#: src/parameters.c:1290
 msgid "Notify notification"
 msgstr "Benachrichtigungsdienst"
 
-#: src/parameters.c:1308
+#: src/parameters.c:1313
 msgid "Always quit when asked to close"
 msgstr "Beim Schließen immer Beenden"
 
-#: src/parameters.c:1315
+#: src/parameters.c:1320
 msgid "Always quit"
 msgstr "Immer beenden"
 
-#: src/parameters.c:1322
+#: src/parameters.c:1327
 msgid ""
 "By default Orage stays open in the background when asked to close. This "
 "option changes Orage to quit and never stay in background when it is asked "
@@ -1893,15 +1896,15 @@ msgstr ""
 "wird. Diese Option bewirkt, dass Orage beendet wird und beim Schließen nie "
 "im Hintergrund aktiv bleibt."
 
-#: src/parameters.c:1375
+#: src/parameters.c:1380
 msgid "Synchronization settings"
 msgstr "Synchronisierungseinstellungen"
 
-#: src/parameters.c:1381
+#: src/parameters.c:1386
 msgid "Synchronization sources"
 msgstr "Synchronisierungsquellen"
 
-#: src/parameters.c:1407 org.xfce.orage.desktop.in:26
+#: src/parameters.c:1412 org.xfce.orage.desktop.in:26
 msgid "Orage Preferences"
 msgstr "Einstellungen für Orage"
 
@@ -4249,12 +4252,12 @@ msgid "Change mode"
 msgstr "Modus ändern"
 
 #: src/timezone_selection.c:288 src/timezone_selection.c:297
-#: src/timezone_selection.c:308 src/timezone_selection.c:347
+#: src/timezone_selection.c:308 src/timezone_selection.c:346
 msgid "UTC"
 msgstr "Universelle Zeitzone"
 
 #. NOTE: this exists only if ical timezones are being used
-#: src/timezone_selection.c:298 src/timezone_selection.c:352
+#: src/timezone_selection.c:298 src/timezone_selection.c:351
 msgid "floating"
 msgstr "gleitend"
 
