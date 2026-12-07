@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xfce-apps.orage\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-05-14 12:55+0200\n"
+"POT-Creation-Date: 2026-12-07 00:56+0100\n"
 "PO-Revision-Date: 2022-02-01 14:01+0000\n"
 "Last-Translator: Benedek Imre <nucleo@indamail.hu>, 2025\n"
 "Language-Team: Hungarian (https://app.transifex.com/xfce/teams/16840/hu/)\n"
@@ -63,7 +63,7 @@ msgid "Yes, remove them"
 msgstr "Igen, távolítsa el"
 
 #: src/event-list.c:1077 src/orage-appointment-window.c:1744
-#: src/orage-appointment-window.c:1759 src/orage-month-view.c:175
+#: src/orage-appointment-window.c:1759 src/orage-month-view.c:181
 #: src/orage-week-window.c:565
 msgid "Pick the date"
 msgstr "Válasszon dátumot"
@@ -81,7 +81,7 @@ msgstr "Ma"
 #. File menu
 #: src/event-list.c:1134 src/interface.c:865
 #: src/orage-appointment-window.c:2877 src/orage-week-window.c:388
-#: src/orage-window-classic.c:281 src/orage-window-next.c:130
+#: src/orage-window-classic.c:281 src/orage-window-next.c:129
 msgid "_File"
 msgstr "_Fájl"
 
@@ -92,7 +92,7 @@ msgstr "Kettő_zés"
 #. ********* View menu *********
 #. View menu
 #: src/event-list.c:1157 src/orage-week-window.c:398
-#: src/orage-window-classic.c:310 src/orage-window-next.c:142
+#: src/orage-window-classic.c:310 src/orage-window-next.c:141
 msgid "_View"
 msgstr "_Nézet"
 
@@ -102,7 +102,7 @@ msgid "_Go"
 msgstr "_Ugrás"
 
 #: src/event-list.c:1222 src/orage-week-window.c:485
-#: src/orage-window-next.c:131
+#: src/orage-window-next.c:130
 msgid "New"
 msgstr "Új"
 
@@ -123,7 +123,7 @@ msgid "Forward"
 msgstr "Előre"
 
 #: src/event-list.c:1240 src/orage-week-window.c:503
-#: src/orage-window-next.c:133
+#: src/orage-window-next.c:132
 msgid "Refresh"
 msgstr "Frissítés"
 
@@ -132,7 +132,7 @@ msgid "Find"
 msgstr "Keresés"
 
 #: src/event-list.c:1247 src/interface.c:883 src/orage-week-window.c:508
-#: src/orage-window-next.c:136
+#: src/orage-window-next.c:135
 msgid "Close"
 msgstr "Bezárás"
 
@@ -205,7 +205,7 @@ msgstr "Jelzők"
 #. title
 #: src/event-list.c:1472 src/orage-appointment-window.c:3593
 #: src/orage-window-classic.c:487 src/orage-window-classic.c:504
-#: src/orage-window-next.c:893 src/orage-window-next.c:911
+#: src/orage-window-next.c:895 src/orage-window-next.c:913
 msgid "Title"
 msgstr "Cím"
 
@@ -226,7 +226,7 @@ msgid ""
 "   E = event, T = todo, J = journal"
 msgstr ""
 
-#: src/ical-code.c:856
+#: src/ical-code.c:863
 msgid "Orage default alarm"
 msgstr "Orage alapértelmezett figyelmeztetés"
 
@@ -458,7 +458,7 @@ msgid "Foreign file:"
 msgstr "Külső fájlok:"
 
 #: src/interface.c:1484 src/orage-appointment-window.c:2404
-#: src/parameters.c:1387
+#: src/parameters.c:1392
 msgid "_Add"
 msgstr "Hozzá_adás"
 
@@ -498,79 +498,84 @@ msgstr ""
 msgid "translator-credits"
 msgstr "Kelemen Gábor <kelemeng at gnome dot hu>"
 
-#: src/orage-application.c:167
+#: src/orage-application.c:169
 msgid "Released under the terms of the GNU General Public License."
 msgstr ""
 
-#: src/orage-application.c:169
+#: src/orage-application.c:171
 #, c-format
 msgid "Compiled against GTK+-%d.%d.%d, using GTK+-%d.%d.%d."
 msgstr ""
 
-#: src/orage-application.c:174
+#: src/orage-application.c:176
 #, c-format
 msgid "Compiled against libxfce4ui-%d.%d.%d, using libxfce4ui-%d.%d.%d."
 msgstr ""
 
-#: src/orage-application.c:180
+#: src/orage-application.c:181
+#, c-format
+msgid "Compiled against libical-%d.%d.%d."
+msgstr ""
+
+#: src/orage-application.c:186
 #, c-format
 msgid "Compiled against libnotify-%d.%d.%d."
 msgstr ""
 
-#: src/orage-application.c:183
+#: src/orage-application.c:189
 msgid "Not using libnotify."
 msgstr ""
 
-#: src/orage-application.c:188
+#: src/orage-application.c:194
 msgid "Using automatic archiving."
 msgstr ""
 
-#: src/orage-application.c:190
+#: src/orage-application.c:196
 msgid "Not using archiving."
 msgstr ""
 
-#: src/orage-application.c:194
+#: src/orage-application.c:200
 #, c-format
 msgid "Please report bugs to <%s>."
 msgstr "A hibákat itt jelentse: <%s>."
 
-#: src/orage-application.c:775
+#: src/orage-application.c:783
 msgid "Open today's tasks"
 msgstr ""
 
-#: src/orage-application.c:784
+#: src/orage-application.c:792
 msgid "Add new appointment"
 msgstr ""
 
-#: src/orage-application.c:793
+#: src/orage-application.c:801
 msgid "Show preferences form"
 msgstr ""
 
-#: src/orage-application.c:802
+#: src/orage-application.c:810
 msgid "Make Orage visible/unvisible"
 msgstr ""
 
-#: src/orage-application.c:811
+#: src/orage-application.c:819
 msgid "Add a foreign file"
 msgstr ""
 
-#: src/orage-application.c:820
+#: src/orage-application.c:828
 msgid "Remove a foreign file"
 msgstr ""
 
-#: src/orage-application.c:829
+#: src/orage-application.c:837
 msgid "Import appointments from file to Orage"
 msgstr ""
 
-#: src/orage-application.c:838
+#: src/orage-application.c:846
 msgid "Export appointments from Orage to file"
 msgstr ""
 
-#: src/orage-application.c:847
+#: src/orage-application.c:855
 msgid "Select logging backend (glib|orage)"
 msgstr ""
 
-#: src/orage-application.c:856
+#: src/orage-application.c:864
 msgid "Show version of Orage"
 msgstr ""
 
@@ -579,12 +584,12 @@ msgstr ""
 #. end time
 #: src/orage-appointment-window.c:525 src/orage-appointment-window.c:565
 #: src/orage-appointment-window.c:3627 src/orage-window-classic.c:507
-#: src/orage-window-next.c:914
+#: src/orage-window-next.c:916
 msgid "End"
 msgstr "Befejezés"
 
 #: src/orage-appointment-window.c:545 src/orage-window-classic.c:490
-#: src/orage-window-next.c:896
+#: src/orage-window-next.c:898
 msgid "Due"
 msgstr "Esedékes"
 
@@ -724,31 +729,31 @@ msgstr ""
 msgid "last"
 msgstr ""
 
-#: src/orage-appointment-window.c:3209 src/orage-month-view.c:284
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Monday"
 msgstr ""
 
-#: src/orage-appointment-window.c:3209 src/orage-month-view.c:284
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Tuesday"
 msgstr ""
 
-#: src/orage-appointment-window.c:3209 src/orage-month-view.c:284
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Wednesday"
 msgstr ""
 
-#: src/orage-appointment-window.c:3209 src/orage-month-view.c:284
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Thursday"
 msgstr ""
 
-#: src/orage-appointment-window.c:3209 src/orage-month-view.c:284
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Friday"
 msgstr ""
 
-#: src/orage-appointment-window.c:3210 src/orage-month-view.c:285
+#: src/orage-appointment-window.c:3210 src/orage-month-view.c:340
 msgid "Saturday"
 msgstr ""
 
-#: src/orage-appointment-window.c:3210 src/orage-month-view.c:285
+#: src/orage-appointment-window.c:3210 src/orage-month-view.c:340
 msgid "Sunday"
 msgstr ""
 
@@ -884,8 +889,8 @@ msgstr ""
 #. start time
 #: src/orage-appointment-window.c:3475 src/orage-appointment-window.c:3612
 #: src/orage-week-window.c:967 src/orage-window-classic.c:489
-#: src/orage-window-classic.c:506 src/orage-window-next.c:895
-#: src/orage-window-next.c:913
+#: src/orage-window-classic.c:506 src/orage-window-next.c:897
+#: src/orage-window-next.c:915
 msgid "Start"
 msgstr "Kezdés"
 
@@ -957,7 +962,7 @@ msgstr ""
 
 #. location
 #: src/orage-appointment-window.c:3599 src/orage-window-classic.c:453
-#: src/orage-window-next.c:861 src/timezone_selection.c:230
+#: src/orage-window-next.c:863 src/timezone_selection.c:230
 #: src/timezone_selection.c:235
 msgid "Location"
 msgstr "Hely"
@@ -995,7 +1000,7 @@ msgid "Availability"
 msgstr "Elérhetőség"
 
 #: src/orage-appointment-window.c:3683 src/orage-window-classic.c:491
-#: src/orage-window-next.c:897
+#: src/orage-window-next.c:899
 msgid "Done"
 msgstr "Kész"
 
@@ -1036,7 +1041,7 @@ msgstr ""
 
 #. note
 #: src/orage-appointment-window.c:3754 src/orage-window-classic.c:466
-#: src/orage-window-next.c:871
+#: src/orage-window-next.c:873
 msgid "Note"
 msgstr "Megjegyzés"
 
@@ -1324,12 +1329,12 @@ msgstr "_Mégse"
 #. * calendar month view page, in "month year" format (for example,
 #. * "January 2025"). To use the "year month" format (e.g., "2025 January"),
 #. * use "%Y %B" instead.
-#: src/orage-month-view.c:217
+#: src/orage-month-view.c:272
 msgid "%B %Y"
 msgstr ""
 
 #. Setup title row.
-#: src/orage-month-view.c:485 src/orage-window-next.c:1119
+#: src/orage-month-view.c:541 src/orage-window-next.c:1121
 msgid "Week"
 msgstr ""
 
@@ -1361,7 +1366,7 @@ msgstr ""
 msgid "Synchronization period in minutes."
 msgstr ""
 
-#: src/orage-sync-edit-dialog.c:166 src/parameters.c:1430 src/reminder.c:696
+#: src/orage-sync-edit-dialog.c:166 src/parameters.c:1435 src/reminder.c:696
 msgid "_Close"
 msgstr "_Bezárás"
 
@@ -1400,40 +1405,40 @@ msgstr ""
 msgid "Orage - day view"
 msgstr "Orage – napi nézet"
 
-#: src/orage-window-classic.c:294 src/orage-window-next.c:135
+#: src/orage-window-classic.c:294 src/orage-window-next.c:134
 msgid "_Exchange data"
 msgstr "A_datcsere"
 
 #. Edit menu
-#: src/orage-window-classic.c:304 src/orage-window-next.c:139
+#: src/orage-window-classic.c:304 src/orage-window-next.c:138
 msgid "_Edit"
 msgstr "S_zerkesztés"
 
-#: src/orage-window-classic.c:313 src/orage-window-next.c:143
+#: src/orage-window-classic.c:313 src/orage-window-next.c:142
 msgid "View selected _date"
 msgstr "Kijelölt _dátum megjelenítése"
 
-#: src/orage-window-classic.c:316 src/orage-window-next.c:144
+#: src/orage-window-classic.c:316 src/orage-window-next.c:143
 msgid "View selected _week"
 msgstr "Kijelölt _hét megjelenítése"
 
-#: src/orage-window-classic.c:321 src/orage-window-next.c:145
+#: src/orage-window-classic.c:321 src/orage-window-next.c:144
 msgid "Select _Today"
 msgstr "_Mai nap kijelölése"
 
 #. Help menu
 #. the rest
-#: src/orage-window-classic.c:324 src/orage-window-next.c:147
-#: src/orage-window-next.c:148 src/parameters.c:1427
+#: src/orage-window-classic.c:324 src/orage-window-next.c:146
+#: src/orage-window-next.c:147 src/parameters.c:1432
 msgid "_Help"
 msgstr "_Súgó"
 
-#: src/orage-window-classic.c:386 src/orage-window-next.c:790
+#: src/orage-window-classic.c:386 src/orage-window-next.c:792
 #: src/reminder.c:1028
 msgid "No title defined"
 msgstr "Nincs cím megadva"
 
-#: src/orage-window-classic.c:476 src/orage-window-next.c:879
+#: src/orage-window-classic.c:476 src/orage-window-next.c:881
 msgid "Never"
 msgstr "Soha"
 
@@ -1451,93 +1456,93 @@ msgstr "<b>%s eseményei:</b>"
 msgid "<b>Events for %s - %s:</b>"
 msgstr "<b>%s eseményei – %s:</b>"
 
-#: src/orage-window-next.c:131
+#: src/orage-window-next.c:130
 msgid "Create a new appointment"
 msgstr ""
 
-#: src/orage-window-next.c:133
+#: src/orage-window-next.c:132
 msgid "Reload external files"
 msgstr ""
 
-#: src/orage-window-next.c:135
+#: src/orage-window-next.c:134
 msgid "Import/export data"
 msgstr ""
 
-#: src/orage-window-next.c:136
+#: src/orage-window-next.c:135
 msgid "Close window"
 msgstr ""
 
-#: src/orage-window-next.c:137
+#: src/orage-window-next.c:136
 msgid "_Quit"
 msgstr "_Kilépés"
 
-#: src/orage-window-next.c:137
+#: src/orage-window-next.c:136
 msgid "Quit program"
 msgstr ""
 
-#: src/orage-window-next.c:140
+#: src/orage-window-next.c:139
 msgid "_Preferences"
 msgstr "_Beállítások"
 
-#: src/orage-window-next.c:140 plugin/org.xfce.orage-settings.desktop.in:4
+#: src/orage-window-next.c:139 plugin/org.xfce.orage-settings.desktop.in:4
 msgid "Orage preferences"
 msgstr "Orage beállításai"
 
-#: src/orage-window-next.c:143
+#: src/orage-window-next.c:142
 msgid "View selected date"
 msgstr ""
 
-#: src/orage-window-next.c:145
+#: src/orage-window-next.c:144
 msgid "Go to today"
 msgstr ""
 
-#: src/orage-window-next.c:148
+#: src/orage-window-next.c:147
 msgid "Display Orage user manual"
 msgstr ""
 
-#: src/orage-window-next.c:149
+#: src/orage-window-next.c:148
 msgid "_About"
 msgstr "_Névjegy"
 
-#: src/orage-window-next.c:149
+#: src/orage-window-next.c:148
 msgid "Display information about Orage"
 msgstr ""
 
-#: src/orage-window-next.c:376
+#: src/orage-window-next.c:375
 msgid "New event"
 msgstr ""
 
-#: src/orage-window-next.c:454
+#: src/orage-window-next.c:450
 #, c-format
 msgid "Events for %s:"
 msgstr ""
 
-#: src/orage-window-next.c:460
+#: src/orage-window-next.c:456
 #, c-format
 msgid "Events for %s - %s:"
 msgstr ""
 
-#: src/orage-window-next.c:663
+#: src/orage-window-next.c:665
 msgid "To do:"
 msgstr ""
 
-#: src/orage-window-next.c:1083
+#: src/orage-window-next.c:1085
 msgid "Previous"
 msgstr "Előző"
 
-#: src/orage-window-next.c:1103
+#: src/orage-window-next.c:1105
 msgid "Next"
 msgstr "Következő"
 
-#: src/orage-window-next.c:1117
+#: src/orage-window-next.c:1119
 msgid "Day"
 msgstr ""
 
-#: src/orage-window-next.c:1122
+#: src/orage-window-next.c:1124
 msgid "Month"
 msgstr ""
 
-#: src/orage-window-next.c:1125
+#: src/orage-window-next.c:1127
 msgid "Year"
 msgstr ""
 
@@ -1583,162 +1588,165 @@ msgid "This command is given to shell to make sound in alarms."
 msgstr ""
 "Ezen parancs futtatása a figyelmeztetések hangjának megszólaltatásához."
 
-#: src/parameters.c:804
+#: src/parameters.c:805
 msgid "Calendar window"
 msgstr "Naptár ablak"
 
-#: src/parameters.c:811
+#: src/parameters.c:812
 msgid "Calendar visual details"
 msgstr "Naptár vizuális részletek"
 
-#: src/parameters.c:818
+#: src/parameters.c:819
 msgid "Use new user interface"
 msgstr ""
 
-#: src/parameters.c:820
+#: src/parameters.c:821
 msgid "Enable the new interface layout (requires restart)."
 msgstr ""
 
-#: src/parameters.c:825
+#: src/parameters.c:826
 msgid "Show borders"
 msgstr "Szegélyek megjelenítése"
 
-#: src/parameters.c:834
+#: src/parameters.c:835
 msgid "Show menu"
 msgstr "Menü megjelenítése"
 
-#: src/parameters.c:839
+#: src/parameters.c:840
 msgid "Show day names"
 msgstr "Napnevek megjelenítése"
 
-#: src/parameters.c:848
+#: src/parameters.c:849
 msgid "Show week numbers"
 msgstr "Hétszámok megjelenítése"
 
-#: src/parameters.c:853
+#: src/parameters.c:854
 msgid "Show month and year"
 msgstr "Hónap és év megjelenítése"
 
-#: src/parameters.c:877
+#: src/parameters.c:878
 msgid "Calendar info boxes"
 msgstr "Naptár információs dobozok"
 
-#: src/parameters.c:884
+#: src/parameters.c:885
 msgid "Show todo list"
 msgstr "Teendőlista megjelenítése"
 
-#: src/parameters.c:891
+#: src/parameters.c:892
+msgid ""
+"Number of days to show in the event window. Set to 0 to disable the display,"
+" 1 to show only the selected day, or a higher value to include additional "
+"days."
+msgstr ""
+
+#: src/parameters.c:896
 msgid "Number of days to show in event window"
 msgstr "Az eseményablakban megjelenítendő napok száma"
 
-#: src/parameters.c:899
-msgid "0 = do not show event list at all"
-msgstr "0 = ne jelenjen meg az eseménylista"
-
-#: src/parameters.c:913
+#: src/parameters.c:918
 msgid "Calendar visibility"
 msgstr "Naptár láthatóság"
 
-#: src/parameters.c:919
+#: src/parameters.c:924
 msgid "Show on all desktops"
 msgstr "Megjelenítés minden asztalon"
 
-#: src/parameters.c:924
+#: src/parameters.c:929
 msgid "Keep on top"
 msgstr "Mindig felül tartás"
 
-#: src/parameters.c:932
+#: src/parameters.c:937
 msgid "Show in taskbar"
 msgstr "Megjelenítés a feladatsávon"
 
-#: src/parameters.c:937
+#: src/parameters.c:942
 msgid "Show in pager"
 msgstr "Megjelenítés a lapozóban"
 
-#: src/parameters.c:945
+#: src/parameters.c:950
 msgid "Show in systray"
 msgstr "Megjelenítés az értesítési területen"
 
-#: src/parameters.c:973
+#: src/parameters.c:978
 msgid "Calendar start"
 msgstr "Naptár indítása"
 
-#: src/parameters.c:979
+#: src/parameters.c:984
 msgid "Show"
 msgstr "Megjelenítés"
 
-#: src/parameters.c:995
+#: src/parameters.c:1000
 msgid "Hide"
 msgstr "Elrejtés"
 
-#: src/parameters.c:1012
+#: src/parameters.c:1017
 msgid "Minimized"
 msgstr "Minimalizálás"
 
-#: src/parameters.c:1038
+#: src/parameters.c:1043
 msgid "On calendar window open"
 msgstr "Naptár főablakának megnyitásakor"
 
-#: src/parameters.c:1044
+#: src/parameters.c:1049
 msgid "Select today's date"
 msgstr "Mai dátum kiválasztása"
 
-#: src/parameters.c:1061
+#: src/parameters.c:1066
 msgid "Select previously selected date"
 msgstr "Előzőleg kiválasztott dátum kiválasztása"
 
-#: src/parameters.c:1085
+#: src/parameters.c:1090
 msgid "Calendar day double click shows"
 msgstr "A naptári napra dupla kattintáskor megjelenik"
 
-#: src/parameters.c:1091
+#: src/parameters.c:1096
 msgid "Days view"
 msgstr "Napi nézet"
 
-#: src/parameters.c:1107
+#: src/parameters.c:1112
 msgid "Event list"
 msgstr "Eseménylista"
 
-#: src/parameters.c:1140
+#: src/parameters.c:1145
 msgid "Extra settings"
 msgstr "További beállítások"
 
-#: src/parameters.c:1147
+#: src/parameters.c:1152
 msgid "Event list window"
 msgstr "Eseménylista ablak"
 
-#: src/parameters.c:1154
+#: src/parameters.c:1159
 msgid "Number of extra days to show in event list"
 msgstr "Az eseménylistában megjelenítendő további napok száma"
 
-#: src/parameters.c:1164
+#: src/parameters.c:1169
 msgid ""
 "This is just the default value, you can change it in the actual eventlist "
 "window."
 msgstr ""
 "Ez csak az alapértelmezett érték, az eseménylista ablakban módosítható."
 
-#: src/parameters.c:1172
+#: src/parameters.c:1177
 msgid "Show only first repeating event"
 msgstr "Csak az első ismétlődő esemény megjelenítése"
 
-#: src/parameters.c:1189
+#: src/parameters.c:1194
 msgid "Day view window default first day"
 msgstr "Napi nézet ablak alapértelmezett első napja"
 
-#: src/parameters.c:1196
+#: src/parameters.c:1201
 msgid "First day of week"
 msgstr "Hét első napja"
 
-#: src/parameters.c:1213
+#: src/parameters.c:1218
 msgid "Selected day"
 msgstr "Kiválasztott nap"
 
-#: src/parameters.c:1236 src/parameters.c:1243
+#: src/parameters.c:1241 src/parameters.c:1248
 msgid "Use wakeup timer"
 msgstr "Ébredési időzítő használata"
 
-#: src/parameters.c:1251
+#: src/parameters.c:1256
 msgid ""
 "Use this timer if Orage has problems waking up properly after suspend or "
 "hibernate. (For example tray icon not refreshed or alarms not firing.)"
@@ -1747,27 +1755,27 @@ msgstr ""
 "felfüggesztés vagy hibernálás után. (Például a tálcaikon nem frissül, vagy "
 "az értesítések nem jelennek meg időben.)"
 
-#: src/parameters.c:1261
+#: src/parameters.c:1266
 msgid "Foreign file default visual alarm"
 msgstr "Külső fájl alapértelmezett vizuális riasztása"
 
-#: src/parameters.c:1268
+#: src/parameters.c:1273
 msgid "Orage window"
 msgstr "Orage ablak"
 
-#: src/parameters.c:1285
+#: src/parameters.c:1290
 msgid "Notify notification"
 msgstr "Értesítési üzenet"
 
-#: src/parameters.c:1308
+#: src/parameters.c:1313
 msgid "Always quit when asked to close"
 msgstr "Bezáráskor mindig lépjen ki"
 
-#: src/parameters.c:1315
+#: src/parameters.c:1320
 msgid "Always quit"
 msgstr "Mindig lépjen ki"
 
-#: src/parameters.c:1322
+#: src/parameters.c:1327
 msgid ""
 "By default Orage stays open in the background when asked to close. This "
 "option changes Orage to quit and never stay in background when it is asked "
@@ -1777,15 +1785,15 @@ msgstr ""
 "beállítja, hogy az Orage ténylegesen lépjen ki, és sose maradjon a háttérben"
 " ha bezárja."
 
-#: src/parameters.c:1375
+#: src/parameters.c:1380
 msgid "Synchronization settings"
 msgstr ""
 
-#: src/parameters.c:1381
+#: src/parameters.c:1386
 msgid "Synchronization sources"
 msgstr ""
 
-#: src/parameters.c:1407 org.xfce.orage.desktop.in:26
+#: src/parameters.c:1412 org.xfce.orage.desktop.in:26
 msgid "Orage Preferences"
 msgstr "Orage beállításai"
 
@@ -4133,12 +4141,12 @@ msgid "Change mode"
 msgstr "Módváltoztatás"
 
 #: src/timezone_selection.c:288 src/timezone_selection.c:297
-#: src/timezone_selection.c:308 src/timezone_selection.c:347
+#: src/timezone_selection.c:308 src/timezone_selection.c:346
 msgid "UTC"
 msgstr "UTC"
 
 #. NOTE: this exists only if ical timezones are being used
-#: src/timezone_selection.c:298 src/timezone_selection.c:352
+#: src/timezone_selection.c:298 src/timezone_selection.c:351
 msgid "floating"
 msgstr "Lebegő"
 
