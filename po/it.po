@@ -1742,6 +1742,9 @@ msgid ""
 " 1 to show only the selected day, or a higher value to include additional "
 "days."
 msgstr ""
+"Numero di giorni da mostrare nella finestra degli eventi. Imposta 0 per "
+"disattivare la visualizzazione, 1 per mostrare solo il giorno selezionato, "
+"oppure un valore più alto per includere giorni aggiuntivi."
 
 #: src/parameters.c:896
 msgid "Number of days to show in event window"
