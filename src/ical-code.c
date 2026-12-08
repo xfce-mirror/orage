@@ -554,6 +554,19 @@ xfical_period ic_get_period(icalcomponent *c, gboolean local)
             per.etime = convert_to_local_timezone(per.etime, p);
         else
             per.etime = ic_convert_to_timezone(per.etime, p);
+#if ICAL_CHECK_VERSION(4, 0, 0)
+        per.duration = icalduration_from_times(per.etime, per.stime);
+        if (icaltime_is_date(per.stime)
+            && icaldurationtype_as_utc_seconds(per.duration) != 0) {
+        /* need to subtract 1 day.
+         * read explanation from appt_add_internal: appt->endtime processing */
+            duration_tmp = icaldurationtype_from_seconds(60*60*24);
+            dur_int = icaldurationtype_as_utc_seconds(per.duration);
+            dur_int -= icaldurationtype_as_utc_seconds(duration_tmp);
+            per.duration = icaldurationtype_from_seconds(dur_int);
+            per.etime = icalduration_extend(per.stime, per.duration);
+        }
+#else
         per.duration = icaltime_subtract(per.etime, per.stime);
         if (icaltime_is_date(per.stime) 
             && icaldurationtype_as_int(per.duration) != 0) {
@@ -566,12 +579,17 @@ xfical_period ic_get_period(icalcomponent *c, gboolean local)
             per.etime = icaltime_add(per.stime, per.duration);
         }
 
+#endif
     }
     else {
         p = icalcomponent_get_first_property(c, ICAL_DURATION_PROPERTY);
         if (p != NULL) {
             per.duration = icalproperty_get_duration(p);
+#if ICAL_CHECK_VERSION(4, 0, 0)
+            per.etime = icalduration_extend(per.stime, per.duration);
+#else
             per.etime = icaltime_add(per.stime, per.duration);
+#endif
         }
         else {
             per.etime = per.stime;
@@ -717,8 +735,13 @@ gint xfical_compare_times (xfical_appt *appt)
 
     if (appt->use_duration) {
         stime = icaltimetype_from_gdatetime (appt->starttime, appt->allDay);
+#if ICAL_CHECK_VERSION(4, 0, 0)
+        duration = icaldurationtype_from_seconds(appt->duration);
+        etime = icalduration_extend(stime, duration);
+#else
         duration = icaldurationtype_from_int(appt->duration);
         etime = icaltime_add(stime, duration);
+#endif
         text  = icaltime_as_ical_string(etime);
         orage_gdatetime_unref (appt->endtime);
         appt->endtime = orage_icaltime_to_gdatetime (text);
@@ -739,8 +762,13 @@ gint xfical_compare_times (xfical_appt *appt)
         etime = convert_to_zone (etime, appt->end_tz_loc);
         etime = icaltime_convert_to_zone (etime, local_icaltimezone);
 
+#if ICAL_CHECK_VERSION(4, 0, 0)
+        duration = icalduration_from_times (etime, stime);
+        appt->duration = icaldurationtype_as_utc_seconds (duration);
+#else
         duration = icaltime_subtract (etime, stime);
         appt->duration = icaldurationtype_as_int (duration);
+#endif
         return icaltime_compare (stime, etime);
     }
 }
@@ -905,7 +933,11 @@ static void appt_add_alarm_internal_audio(xfical_appt *appt
                 , icalproperty_new_repeat(appt->soundrepeat_cnt));
         icalcomponent_add_property(ialarm
                 , icalproperty_new_duration(
+#if ICAL_CHECK_VERSION(4, 0, 0)
+                        icaldurationtype_from_seconds(appt->soundrepeat_len)));
+#else
                         icaldurationtype_from_int(appt->soundrepeat_len)));
+#endif
     }
     icalattach_unref(attach);
 }
@@ -984,7 +1016,7 @@ static icalcomponent *appt_add_alarm_internal_base(xfical_appt *appt
         icalcomponent_add_property(ialarm
                 , icalproperty_vanew_trigger(trg
                         , icalparameter_new_related(ICAL_RELATED_END)
-                        , 0));
+                        , NULL));
     if (appt->alarm_persistent)
         icalcomponent_add_property(ialarm
                 , icalproperty_new_from_string("X-ORAGE-PERSISTENT-ALARM:YES"));
@@ -1004,10 +1036,17 @@ static void appt_add_alarm_internal(xfical_appt *appt, icalcomponent *ievent)
        they are fast so it does not make sense to test */
     duration = appt->alarmtime;
     trg.time = icaltime_null_time();
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    if (appt->alarm_before)
+        trg.duration = icaldurationtype_from_seconds(-duration);
+    else /* alarm happens after */
+        trg.duration = icaldurationtype_from_seconds(duration);
+#else
     if (appt->alarm_before)
         trg.duration = icaldurationtype_from_int(-duration);
     else /* alarm happens after */
         trg.duration = icaldurationtype_from_int(duration);
+#endif
 
     /********** DISPLAY **********/
     if (appt->display_alarm_orage || appt->display_alarm_notify) {
@@ -1080,7 +1119,11 @@ static void appt_add_recur_internal (const xfical_appt *appt,
                                      icalcomponent *icmp)
 {
     gchar recur_str[1001], *recur_p, *recur_p2;
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    struct icalrecurrencetype* rrule;
+#else
     struct icalrecurrencetype rrule;
+#endif
     struct icaltimetype wtime;
     gchar *byday_a[] = {"MO", "TU", "WE", "TH", "FR", "SA", "SU"};
     const char *text;
@@ -1115,7 +1158,6 @@ static void appt_add_recur_internal (const xfical_appt *appt,
             break;
         default:
             g_warning ("%s: Unsupported freq", G_STRFUNC);
-            icalrecurrencetype_clear(&rrule);
     }
     if (add_interval) { /* not default, need to insert it */
         recur_p += g_sprintf(recur_p, ";INTERVAL=%d", appt->interval);
@@ -1220,8 +1262,14 @@ static void appt_add_recur_internal (const xfical_appt *appt,
             break;
     }
 
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    rrule = icalrecurrencetype_new_from_string(recur_str);
+    icalcomponent_add_property(icmp, icalproperty_new_rrule(rrule));
+    icalrecurrencetype_unref (rrule);
+#else
     rrule = icalrecurrencetype_from_string(recur_str);
     icalcomponent_add_property(icmp, icalproperty_new_rrule(rrule));
+#endif
     if (appt->type == XFICAL_TYPE_TODO) {
         if (appt->recur_todo_base_start)
             icalcomponent_add_property(icmp
@@ -1260,7 +1308,7 @@ static void appt_add_starttime_internal (const xfical_appt *appt,
                 icalcomponent_add_property(icmp
                         , icalproperty_vanew_dtstart(wtime
                                 , icalparameter_new_tzid(appt->start_tz_loc)
-                                , 0));
+                                , NULL));
             }
         }
         else { /* floating time */
@@ -1282,7 +1330,11 @@ static void appt_add_endtime_internal (const xfical_appt *appt,
     }
     else if (appt->use_duration) {
         /* both event and todo can have duration */
+#if ICAL_CHECK_VERSION(4, 0, 0)
+        duration = icaldurationtype_from_seconds(appt->duration);
+#else
         duration = icaldurationtype_from_int(appt->duration);
+#endif
         icalcomponent_add_property(icmp
                 , icalproperty_new_duration(duration));
     }
@@ -1293,8 +1345,13 @@ static void appt_add_endtime_internal (const xfical_appt *appt,
             /* need to add 1 day. For example:
              * DTSTART=20070221 & DTEND=20070223
              * means only 21 and 22 February */
+#if ICAL_CHECK_VERSION(4, 0, 0)
+            duration = icaldurationtype_from_seconds(60*60*24);
+            wtime = icalduration_extend(wtime, duration);
+#else
             duration = icaldurationtype_from_int(60*60*24);
             wtime = icaltime_add(wtime, duration);
+#endif
         }
         else if ORAGE_STR_EXISTS(appt->end_tz_loc) {
         /* Null == floating => no special action needed */
@@ -1306,12 +1363,12 @@ static void appt_add_endtime_internal (const xfical_appt *appt,
                     icalcomponent_add_property(icmp
                         , icalproperty_vanew_dtend(wtime
                                 , icalparameter_new_tzid(appt->end_tz_loc)
-                                , 0));
+                                , NULL));
                 else if (appt->type == XFICAL_TYPE_TODO)
                     icalcomponent_add_property(icmp
                         , icalproperty_vanew_due(wtime
                                 , icalparameter_new_tzid(appt->end_tz_loc)
-                                , 0));
+                                , NULL));
                 end_time_done = TRUE;
             }
         }
@@ -1490,7 +1547,11 @@ static gboolean get_alarm_trigger(icalcomponent *ca,  xfical_appt *appt)
     if (p) {
         trg = icalproperty_get_trigger(p);
         if (icaltime_is_null_time(trg.time)) {
+#if ICAL_CHECK_VERSION(4, 0, 0)
+            appt->alarmtime = icaldurationtype_as_utc_seconds(trg.duration);
+#else
             appt->alarmtime = icaldurationtype_as_int(trg.duration);
+#endif
             if (appt->alarmtime < 0) { /* before */
                 appt->alarmtime *= -1;
                 appt->alarm_before = TRUE;
@@ -1599,7 +1660,11 @@ static void get_alarm_data(icalcomponent *ca,  xfical_appt *appt)
             p = icalcomponent_get_first_property(ca, ICAL_DURATION_PROPERTY);
             if (p) {
                 duration = icalproperty_get_duration(p);
+#if ICAL_CHECK_VERSION(4, 0, 0)
+                appt->soundrepeat_len = icaldurationtype_as_utc_seconds(duration);
+#else
                 appt->soundrepeat_len = icaldurationtype_as_int(duration);
+#endif
             }
         }
     }
@@ -1733,13 +1798,21 @@ static void ical_appt_get_rrule_internal (G_GNUC_UNUSED icalcomponent *c,
                                           xfical_appt *appt,
                                           icalproperty *p)
 {
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    struct icalrecurrencetype* rrule;
+#else
     struct icalrecurrencetype rrule;
+#endif
     int i, cnt, day;
     GDateTime *gdt;
     gint month_day;
 
     rrule = icalproperty_get_rrule(p);
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    switch (rrule->freq) {
+#else
     switch (rrule.freq) {
+#endif
         case ICAL_DAILY_RECURRENCE:
             appt->freq = XFICAL_FREQ_DAILY;
             break;
@@ -1748,9 +1821,15 @@ static void ical_appt_get_rrule_internal (G_GNUC_UNUSED icalcomponent *c,
             break;
         case ICAL_MONTHLY_RECURRENCE:
             appt->freq = XFICAL_FREQ_MONTHLY;
+#if ICAL_CHECK_VERSION(4, 0, 0)
+            if (rrule->by[ICAL_BY_MONTH_DAY].size > 0)
+            {
+                month_day = rrule->by[ICAL_BY_MONTH_DAY].data[0];
+#else
             month_day = rrule.by_month_day[0];
             if (month_day != ICAL_RECURRENCE_ARRAY_MAX)
             {
+#endif
                 if (month_day > 0)
                 {
                     appt->recur_month_type = XFICAL_RECUR_MONTH_TYPE_BEGIN;
@@ -1762,16 +1841,28 @@ static void ical_appt_get_rrule_internal (G_GNUC_UNUSED icalcomponent *c,
                     appt->recur_month_days = -1 * month_day;
                 }
             }
+#if ICAL_CHECK_VERSION(4, 0, 0)
+            else if (rrule->by[ICAL_BY_DAY].size > 0)
+#else
             else if (rrule.by_day[0] != ICAL_RECURRENCE_ARRAY_MAX)
+#endif
             {
                 appt->recur_month_type = XFICAL_RECUR_MONTH_TYPE_EVERY;
 
+#if ICAL_CHECK_VERSION(4, 0, 0)
+                cnt = icalrecurrencetype_day_position(rrule->by[ICAL_BY_DAY].data[0]);
+#else
                 cnt = icalrecurrencetype_day_position (rrule.by_day[0]);
+#endif
 
                 appt->recur_week_sel =
                         cnt < 0 ? XFICAL_RECUR_MONTH_WEEK_LAST : cnt - 1;
                 appt->recur_day_sel =
+#if ICAL_CHECK_VERSION(4, 0, 0)
+                        orage_recurrence_type_to_day_of_week(rrule->by[ICAL_BY_DAY].data[0]);
+#else
                         orage_recurrence_type_to_day_of_week (rrule.by_day[0]);
+#endif
             }
             else
                 g_critical ("%s: unknown weekday for %s", G_STRFUNC, appt->uid);
@@ -1780,14 +1871,25 @@ static void ical_appt_get_rrule_internal (G_GNUC_UNUSED icalcomponent *c,
         case ICAL_YEARLY_RECURRENCE:
             appt->freq = XFICAL_FREQ_YEARLY;
 
+#if ICAL_CHECK_VERSION(4, 0, 0)
+            cnt = icalrecurrencetype_day_position(rrule->by[ICAL_BY_DAY].data[0]);
+#else
             cnt = icalrecurrencetype_day_position (rrule.by_day[0]);
+#endif
 
             appt->recur_week_sel =
                     cnt < 0 ? XFICAL_RECUR_MONTH_WEEK_LAST : cnt - 1;
+#if ICAL_CHECK_VERSION(4, 0, 0)
+            appt->recur_day_sel =
+                    orage_recurrence_type_to_day_of_week (rrule->by[ICAL_BY_DAY].data[0]);
+            appt->recur_month_sel =
+                    icalrecurrencetype_month_month (rrule->by[ICAL_BY_MONTH].data[0]) - 1;
+#else
             appt->recur_day_sel =
                     orage_recurrence_type_to_day_of_week (rrule.by_day[0]);
             appt->recur_month_sel =
                     icalrecurrencetype_month_month (rrule.by_month[0]) - 1;
+#endif
             break;
         case ICAL_HOURLY_RECURRENCE:
             appt->freq = XFICAL_FREQ_HOURLY;
@@ -1796,12 +1898,21 @@ static void ical_appt_get_rrule_internal (G_GNUC_UNUSED icalcomponent *c,
             appt->freq = XFICAL_FREQ_NONE;
             break;
     }
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    if ((appt->recur_count = rrule->count))
+        appt->recur_limit = XFICAL_RECUR_COUNT;
+    else if(! icaltime_is_null_time(rrule->until)) {
+        const char *text;
+
+        text = icaltime_as_ical_string (rrule->until);
+#else
     if ((appt->recur_count = rrule.count))
         appt->recur_limit = XFICAL_RECUR_COUNT;
     else if(! icaltime_is_null_time(rrule.until)) {
         const char *text;
 
         text = icaltime_as_ical_string (rrule.until);
+#endif
         gdt = orage_icaltime_to_gdatetime (text);
         if (gdt)
         {
@@ -1812,12 +1923,21 @@ static void ical_appt_get_rrule_internal (G_GNUC_UNUSED icalcomponent *c,
         else
             appt->recur_limit = XFICAL_RECUR_NO_LIMIT;
     }
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    if (rrule->by[ICAL_BY_DAY].size > 0) {
+        for (i=0; i <= 6; i++)
+            appt->recur_byday[i] = FALSE;
+        for (i=0; i <= 6 && i < rrule->by[ICAL_BY_DAY].size; i++) {
+            cnt = (int)floor((double)(rrule->by[ICAL_BY_DAY].data[i]/8));
+            day = abs(rrule->by[ICAL_BY_DAY].data[i]-8*cnt);
+#else
     if (rrule.by_day[0] != ICAL_RECURRENCE_ARRAY_MAX) {
         for (i=0; i <= 6; i++)
             appt->recur_byday[i] = FALSE;
         for (i=0; i <= 6 && rrule.by_day[i] != ICAL_RECURRENCE_ARRAY_MAX; i++) {
             cnt = (int)floor((double)(rrule.by_day[i]/8));
             day = abs(rrule.by_day[i]-8*cnt);
+#endif
             switch (day) {
                 case ICAL_MONDAY_WEEKDAY:
                     appt->recur_byday[0] = TRUE;
@@ -1844,12 +1964,20 @@ static void ical_appt_get_rrule_internal (G_GNUC_UNUSED icalcomponent *c,
                     break;
                 default:
                     g_critical ("%s: unknown weekday %s: %d/%d (%x)", G_STRFUNC,
+#if ICAL_CHECK_VERSION(4, 0, 0)
+                                appt->uid, rrule->by[ICAL_BY_DAY].data[i], i, rrule->by[ICAL_BY_DAY].data[i]);
+#else
                                 appt->uid, rrule.by_day[i], i, rrule.by_day[i]);
+#endif
                     break;
             }
         }
     }
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    appt->interval = rrule->interval;
+#else
     appt->interval = rrule.interval;
+#endif
 }
 
 static void appt_init(xfical_appt *appt)
@@ -1980,7 +2108,11 @@ static gboolean get_appt_from_icalcomponent(icalcomponent *c, xfical_appt *appt)
                 appt->use_duration = TRUE;
                 appt->use_due_time = TRUE;
                 duration = icalproperty_get_duration(p);
+#if ICAL_CHECK_VERSION(4, 0, 0)
+                appt->duration = icaldurationtype_as_utc_seconds(duration);
+#else
                 appt->duration = icaldurationtype_as_int(duration);
+#endif
                 break;
             case ICAL_RRULE_PROPERTY:
                 ical_appt_get_rrule_internal(c, appt, p);
@@ -2086,13 +2218,28 @@ static gboolean get_appt_from_icalcomponent(icalcomponent *c, xfical_appt *appt)
 
     /* need to set missing endtime or duration */
     if (appt->use_duration) {
+#if ICAL_CHECK_VERSION(4, 0, 0)
+        etime = icalduration_extend(stime, duration);
+#else
         etime = icaltime_add(stime, duration);
+#endif
         text  = icaltime_as_ical_string(etime);
         orage_gdatetime_unref (appt->endtime);
         appt->endtime = orage_icaltime_to_gdatetime (text);
         appt->end_tz_loc = appt->start_tz_loc;
     }
     else {
+#if ICAL_CHECK_VERSION(4, 0, 0)
+        duration = icalduration_from_times(eltime, sltime);
+        appt->duration = icaldurationtype_as_utc_seconds(duration);
+        if (appt->allDay && appt->duration) {
+    /* need to subtract 1 day.
+     * read explanation from appt_add_internal: appt.endtime processing */
+            duration_tmp = icaldurationtype_from_seconds(60*60*24);
+            appt->duration -= icaldurationtype_as_utc_seconds(duration_tmp);
+            duration = icaldurationtype_from_seconds(appt->duration);
+            etime = icalduration_extend(stime, duration);
+#else
         duration = icaltime_subtract(eltime, sltime);
         appt->duration = icaldurationtype_as_int(duration);
         if (appt->allDay && appt->duration) {
@@ -2102,6 +2249,7 @@ static gboolean get_appt_from_icalcomponent(icalcomponent *c, xfical_appt *appt)
             appt->duration -= icaldurationtype_as_int(duration_tmp);
             duration = icaldurationtype_from_int(appt->duration);
             etime = icaltime_add(stime, duration);
+#endif
             text  = icaltime_as_ical_string(etime);
             orage_gdatetime_unref (appt->endtime);
             appt->endtime = orage_icaltime_to_gdatetime (text);
@@ -2397,7 +2545,11 @@ static void set_todo_times(icalcomponent *c, xfical_period *per)
                 text = (char *)icalproperty_get_value_as_string(p);
                 if (!strcmp(text, "COMPLETED")) {/* use completed time */
                      per->stime = per->ctime;
+#if ICAL_CHECK_VERSION(4, 0, 0)
+                     per->etime = icalduration_extend(per->stime, per->duration);
+#else
                      per->etime = icaltime_add(per->stime, per->duration);
+#endif
                 }
                 break; /* for loop done */
             }
@@ -2432,10 +2584,17 @@ static struct icaltimetype count_first_alarm_time(xfical_period per
             per.etime.second        = 0;
         }
     }
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    if (rel == ICAL_RELATED_END)
+        alarm_time = icalduration_extend(per.etime, dur);
+    else /* default is ICAL_RELATED_START */
+        alarm_time = icalduration_extend(per.stime, dur);
+#else
     if (rel == ICAL_RELATED_END)
         alarm_time = icaltime_add(per.etime, dur);
     else /* default is ICAL_RELATED_START */
         alarm_time = icaltime_add(per.stime, dur);
+#endif
     return(alarm_time);
 }
 
@@ -2455,7 +2614,11 @@ static struct icaltimetype count_next_alarm_time(struct icaltimetype start_time
         start_time.minute        = 0;
         start_time.second        = 0;
     }
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    alarm_time = icalduration_extend(start_time, dur);
+#else
     alarm_time = icaltime_add(start_time, dur);
+#endif
     return(alarm_time);
 }
 
@@ -2557,7 +2720,11 @@ static alarm_struct *process_alarm_trigger(icalcomponent *c
     struct icaltriggertype trg;
     icalparameter *trg_related_par;
     icalparameter_related rel;
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    struct icalrecurrencetype* rrule;
+#else
     struct icalrecurrencetype rrule;
+#endif
     icalrecur_iterator* ri;
     xfical_period per;
     struct icaltimetype next_alarm_time, next_start_time, next_end_time, 
@@ -2585,7 +2752,11 @@ static alarm_struct *process_alarm_trigger(icalcomponent *c
         rel = ICAL_RELATED_START;
     per = ic_get_period(c, TRUE);
     next_alarm_time = count_first_alarm_time(per, trg.duration, rel);
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    alarm_start_diff = icalduration_from_times(next_alarm_time, per.stime);
+#else
     alarm_start_diff = icaltime_subtract(next_alarm_time, per.stime);
+#endif
     /* Due to the hack in date time calculation in count_first_alarm_time,
        we need to set next_alarm_time to local timezone so that 
        icaltime_compare works. Fix for Bug 8525
@@ -2628,7 +2799,11 @@ struct icaltimetype exdatetime;
         rrule = icalproperty_get_rrule(p);
         set_todo_times(c, &per); /* may change per.stime to be per.ctime */
         next_alarm_time = count_first_alarm_time(per, trg.duration, rel);
+#if ICAL_CHECK_VERSION(4, 0, 0)
+        alarm_start_diff = icalduration_from_times(next_alarm_time, per.stime);
+#else
         alarm_start_diff = icaltime_subtract(next_alarm_time, per.stime);
+#endif
         ri = icalrecur_iterator_new(rrule, per.stime);
         for (next_start_time = icalrecur_iterator_next(ri),
              next_alarm_time = count_next_alarm_time(next_start_time
@@ -2706,7 +2881,11 @@ struct icaltimetype exdatetime;
         }
 
         /* we still need to convert it from start time to alarm time */
+#if ICAL_CHECK_VERSION(4, 0, 0)
+        rdate_alarm_time = icalduration_extend(rdate_period.time, alarm_start_diff);
+#else
         rdate_alarm_time = icaltime_add(rdate_period.time, alarm_start_diff);
+#endif
         if (icaltime_compare(cur_time, rdate_alarm_time) <= 0) {
             /* this alarm is still active */
             /* save the iterator since excluded check changes it */
@@ -2754,8 +2933,13 @@ struct icaltimetype exdatetime;
         else 
             alarm_start_diff.is_neg = 1;
 
+#if ICAL_CHECK_VERSION(4, 0, 0)
+        next_start_time = icalduration_extend(next_alarm_time, alarm_start_diff);
+        next_end_time = icalduration_extend(next_start_time, per.duration);
+#else
         next_start_time = icaltime_add(next_alarm_time, alarm_start_diff);
         next_end_time = icaltime_add(next_start_time, per.duration);
+#endif
         tmp1 = icaltime_to_i18_time (
                         icaltime_as_ical_string(next_start_time));
         tmp2 = icaltime_to_i18_time (
@@ -2869,7 +3053,11 @@ static void process_alarm_data(icalcomponent *ca, alarm_struct *new_alarm)
         p = icalcomponent_get_first_property(ca, ICAL_DURATION_PROPERTY);
         if (p) {
             duration = icalproperty_get_duration(p);
+#if ICAL_CHECK_VERSION(4, 0, 0)
+            new_alarm->repeat_delay = icaldurationtype_as_utc_seconds(duration);
+#else
             new_alarm->repeat_delay = icaldurationtype_as_int(duration);
+#endif
         }
     }
     else if (act == ICAL_ACTION_PROCEDURE) {
@@ -3035,7 +3223,11 @@ static xfical_appt *xfical_appt_get_next_on_day_internal (const gchar *a_day
     gboolean recurrent_date_found=FALSE;
     char *uid;
     xfical_appt *appt;
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    struct icalrecurrencetype* rrule;
+#else
     struct icalrecurrencetype rrule;
+#endif
     icalrecur_iterator* ri;
     icalcomponent_kind ikind = ICAL_VEVENT_COMPONENT;
     const gchar *start_str;
@@ -3090,7 +3282,11 @@ static xfical_appt *xfical_appt_get_next_on_day_internal (const gchar *a_day
             rrule = icalproperty_get_rrule(p);
             ri = icalrecur_iterator_new(rrule, per.stime);
             for (nsdate = icalrecur_iterator_next(ri),
+#if ICAL_CHECK_VERSION(4, 0, 0)
+                    nedate = icalduration_extend(nsdate, per.duration);
+#else
                     nedate = icaltime_add(nsdate, per.duration);
+#endif
                  !icaltime_is_null_time(nsdate)
                  && ((type == XFICAL_TYPE_TODO
                         && local_compare(nsdate, per.ctime) <= 0)
@@ -3099,7 +3295,11 @@ static xfical_appt *xfical_appt_get_next_on_day_internal (const gchar *a_day
                      || icalproperty_recurrence_is_excluded(c
                             , &per.stime, &nsdate));
                  nsdate = icalrecur_iterator_next(ri),
+#if ICAL_CHECK_VERSION(4, 0, 0)
+                    nedate = icalduration_extend(nsdate, per.duration)) {}
+#else
                     nedate = icaltime_add(nsdate, per.duration)) {}
+#endif
             icalrecur_iterator_free(ri);
             if (type == XFICAL_TYPE_TODO) {
                 if (!icaltime_is_null_time(nsdate)) {
@@ -3225,7 +3425,11 @@ static gboolean xfical_mark_calendar_days(GtkCalendar *gtkcal
 /* note that this not understand timezones, but gets always raw time,
  * which we need to convert to correct timezone */
 static void mark_calendar (G_GNUC_UNUSED icalcomponent *c,
+#if ICAL_CHECK_VERSION(4, 0, 0)
+                           const icaltime_span *span,
+#else
                            icaltime_span *span,
+#endif
                            void *data)
 {
     struct icaltimetype sdate, edate;
@@ -3293,7 +3497,11 @@ static void xfical_mark_calendar_from_component (GtkCalendar *gtkcal,
 {
     xfical_period per;
     struct icaltimetype nsdate, nedate;
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    struct icalrecurrencetype* rrule;
+#else
     struct icalrecurrencetype rrule;
+#endif
     icalrecur_iterator* ri;
     icalproperty *p = NULL;
     gboolean marked;
@@ -3358,11 +3566,19 @@ static void xfical_mark_calendar_from_component (GtkCalendar *gtkcal,
                 rrule = icalproperty_get_rrule(p);
                 ri = icalrecur_iterator_new(rrule, per.stime);
                 for (nsdate = icalrecur_iterator_next(ri),
+#if ICAL_CHECK_VERSION(4, 0, 0)
+                        nedate = icalduration_extend(nsdate, per.duration);
+#else
                         nedate = icaltime_add(nsdate, per.duration);
+#endif
                      !icaltime_is_null_time(nsdate)
                         && (nsdate.year*12+nsdate.month) <= (int)(year*12+month);
                      nsdate = icalrecur_iterator_next(ri),
+#if ICAL_CHECK_VERSION(4, 0, 0)
+                        nedate = icalduration_extend(nsdate, per.duration)) {
+#else
                         nedate = icaltime_add(nsdate, per.duration)) {
+#endif
                     if (!icalproperty_recurrence_is_excluded(c, &per.stime
                                 , &nsdate))
                         (void)xfical_mark_calendar_days (gtkcal, year, month,
@@ -3407,7 +3623,11 @@ static void xfical_mark_calendar_from_component (GtkCalendar *gtkcal,
             }
             icalrecur_iterator_free(ri);
             if (!icaltime_is_null_time(nsdate)) {
+#if ICAL_CHECK_VERSION(4, 0, 0)
+                nedate = icalduration_extend(nsdate, per.duration);
+#else
                 nedate = icaltime_add(nsdate, per.duration);
+#endif
                 (void)xfical_mark_calendar_days (gtkcal, year, month,
                                                  nedate.year, nedate.month,
                                                  nedate.day, nedate.year,
@@ -3475,7 +3695,11 @@ void xfical_mark_calendar(GtkCalendar *gtkcal)
 
 /* note that this not understand timezones, but gets always raw time,
  * which we need to convert to correct timezone */
+#if ICAL_CHECK_VERSION(4, 0, 0)
+static void add_appt_to_list(icalcomponent *c, const icaltime_span *span , void *data)
+#else
 static void add_appt_to_list(icalcomponent *c, icaltime_span *span , void *data)
+#endif
 {
     xfical_appt *appt;
     struct icaltimetype sdate, edate;
@@ -3620,7 +3844,11 @@ static void xfical_get_each_app_within_time_internal (const gchar *a_day,
         data1.orig_start_hour = start.hour;
         /* FIXME: hack to fix year to be newer than 1970 based on BUG 9507 */
         if (start.year < 1970) {
+#if ICAL_CHECK_VERSION(4, 0, 0)
+            c2 = icalcomponent_clone(c);
+#else
             c2 = icalcomponent_new_clone(c);
+#endif
             p = icalcomponent_get_first_property(c2, ICAL_DTSTART_PROPERTY);
             start = icalproperty_get_dtstart(p);
             g_debug ("%s: Adjusting temporarily old DTSTART time %d", G_STRFUNC,

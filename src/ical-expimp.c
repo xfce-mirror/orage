@@ -71,7 +71,11 @@ static void add_event (icalcomponent *c, gboolean *ical_opened)
     icalcomponent *ca;
     char *uid;
 
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    ca = icalcomponent_clone(c);
+#else
     ca = icalcomponent_new_clone(c);
+#endif
     if (icalcomponent_get_uid(ca) == NULL) {
         uid = ic_generate_uid();
         icalcomponent_add_property(ca,  icalproperty_new_uid(uid));
@@ -327,7 +331,11 @@ static void export_selected_uid(icalcomponent *base, const gchar *uid_int
          c = icalcomponent_get_next_component(base, ICAL_ANY_COMPONENT)) {
         uid_ical = (char *)icalcomponent_get_uid(c);
         if (strcmp(uid_int, uid_ical) == 0) { /* we found our uid */
+#if ICAL_CHECK_VERSION(4, 0, 0)
+            d = icalcomponent_clone(c);
+#else
             d = icalcomponent_new_clone(c);
+#endif
             icalcomponent_add_component(x_ical, d);
             key_found = TRUE;
         }

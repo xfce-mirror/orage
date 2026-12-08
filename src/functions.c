@@ -461,7 +461,7 @@ gchar *orage_process_text_commands (const gchar *text)
     /**** RULE <&Ynnnn> difference of the nnnn year and current year *****/
     /* This is usefull in birthdays for example: I will be <&Y1980>
      * translates to "I will be 29" if the alarm is raised on 2009 */
-    for (cur = text; cur && (cmd = strstr(cur, "<&Y")); cur = end) {
+    for (cur = text; cur && (cmd = (char *)strstr(cur, "<&Y")); cur = end) {
         if ((end = strstr(cmd, ">"))) {
             end[0] = '\0'; /* temporarily. */
             res = sscanf(cmd, "<&Y%d", &start_year);

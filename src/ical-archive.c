@@ -118,7 +118,11 @@ static void xfical_icalcomponent_archive_normal(icalcomponent *e)
     icalcomponent *d;
 
     /* Add to the archive file */
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    d = icalcomponent_clone(e);
+#else
     d = icalcomponent_new_clone(e);
+#endif
     icalcomponent_add_component(ic_aical, d);
 
     /* Remove from the main file */
@@ -129,7 +133,11 @@ static void xfical_icalcomponent_archive_recurrent (icalcomponent *e,
                                                     const gint threshold_months)
 {
     struct icaltimetype sdate, edate, nsdate, nedate;
+#if ICAL_CHECK_VERSION(4, 0, 0)
+    struct icalrecurrencetype* rrule;
+#else
     struct icalrecurrencetype rrule;
+#endif
     struct icaldurationtype duration;
     icalrecur_iterator* ri;
     gchar *stz_loc = NULL, *etz_loc = NULL;
@@ -158,7 +166,11 @@ static void xfical_icalcomponent_archive_recurrent (icalcomponent *e,
     if (pdtend) { /* we have DTEND, so we need to adjust it. */
         etz_loc = ic_get_char_timezone(pdtend);
         edate = ic_convert_to_timezone(edate, pdtend);
+#if ICAL_CHECK_VERSION(4, 0, 0)
+        duration = icalduration_from_times(edate, sdate);
+#else
         duration = icaltime_subtract(edate, sdate);
+#endif
         upd_edate = TRUE;
     }
     else {
@@ -166,7 +178,11 @@ static void xfical_icalcomponent_archive_recurrent (icalcomponent *e,
         if (p) /* we have DURATION, which does not need changes */
             duration = icalproperty_get_duration(p);
         else  /* neither duration, nor dtend, assume dtend=dtstart */
+#if ICAL_CHECK_VERSION(4, 0, 0)
+            duration = icalduration_from_times(edate, sdate);
+#else
             duration = icaltime_subtract(edate, sdate);
+#endif
     }
     p_orig = icalcomponent_get_first_property(e, ICAL_X_PROPERTY);
     while (p_orig) {
@@ -217,11 +233,19 @@ static void xfical_icalcomponent_archive_recurrent (icalcomponent *e,
 
     /* We must do a loop for finding the first occurence after the threshold */
     for (nsdate = icalrecur_iterator_next(ri),
+#if ICAL_CHECK_VERSION(4, 0, 0)
+            nedate = icalduration_extend(nsdate, duration);
+#else
             nedate = icaltime_add(nsdate, duration);
+#endif
          !icaltime_is_null_time(nsdate)
          && (nedate.year*12 + nedate.month) < threshold_months;
          nsdate = icalrecur_iterator_next(ri),
+#if ICAL_CHECK_VERSION(4, 0, 0)
+            nedate = icalduration_extend(nsdate, duration)){
+#else
             nedate = icaltime_add(nsdate, duration)){
+#endif
     }
     icalrecur_iterator_free(ri);
 
@@ -249,7 +273,7 @@ static void xfical_icalcomponent_archive_recurrent (icalcomponent *e,
             icalcomponent_add_property(e
                     , icalproperty_vanew_dtstart(nsdate
                             , icalparameter_new_tzid(stz_loc)
-                            , 0));
+                            , NULL));
         if (upd_edate) {
             if (!has_orig_dtend) {
                 text = g_strdup(icalproperty_as_ical_string(pdtend));
@@ -266,7 +290,7 @@ static void xfical_icalcomponent_archive_recurrent (icalcomponent *e,
                 icalcomponent_add_property(e
                         , icalproperty_vanew_dtend(nedate
                                 , icalparameter_new_tzid(etz_loc)
-                                , 0));
+                                , NULL));
         }
     }
 }
@@ -409,7 +433,11 @@ gboolean xfical_unarchive(void)
          c != 0;
          c = icalcomponent_get_next_component(ic_aical, ICAL_ANY_COMPONENT)) {
     /* Add to the base file */
+#if ICAL_CHECK_VERSION(4, 0, 0)
+        d = icalcomponent_clone(c);
+#else
         d = icalcomponent_new_clone(c);
+#endif
         icalcomponent_add_component(ic_ical, d);
     }
     xfical_archive_close();
@@ -443,7 +471,11 @@ gboolean xfical_unarchive_uid (const gchar *uid)
         text = icalcomponent_get_uid(c);
         if (strcmp(text, ical_uid) == 0) { /* we found our uid (=event) */
             /* Add to the base file */
+#if ICAL_CHECK_VERSION(4, 0, 0)
+            d = icalcomponent_clone(c);
+#else
             d = icalcomponent_new_clone(c);
+#endif
             icalcomponent_add_component(ic_ical, d);
             /* Remove from the archive file */
             icalcomponent_remove_component(ic_aical, c);

@@ -1,3 +1,7 @@
+4.20.4 (2025-12-07)
+======
+- Added libical 4 compatibility to the 4.20.x branch.
+
 4.20.3 (2025-03-26)
 ======
 - Fixed use-after-free in sound command execution (Issues #47 and #48).
