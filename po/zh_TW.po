@@ -234,6 +234,19 @@ msgid ""
 "5. Appointment type:\n"
 "   E = event, T = todo, J = journal"
 msgstr ""
+"雙擊您想要編輯的行以啟用編輯。\n"
+"\n"
+"<b>旗標依序是：</b>\n"
+"1. 提醒：\n"
+"   n = 無提醒，A = 提醒已設定，P = 持續性提醒已設定\n"
+"2. 重複出現：\n"
+"   n = 不重複，H = 每小時，D = 每天，W = 每週，M = 每個月，Y = 每年\n"
+"3. 類型：\n"
+"   f = 有空，B = 忙碌\n"
+"4. 檔案位置：\n"
+"   O = Orage，A = 封存襠，F = 外部\n"
+"5. 約會類型：\n"
+"   E = 事件，T = 待辦事項，J = 日誌"
 
 #: src/ical-code.c:863
 msgid "Orage default alarm"
@@ -331,6 +344,9 @@ msgid ""
 "\n"
 "<b>Note:</b> Commas are not allowed in Orage filenames."
 msgstr ""
+"以半形逗號(,)分隔檔案名稱。\n"
+"\n"
+"<b>注意：</b>Orage 檔案名稱中不允許出現逗號。"
 
 #: src/interface.c:1082
 msgid "Export"
@@ -358,6 +374,9 @@ msgid ""
 "\n"
 "<b>Note:</b> Archived and foreign events are not included."
 msgstr ""
+"僅匯出來自主行事曆檔案的事件\n"
+"\n"
+"<b>注意：</b>不包括已封存與外部事件。"
 
 #: src/interface.c:1173
 msgid ""
@@ -365,6 +384,9 @@ msgid ""
 "\n"
 "<b>Note:</b> Foreign events are not included."
 msgstr ""
+"僅匯出來自主行事曆檔案的事件\n"
+"\n"
+"<b>注意：</b>不包括已外部事件。"
 
 #: src/interface.c:1178
 msgid "You can easily drag these from event-list window."
@@ -390,7 +412,7 @@ msgstr "立即封存 (門檻：%d 個月)"
 
 #: src/interface.c:1212
 msgid "You can change archive threshold in parameters."
-msgstr ""
+msgstr "可在參數變更封存門檻。"
 
 #: src/interface.c:1224
 msgid "Revert archive now"
@@ -402,6 +424,9 @@ msgid ""
 "\n"
 "This is useful, for example, when exporting or moving Orage appointments to another system."
 msgstr ""
+"<b>還原所有已封存的事件</b>至 Orage 主檔案中，並移除封存檔。\n"
+"\n"
+"例如，在將 Orage 的預約資料匯出或移轉至其他系統時，這項功能便相當實用。"
 
 #: src/interface.c:1246
 msgid "Orage files"
@@ -433,6 +458,9 @@ msgid ""
 "\n"
 "External filesystem is not modified. The new file must already exist."
 msgstr ""
+"<b>僅重新命名內部 Orage 檔案。</b>\n"
+"\n"
+"不會修改外部檔案系統。新檔案必須已存在。"
 
 #: src/interface.c:1323 src/interface.c:1418
 msgid "Copy"
@@ -485,6 +513,9 @@ msgid ""
 "\n"
 "<b>Warning:</b> modifying foreign files may make them incompatible with the original application."
 msgstr ""
+"若您想要確保 Orage 永遠不會修改此檔案，請<b>啟用唯讀模式</b>。\n"
+"\n"
+"<b>警告：</b>修改外部檔案可能會導致其與原始應用程式不相容。"
 
 #: src/interface.c:1524
 msgid "This internal name is displayed to user instead of file name."
@@ -526,7 +557,7 @@ msgstr "針對 libxfce4ui-%d.%d.%d 編譯，使用 libxfce4ui-%d.%d.%d。"
 #: src/orage-application.c:181
 #, c-format
 msgid "Compiled against libical-%d.%d.%d."
-msgstr ""
+msgstr "使用 libical-%d.%d.%d 編譯。"
 
 #: src/orage-application.c:186
 #, c-format
@@ -911,6 +942,8 @@ msgid ""
 "<b>Recurrence is based on the start time.</b>\n"
 "The TODO repeats at regular intervals regardless of when it was last completed."
 msgstr ""
+"<b>重複以開始時間為基礎。</b>\n"
+"無論上次完成時間是什麼時候，待辦事項都會在固定的時間間隔內重複執行。"
 
 #: src/orage-appointment-window.c:3488
 msgid ""
@@ -919,6 +952,10 @@ msgid ""
 "\n"
 "<b>Note:</b> the TODO history cannot be determined because the recurrence base changes after each completion."
 msgstr ""
+"<b>重複以完成時間為基礎。</b>\n"
+"待辦事項將在上次完成時間起計算的間隔後重複。\n"
+"\n"
+"<b>注意：</b>因為每次完成後，重複基準會變化，因此無法確定待辦事項的歷史紀錄。"
 
 #: src/orage-appointment-window.c:3517
 msgid "Save"
@@ -954,18 +991,24 @@ msgid ""
 "<b>Event</b> that happens at a specific time.\n"
 "For example: meeting, birthday, or TV show."
 msgstr ""
+"在特定時間發生的<b>事件</b>。\n"
+"例如：會議、生日、電視節目。"
 
 #: src/orage-appointment-window.c:3576
 msgid ""
 "<b>Task or reminder</b> that should be completed sometime.\n"
 "For example: wash your car or test a new version of Orage."
 msgstr ""
+"需要在某個時間完成的<b>任務或提醒</b>。\n"
+"例如：洗車或測試新版 Orage。"
 
 #: src/orage-appointment-window.c:3586
 msgid ""
 "<b>Journal entry</b> used to record something that happened.\n"
 "For example: your mother called or the first snow arrived."
 msgstr ""
+"用來記錄某事發生的<b>日誌條目</b>。\n"
+"例如：媽媽的電話或初雪。"
 
 #. location
 #: src/orage-appointment-window.c:3599 src/orage-window-classic.c:453
@@ -1028,7 +1071,7 @@ msgstr "顏色(_C)"
 
 #: src/orage-appointment-window.c:3732
 msgid "Update colors for categories."
-msgstr ""
+msgstr "更新分類顏色。"
 
 #. priority
 #: src/orage-appointment-window.c:3738
@@ -1043,6 +1086,11 @@ msgid ""
 "<b>Alarms still trigger normally.</b>\n"
 "The default limit of 8 can be changed using an undocumented parameter."
 msgstr ""
+"<b>優先程度 8 或更高時</b>，約會不會顯示在清單視窗中。\n"
+"\n"
+"這雖然可以降低雜亂，但可能會讓約會更難找到。\n"
+"<b>鬧鐘仍然會正常觸發</b>\n"
+"預設限制的 8 可以透過未記錄的參數修改。 "
 
 #. note
 #: src/orage-appointment-window.c:3754 src/orage-window-classic.c:466
@@ -1061,6 +1109,14 @@ msgid ""
 "<b>&lt;&amp;Ynnnn&gt;</b> is replaced with current year minus nnnn\n"
 "Useful for example in birthday reminders (e.g. age calculation)."
 msgstr ""
+"<b>速記命令（立刻生效）</b>\n"
+"<b>&lt;D&gt;</b> 以在地化格式插入目前日期\n"
+"<b>&lt;T&gt;</b> 插入目前時間\n"
+"<b>&lt;DT&gt;</b> 插入日期與時間\n"
+"\n"
+"<b>延遲的命令（稍後處理）</b>\n"
+"<b>&lt;&amp;Ynnnn&gt;</b> 會被取代為目前年份減去 nnnn\n"
+"例如在生日提醒中會很有用（比如計算年齡）。"
 
 #: src/orage-appointment-window.c:3864
 msgid "Alarm"
@@ -1079,6 +1135,11 @@ msgid ""
 "- before a TODO ends\n"
 "- after a TODO starts"
 msgstr ""
+"<b>鬧鐘定時選項</b>\n"
+"您可以觸發鬧鐘：\n"
+"- 在事件開始前\n"
+"- 待辦事項結束前\n"
+"- 待辦事項開始後"
 
 #: src/orage-appointment-window.c:3904
 msgid "Persistent alarm"
@@ -1100,11 +1161,11 @@ msgstr "使用"
 
 #: src/orage-appointment-window.c:3927
 msgid "Select this if you want audible alarm."
-msgstr ""
+msgstr "若您想聽見鬧鈴提醒請選取這個選項。"
 
 #: src/orage-appointment-window.c:3932
 msgid "Sound command is not set."
-msgstr ""
+msgstr "未設定音效命令。"
 
 #: src/orage-appointment-window.c:3961
 msgid "Repeat alarm sound"
@@ -1125,7 +1186,7 @@ msgstr "使用 Orage 視窗"
 
 #: src/orage-appointment-window.c:4007
 msgid "Select this if you want Orage window alarm."
-msgstr ""
+msgstr "若想有 Orage 視窗的話選此。"
 
 #: src/orage-appointment-window.c:4019
 msgid "Use notification"
@@ -1133,7 +1194,7 @@ msgstr "使用系統通知"
 
 #: src/orage-appointment-window.c:4021
 msgid "Select this if you want notification alarm."
-msgstr ""
+msgstr "若想有提醒通知的話選此。"
 
 #: src/orage-appointment-window.c:4029
 msgid "Set timeout"
@@ -1141,7 +1202,7 @@ msgstr "設定時限"
 
 #: src/orage-appointment-window.c:4031
 msgid "Select this if you want notification to expire automatically."
-msgstr ""
+msgstr "若想通知自動失效的話選此。"
 
 #: src/orage-appointment-window.c:4042
 msgid "0 = system default expiration time"
@@ -1158,7 +1219,7 @@ msgstr "程序"
 
 #: src/orage-appointment-window.c:4066
 msgid "Select this if you want procedure or script alarm."
-msgstr ""
+msgstr "若想使用自訂程序或 script 的話選此。"
 
 #: src/orage-appointment-window.c:4078
 msgid ""
@@ -1172,10 +1233,19 @@ msgid ""
 "- &lt;&amp;ST&gt; appointment start time\n"
 "- &lt;&amp;ET&gt; appointment end time"
 msgstr ""
+"<b>Shell 命令處理</b>\n"
+"此字串會直接傳遞給 shell，所以您必須自行處理所有轉義。\n"
+"\n"
+"以下佔位字串會在執行時期替換：\n"
+"- &lt;&amp;T&gt;  約會標題\n"
+"- &lt;&amp;D&gt;  約會描述\n"
+"- &lt;&amp;AT&gt; 鬧鐘時間\n"
+"- &lt;&amp;ST&gt; 約會開始時間\n"
+"- &lt;&amp;ET&gt; 約會結束時間"
 
 #: src/orage-appointment-window.c:4102
 msgid "Test this alarm by raising it now."
-msgstr ""
+msgstr "以立即喚醒來測試鬧鐘。"
 
 #: src/orage-appointment-window.c:4115
 msgid "<b>Default alarm</b>"
@@ -1183,7 +1253,7 @@ msgstr "<b>預設提醒</b>"
 
 #: src/orage-appointment-window.c:4130
 msgid "Store current settings as default alarm."
-msgstr ""
+msgstr "將目前設定儲存為預設鬧鐘。"
 
 #: src/orage-appointment-window.c:4132
 msgid "_Revert"
@@ -1191,7 +1261,7 @@ msgstr "還原(_R)"
 
 #: src/orage-appointment-window.c:4141
 msgid "Set current settings from default alarm."
-msgstr ""
+msgstr "將目前設定設定為預設鬧鐘。"
 
 #: src/orage-appointment-window.c:4206
 msgid "None"
@@ -1248,6 +1318,10 @@ msgid ""
 "An exception can be either exclusion (-) or inclusion (+), depending on selection.\n"
 "Remove by clicking the date."
 msgstr ""
+"<b>例外日期</b>\n"
+"請點擊下方日曆中的日期，以新增例外日期。\n"
+"例外可設定為「排除 (-)」或「包含 (+)」，視選取方式而定。\n"
+"點擊日期即可移除。"
 
 #: src/orage-appointment-window.c:4324
 msgid "Add excluded date (-)"
@@ -1255,7 +1329,7 @@ msgstr "新增排除的日期"
 
 #: src/orage-appointment-window.c:4326
 msgid "Excluded days are full days where this appointment is not happening."
-msgstr ""
+msgstr "排除的日期是這個約會不會發生的所有日期。"
 
 #: src/orage-appointment-window.c:4333
 msgid "Add included time (+)"
@@ -1265,7 +1339,7 @@ msgstr "新增包含的日期"
 msgid ""
 "Included times have same timezone than start time, but they may have "
 "different time."
-msgstr ""
+msgstr "包含的時間與開始時間應為同一時區，但它們可以是不同時間。"
 
 #. calendars showing the action days
 #: src/orage-appointment-window.c:4354
@@ -1359,15 +1433,15 @@ msgstr "分鐘"
 
 #: src/orage-sync-edit-dialog.c:141
 msgid "The name or description of this synchronization task."
-msgstr ""
+msgstr "此同步任務的名稱或描述。"
 
 #: src/orage-sync-edit-dialog.c:144
 msgid "Command for synchronization."
-msgstr ""
+msgstr "同步命令。"
 
 #: src/orage-sync-edit-dialog.c:147
 msgid "Synchronization period in minutes."
-msgstr ""
+msgstr "同步週期（分鐘）。"
 
 #: src/orage-sync-edit-dialog.c:166 src/parameters.c:1435 src/reminder.c:696
 msgid "_Close"
@@ -1603,7 +1677,7 @@ msgstr "使用新的使用者介面"
 
 #: src/parameters.c:821
 msgid "Enable the new interface layout (requires restart)."
-msgstr ""
+msgstr "啟用新的介面版面配置（需要重新啟動）。"
 
 #: src/parameters.c:826
 msgid "Show borders"
@@ -1638,7 +1712,7 @@ msgid ""
 "Number of days to show in the event window. Set to 0 to disable the display,"
 " 1 to show only the selected day, or a higher value to include additional "
 "days."
-msgstr ""
+msgstr "要在事件視窗中顯示的天數。設定為 0 將停用顯示功能，設定為 1 則僅顯示選取的當天，或設定為較大的數值以包含更多天數。"
 
 #: src/parameters.c:896
 msgid "Number of days to show in event window"
@@ -1817,7 +1891,7 @@ msgstr "延後"
 
 #: src/reminder.c:714
 msgid "Remind me again after the specified time."
-msgstr ""
+msgstr "在指定時間請再提醒我一次。"
 
 #: src/reminder.c:998
 msgid "Next active alarms:"
@@ -1826,11 +1900,11 @@ msgstr "下個使用中的提醒："
 #: src/reminder.c:1040
 #, c-format
 msgid "<span weight=\"bold\">%1$02d d %2$02d h %3$02d min to:</span> %4$s"
-msgstr ""
+msgstr "<span weight=\"bold\">%1$02d 天 %2$02d 小時 %3$02d 分鐘至：</span> %4$s"
 
 #: src/reminder.c:1057
 msgid "No active alarms found"
-msgstr ""
+msgstr "找不到作用中的鬧鐘"
 
 #: src/timezone_names.c:31
 msgid "Africa"
