@@ -1736,10 +1736,14 @@ msgid ""
 " 1 to show only the selected day, or a higher value to include additional "
 "days."
 msgstr ""
+"Ο αριθμός των ημερών που θα εμφανίζονται στο παράθυρο γεγονότων. Ορίστε την "
+"τιμή σε 0 για να απενεργοποιήσετε την εμφάνιση, σε 1 για να εμφανιστεί μόνο "
+"η επιλεγμένη ημέρα ή σε μεγαλύτερη τιμή για να συμπεριληφθούν επιπλέον "
+"ημέρες."
 
 #: src/parameters.c:896
 msgid "Number of days to show in event window"
-msgstr "Αριθμός ημερών που θα εμφανίζονται στο παράθυρο γεγονότων"
+msgstr "Αριθμός ημερών που εμφανίζονται στο παράθυρο γεγονότων"
 
 #: src/parameters.c:918
 msgid "Calendar visibility"
