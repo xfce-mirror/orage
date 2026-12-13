@@ -8,8 +8,8 @@
 # José Vieira <jvieira33@sapo.pt>, 2023
 # Xfce Bot <transifex@xfce.org>, 2024
 # Nick Schermer <nick@xfce.org>, 2025
-# Nuno Miguel <nunomgue@gmail.com>, 2025
 # Hugo Carvalho <hugokarvalho@hotmail.com>, 2026
+# Nuno Miguel <nunomgue@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -18,7 +18,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2026-12-07 00:56+0100\n"
 "PO-Revision-Date: 2022-02-01 14:01+0000\n"
-"Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>, 2026\n"
+"Last-Translator: Nuno Miguel <nunomgue@gmail.com>, 2026\n"
 "Language-Team: Portuguese (https://app.transifex.com/xfce/teams/16840/pt/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -202,11 +202,11 @@ msgstr "Entradas periódicas começam em:"
 
 #: src/event-list.c:1395
 msgid "Search"
-msgstr "Procurar"
+msgstr "Pesquisar"
 
 #: src/event-list.c:1398
 msgid "Search text "
-msgstr "Texto a procurar "
+msgstr "Texto a pesquisar"
 
 #: src/event-list.c:1464
 msgid "Flags"
@@ -459,7 +459,7 @@ msgid ""
 "\n"
 "External filesystem is not modified. The new file must already exist."
 msgstr ""
-"<b>Apenas renomear ficheiros internos do Orage.</b>\n"
+"<b>Apenas renomear ficheiro interno do Orage.</b>\n"
 "\n"
 "O sistema de ficheiros externo não é alterado. O novo ficheiro já deve existir."
 
@@ -635,7 +635,7 @@ msgstr "Fim"
 #: src/orage-appointment-window.c:545 src/orage-window-classic.c:490
 #: src/orage-window-next.c:898
 msgid "Due"
-msgstr "Vence"
+msgstr "Devido"
 
 #: src/orage-appointment-window.c:940
 msgid "Sound Files"
