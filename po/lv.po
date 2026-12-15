@@ -191,11 +191,11 @@ msgstr "Uzdevums"
 #: src/event-list.c:1367 src/orage-appointment-window.c:3580
 #: src/orage-import.c:70
 msgid "Journal"
-msgstr "Žurnāls"
+msgstr "Dienasgrāmata"
 
 #: src/event-list.c:1370
 msgid "Journal entries starting from:"
-msgstr "Žurnāla ieraksti, sākot no:"
+msgstr "Dienasgrāmatas ieraksti, sākot no:"
 
 #: src/event-list.c:1395
 msgid "Search"
@@ -244,7 +244,7 @@ msgstr ""
 "4. Atrodas datnē:\n"
 "   O = Orage, A = arhīvs, F = ārējs\n"
 "5. Tikšanās tips:\n"
-"   E = notikums, T = uzdevums, J = žurnāls"
+"   E = notikums, T = uzdevums, J = dienasgrāmata"
 
 #: src/ical-code.c:863
 msgid "Orage default alarm"
@@ -1007,7 +1007,7 @@ msgid ""
 "<b>Journal entry</b> used to record something that happened.\n"
 "For example: your mother called or the first snow arrived."
 msgstr ""
-"<b>Žurnāla ieraksts</b>, ar ko pierakstīt kādu notikušu lietu.\n"
+"<b>Dienasgrāmatas ieraksts</b>, ar ko pierakstīt kādu notikušu lietu.\n"
 "Piemēram: piezvanīja mamma vai uzsniga pirmais sniegs."
 
 #. location
@@ -1720,6 +1720,9 @@ msgid ""
 " 1 to show only the selected day, or a higher value to include additional "
 "days."
 msgstr ""
+"Dienu skaits, ko rādīt notikumu logā. Iestatiet 0, lai notikumus nerādītu, 1"
+" — lai rādītu tikai atlasīto dienu, vai lielāku vērtību, lai iekļautu "
+"papildu dienas."
 
 #: src/parameters.c:896
 msgid "Number of days to show in event window"
