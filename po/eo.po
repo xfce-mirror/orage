@@ -414,7 +414,7 @@ msgstr ""
 
 #: src/interface.c:1309 src/interface.c:1410
 msgid "Rename"
-msgstr ""
+msgstr "Alinomi"
 
 #: src/interface.c:1317
 msgid ""
@@ -539,7 +539,7 @@ msgstr ""
 #: src/orage-application.c:200
 #, c-format
 msgid "Please report bugs to <%s>."
-msgstr ""
+msgstr "Bonvolu denunci cimojn al <%s>."
 
 #: src/orage-application.c:783
 msgid "Open today's tasks"
@@ -1468,7 +1468,7 @@ msgstr ""
 
 #: src/orage-window-next.c:136
 msgid "_Quit"
-msgstr ""
+msgstr "_Eliri"
 
 #: src/orage-window-next.c:136
 msgid "Quit program"
