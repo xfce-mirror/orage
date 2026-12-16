@@ -6,17 +6,18 @@
 # Translators:
 # Iris Ilexiris <iris.ilexiris@gmail.com>, 2022
 # Robin van der Vliet <info@robinvandervliet.com>, 2022
-# Xfce Bot <transifex@xfce.org>, 2024
+# Xfce Bot <transifex@xfce.org>, 2025
 # Warut Bunprasert <warut.b@disroot.org>, 2025
+# Szafranek13 <szafranek13@proton.me>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: xfce-apps.orage\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-05-14 12:50+0200\n"
+"POT-Creation-Date: 2026-12-07 00:56+0100\n"
 "PO-Revision-Date: 2022-02-01 14:01+0000\n"
-"Last-Translator: Warut Bunprasert <warut.b@disroot.org>, 2025\n"
+"Last-Translator: Szafranek13 <szafranek13@proton.me>, 2026\n"
 "Language-Team: Esperanto (https://app.transifex.com/xfce/teams/16840/eo/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -25,51 +26,49 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. date only appointment
-#: src/event-list.c:186
+#: src/event-list.c:183
 msgid "All day"
 msgstr "Ĉiutage"
 
-#: src/event-list.c:617 src/event-list.c:1441
+#: src/event-list.c:607 src/event-list.c:1456
 msgid "Time"
 msgstr "Tempo"
 
-#: src/event-list.c:803
+#: src/event-list.c:789
 msgid "No rows have been selected."
 msgstr ""
 
-#: src/event-list.c:804
+#: src/event-list.c:790
 msgid "Click a row to select it and after that you can copy it."
 msgstr ""
 
-#: src/event-list.c:1016
-msgid ""
-"You will permanently remove all\n"
-"selected appointments."
+#: src/event-list.c:1014
+msgid "You will permanently remove all selected appointments."
 msgstr ""
 
-#: src/event-list.c:1017 src/orage-appointment-window.c:988
-#: src/orage-appointment-window.c:1634 src/parameters.c:687
+#: src/event-list.c:1015 src/orage-appointment-window.c:982
+#: src/orage-appointment-window.c:1645 src/parameters.c:644
 msgid "Do you want to continue?"
 msgstr "Ĉu vi volas daŭrigi?"
 
-#: src/event-list.c:1018 src/orage-appointment-window.c:1635
-#: src/parameters.c:688
+#: src/event-list.c:1016 src/orage-appointment-window.c:1646
+#: src/parameters.c:645
 msgid "No, cancel the removal"
 msgstr ""
 
-#: src/event-list.c:1019
+#: src/event-list.c:1017
 msgid "Yes, remove them"
 msgstr "Jes, forigi ilin"
 
-#: src/event-list.c:1078 src/functions.c:112
-#: src/orage-appointment-window.c:1732 src/orage-appointment-window.c:1747
-#: src/orage-week-window.c:530
+#: src/event-list.c:1077 src/orage-appointment-window.c:1744
+#: src/orage-appointment-window.c:1759 src/orage-month-view.c:181
+#: src/orage-week-window.c:565
 msgid "Pick the date"
 msgstr "Elektu daton"
 
-#: src/event-list.c:1080 src/event-list.c:1234 src/functions.c:114
-#: src/orage-appointment-window.c:1734 src/orage-appointment-window.c:1749
-#: src/orage-week-window.c:459 src/orage-week-window.c:532 src/tray_icon.c:391
+#: src/event-list.c:1079 src/event-list.c:1233
+#: src/orage-appointment-window.c:1746 src/orage-appointment-window.c:1761
+#: src/orage-week-window.c:494 src/orage-week-window.c:567 src/tray_icon.c:386
 msgid "Today"
 msgstr "Hodiaŭ"
 
@@ -78,405 +77,422 @@ msgstr "Hodiaŭ"
 #. File menu stuff
 #. ********* File menu *********
 #. File menu
-#: src/event-list.c:1135 src/interface.c:859
-#: src/orage-appointment-window.c:2906 src/orage-week-window.c:353
-#: src/orage-window.c:279
+#: src/event-list.c:1134 src/interface.c:865
+#: src/orage-appointment-window.c:2877 src/orage-week-window.c:388
+#: src/orage-window-classic.c:281 src/orage-window-next.c:129
 msgid "_File"
 msgstr "_Dosiero"
 
-#: src/event-list.c:1141 src/orage-appointment-window.c:2924
+#: src/event-list.c:1140 src/orage-appointment-window.c:2895
 msgid "D_uplicate"
 msgstr "D_uobligita"
 
 #. ********* View menu *********
 #. View menu
-#: src/event-list.c:1158 src/orage-week-window.c:363 src/orage-window.c:309
+#: src/event-list.c:1157 src/orage-week-window.c:398
+#: src/orage-window-classic.c:310 src/orage-window-next.c:141
 msgid "_View"
 msgstr "_Vidu"
 
 #. ********* Go menu   *********
-#: src/event-list.c:1177 src/orage-week-window.c:377
+#: src/event-list.c:1176 src/orage-week-window.c:412
 msgid "_Go"
 msgstr "_Ekiru"
 
-#: src/event-list.c:1223 src/orage-week-window.c:450
+#: src/event-list.c:1222 src/orage-week-window.c:485
+#: src/orage-window-next.c:130
 msgid "New"
 msgstr "Novan"
 
-#: src/event-list.c:1225 src/orage-appointment-window.c:3548
+#: src/event-list.c:1224 src/orage-appointment-window.c:3526
 msgid "Duplicate"
 msgstr "Duobligita"
 
-#: src/event-list.c:1227 src/orage-appointment-window.c:3553
+#: src/event-list.c:1226 src/orage-appointment-window.c:3531
 msgid "Delete"
 msgstr "Forigu"
 
-#: src/event-list.c:1232
+#: src/event-list.c:1231
 msgid "Back"
 msgstr "Reen"
 
-#: src/event-list.c:1236
+#: src/event-list.c:1235
 msgid "Forward"
 msgstr "Antaŭen"
 
-#: src/event-list.c:1241 src/orage-week-window.c:468
+#: src/event-list.c:1240 src/orage-week-window.c:503
+#: src/orage-window-next.c:132
 msgid "Refresh"
 msgstr "Refreŝigu"
 
-#: src/event-list.c:1243
+#: src/event-list.c:1242
 msgid "Find"
 msgstr ""
 
-#: src/event-list.c:1248 src/interface.c:877 src/orage-week-window.c:473
+#: src/event-list.c:1247 src/interface.c:883 src/orage-week-window.c:508
+#: src/orage-window-next.c:135
 msgid "Close"
 msgstr "Fermu"
 
-#: src/event-list.c:1250
+#: src/event-list.c:1249
 msgid "Dayview"
 msgstr ""
 
-#: src/event-list.c:1280 src/orage-appointment-window.c:3583
-#: src/orage-import.c:63
+#: src/event-list.c:1279 src/orage-appointment-window.c:3561
+#: src/orage-import.c:64
 msgid "Event"
 msgstr ""
 
-#: src/event-list.c:1285
+#: src/event-list.c:1284
 msgid "Extra days to show:"
 msgstr ""
 
-#: src/event-list.c:1299
+#: src/event-list.c:1298
 msgid "only first repeating"
 msgstr ""
 
 #: src/event-list.c:1307
 msgid ""
-"Check this if you only want to see the first repeating event. By default all are shown.\n"
-"Note that this also shows all urgencies.\n"
-"Note that repeating events may appear earlier in the list as the first occurrence only is listed."
+"Show only the <b>first occurrence</b> of repeating events.\n"
+"By default, all occurrences are shown.\n"
+"\n"
+"<b>Note:</b>\n"
+"- Urgencies are still shown for all events.\n"
+"- Repeating events may appear earlier in the list because only the first occurrence is displayed."
 msgstr ""
 
-#: src/event-list.c:1312
+#: src/event-list.c:1319
 msgid "also old"
 msgstr ""
 
-#: src/event-list.c:1317
+#: src/event-list.c:1325
 msgid ""
-"Check this if you want to see old events also. This can only be selected after 'only first repeating' is enabled to avoid very long lists.\n"
-"Note that extra days selection still defines if newer appointments are listed."
+"Show old events in the list.\n"
+"\n"
+"This option is only available when <b>Only first repeating</b> is enabled to avoid very long lists.\n"
+"\n"
+"<b>Note:</b> The extra days setting still controls how many future appointments are shown."
 msgstr ""
 
-#: src/event-list.c:1338 src/orage-appointment-window.c:3591
-#: src/orage-import.c:66
+#: src/event-list.c:1353 src/orage-appointment-window.c:3571
+#: src/orage-import.c:67
 msgid "Todo"
 msgstr ""
 
-#: src/event-list.c:1352 src/orage-appointment-window.c:3599
-#: src/orage-import.c:69
+#: src/event-list.c:1367 src/orage-appointment-window.c:3580
+#: src/orage-import.c:70
 msgid "Journal"
 msgstr ""
 
-#: src/event-list.c:1355
+#: src/event-list.c:1370
 msgid "Journal entries starting from:"
 msgstr ""
 
-#: src/event-list.c:1380
+#: src/event-list.c:1395
 msgid "Search"
 msgstr ""
 
-#: src/event-list.c:1383
+#: src/event-list.c:1398
 msgid "Search text "
 msgstr ""
 
-#: src/event-list.c:1449
+#: src/event-list.c:1464
 msgid "Flags"
 msgstr "Flagoj"
 
 #. title
-#: src/event-list.c:1457 src/orage-appointment-window.c:3610
+#: src/event-list.c:1472 src/orage-appointment-window.c:3593
+#: src/orage-window-classic.c:487 src/orage-window-classic.c:504
+#: src/orage-window-next.c:895 src/orage-window-next.c:913
 msgid "Title"
 msgstr "Titolo"
 
-#: src/event-list.c:1483
+#: src/event-list.c:1499
 msgid ""
 "Double click line to edit it.\n"
 "\n"
-"Flags in order:\n"
-"\t 1. Alarm: n=no alarm\n"
-"\t\t A=Alarm is set P=Persistent alarm is set\n"
-"\t 2. Recurrence: n=no recurrence\n"
-"\t\t H=Hourly D=Daily W=Weekly M=Monthly Y=Yearly\n"
-"\t 3. Type: f=free B=Busy\n"
-"\t 4. Located in file:\n"
-"\t\tO=Orage A=Archive F=Foreign\n"
-"\t 5. Appointment type:\n"
-"\t\tE=Event T=Todo J=Journal"
+"<b>Flags in order:</b>\n"
+"1. Alarm:\n"
+"   n = no alarm, A = alarm is set, P = persistent alarm is set\n"
+"2. Recurrence:\n"
+"   n = no recurrence, H = hourly, D = daily, W = weekly, M = monthly, Y = yearly\n"
+"3. Type:\n"
+"   f = free, B = busy\n"
+"4. Located in file:\n"
+"   O = Orage, A = archive, F = foreign\n"
+"5. Appointment type:\n"
+"   E = event, T = todo, J = journal"
 msgstr ""
 
-#: src/ical-code.c:881
+#: src/ical-code.c:863
 msgid "Orage default alarm"
 msgstr "Kalendara antaŭsupoza alarmo"
 
 #. to avoid timing problems when updating entry
 #. Create file chooser
-#: src/interface.c:262 src/orage-appointment-window.c:933 src/parameters.c:430
+#: src/interface.c:269 src/orage-appointment-window.c:932 src/parameters.c:390
 msgid "Select a file..."
 msgstr "Elektu dosieron..."
 
-#: src/interface.c:269
+#: src/interface.c:276
 msgid "Calendar files"
 msgstr "Kalendaraj dosieroj"
 
-#: src/interface.c:275 src/orage-appointment-window.c:948
+#: src/interface.c:282 src/orage-appointment-window.c:947
 msgid "All Files"
 msgstr "Ĉiuj dosieroj"
 
-#: src/interface.c:643
+#: src/interface.c:654
 msgid "Current foreign files"
 msgstr ""
 
-#: src/interface.c:666
+#: src/interface.c:677
 msgid "READ ONLY"
 msgstr ""
 
-#: src/interface.c:668
+#: src/interface.c:679
 msgid "READ WRITE"
 msgstr ""
 
-#: src/interface.c:673 src/orage-appointment-window.c:2359
+#: src/interface.c:684 src/orage-appointment-window.c:2331
 msgid "_Remove"
 msgstr "_Forigi"
 
-#: src/interface.c:692
+#: src/interface.c:703
 msgid "***** No foreign files *****"
 msgstr ""
 
-#: src/interface.c:707
+#: src/interface.c:718
 msgid "Foreign file add failed"
 msgstr ""
 
-#: src/interface.c:716
-msgid "Orage can only handle 10 foreign files. Limit reached."
+#: src/interface.c:725
+msgid "Orage can only handle 10 foreign files. Limit reached"
 msgstr ""
 
-#: src/interface.c:726
+#: src/interface.c:735
 msgid "Filename is empty."
 msgstr ""
 
-#: src/interface.c:736
+#: src/interface.c:745
 msgid "Name is empty."
 msgstr ""
 
-#: src/interface.c:747
+#: src/interface.c:755
 msgid "File does not exist."
 msgstr ""
 
-#: src/interface.c:759
+#: src/interface.c:766
 msgid "Same filename already exists in Orage."
 msgstr ""
 
-#: src/interface.c:770
+#: src/interface.c:776
 msgid "Same name already exists in Orage."
 msgstr ""
 
-#: src/interface.c:1023
+#: src/interface.c:1029
 msgid "Import/export"
 msgstr ""
 
-#: src/interface.c:1030
+#: src/interface.c:1036
 msgid "Import"
 msgstr ""
 
-#: src/interface.c:1038
+#: src/interface.c:1044
 msgid "Read from file:"
 msgstr ""
 
-#: src/interface.c:1048 src/interface.c:1094 src/interface.c:1269
-#: src/interface.c:1361 src/interface.c:1444
-#: src/orage-appointment-window.c:3947 src/parameters.c:435
-#: src/parameters.c:800 src/reminder.c:633
+#: src/interface.c:1054 src/interface.c:1103 src/interface.c:1287
+#: src/interface.c:1388 src/interface.c:1477
+#: src/orage-appointment-window.c:3948 src/parameters.c:395
+#: src/parameters.c:763 src/reminder.c:689
 msgid "_Open"
 msgstr "_Malfermi"
 
-#: src/interface.c:1055 src/interface.c:1101 src/interface.c:1275
-#: src/interface.c:1367 src/orage-appointment-window.c:4109
+#: src/interface.c:1061 src/interface.c:1110 src/interface.c:1294
+#: src/interface.c:1395 src/orage-appointment-window.c:4121
 msgid "_Save"
-msgstr ""
+msgstr "_Konservi"
 
-#: src/interface.c:1068
+#: src/interface.c:1075
 msgid ""
-"Separate filenames with comma(,).\n"
-" NOTE: comma is not valid character in filenames for Orage."
+"Separate filenames with commas.\n"
+"\n"
+"<b>Note:</b> Commas are not allowed in Orage filenames."
 msgstr ""
 
-#: src/interface.c:1073
+#: src/interface.c:1082
 msgid "Export"
 msgstr ""
 
-#: src/interface.c:1081
+#: src/interface.c:1090
 msgid "Write to file:"
 msgstr ""
 
-#: src/interface.c:1116 src/interface.c:1134
+#: src/interface.c:1125 src/interface.c:1143
 msgid "Select"
 msgstr "Elekti"
 
-#: src/interface.c:1121
+#: src/interface.c:1130
 msgid "All appointments"
 msgstr ""
 
-#: src/interface.c:1140
+#: src/interface.c:1149
 msgid "Named appointments:"
 msgstr ""
 
-#: src/interface.c:1159
+#: src/interface.c:1168
 msgid ""
-"Note that only main file appointments are read.\n"
-"Archived and Foreign events are not exported."
-msgstr ""
-
-#: src/interface.c:1162
-msgid ""
-"Note that only main file appointments are read.\n"
-"Foreign events are not exported."
-msgstr ""
-
-#: src/interface.c:1165
-msgid "You can easily drag these from event-list window."
-msgstr ""
-
-#: src/interface.c:1167
-msgid "Orage appointment UIDs separated by commas."
+"Only events from the main calendar file are exported.\n"
+"\n"
+"<b>Note:</b> Archived and foreign events are not included."
 msgstr ""
 
 #: src/interface.c:1173
+msgid ""
+"Only events from the main calendar file are exported.\n"
+"\n"
+"<b>Note:</b> Foreign events are not included."
+msgstr ""
+
+#: src/interface.c:1178
+msgid "You can easily drag these from event-list window."
+msgstr ""
+
+#: src/interface.c:1180
+msgid "Orage appointment UIDs separated by commas."
+msgstr ""
+
+#: src/interface.c:1186
 msgid "Archive"
 msgstr "Arkivo"
 
-#: src/interface.c:1182 src/interface.c:1204
-#: src/orage-appointment-window.c:4088
+#: src/interface.c:1195 src/interface.c:1217
+#: src/orage-appointment-window.c:4100
 msgid "_Execute"
 msgstr ""
 
-#: src/interface.c:1188
+#: src/interface.c:1201
 #, c-format
 msgid "Archive now (threshold: %d months)"
 msgstr ""
 
-#: src/interface.c:1199
-msgid "You can change archive threshold in parameters"
+#: src/interface.c:1212
+msgid "You can change archive threshold in parameters."
 msgstr ""
 
-#: src/interface.c:1211
+#: src/interface.c:1224
 msgid "Revert archive now"
 msgstr ""
 
-#: src/interface.c:1218
+#: src/interface.c:1232
 msgid ""
-"Return all archived events into main orage file and remove arch file.\n"
-"This is useful for example when doing export and moving orage\n"
-"appointments to another system."
+"<b>Restore all archived events</b> into the main Orage file and remove the archive file.\n"
+"\n"
+"This is useful, for example, when exporting or moving Orage appointments to another system."
 msgstr ""
 
-#: src/interface.c:1230
+#: src/interface.c:1246
 msgid "Orage files"
 msgstr ""
 
-#: src/interface.c:1237
+#: src/interface.c:1253
 msgid "Orage main calendar file"
 msgstr ""
 
-#: src/interface.c:1246 src/interface.c:1338
+#: src/interface.c:1262 src/interface.c:1364
 msgid "Current file:"
 msgstr ""
 
-#: src/interface.c:1258 src/interface.c:1350
+#: src/interface.c:1275 src/interface.c:1377
 msgid "New file:"
 msgstr ""
 
-#: src/interface.c:1285 src/interface.c:1377
+#: src/interface.c:1305 src/interface.c:1406
 msgid "Action options:"
 msgstr ""
 
-#: src/interface.c:1289 src/interface.c:1381
+#: src/interface.c:1309 src/interface.c:1410
 msgid "Rename"
 msgstr ""
 
-#: src/interface.c:1295
+#: src/interface.c:1317
 msgid ""
-"Orage internal file rename only.\n"
-"Does not touch external filesystem at all.\n"
-"New file must exist."
+"<b>Internal Orage file rename only.</b>\n"
+"\n"
+"External filesystem is not modified. The new file must already exist."
 msgstr ""
 
-#: src/interface.c:1299 src/interface.c:1388
+#: src/interface.c:1323 src/interface.c:1418
 msgid "Copy"
 msgstr ""
 
-#: src/interface.c:1305
+#: src/interface.c:1330
 msgid "Current file is copied and stays unmodified in the old place."
 msgstr ""
 
-#: src/interface.c:1309 src/interface.c:1395
+#: src/interface.c:1334 src/interface.c:1426
 msgid "Move"
 msgstr ""
 
-#: src/interface.c:1315
+#: src/interface.c:1341
 msgid "Current file is moved and vanishes from the old place."
 msgstr ""
 
-#: src/interface.c:1329
+#: src/interface.c:1355
 msgid "Archive file"
 msgstr "Arkiva dosiero"
 
-#: src/interface.c:1420
+#: src/interface.c:1452
 msgid "Foreign files"
 msgstr "Fremdaj dosieroj"
 
-#: src/interface.c:1427
+#: src/interface.c:1459
 msgid "Add new foreign file"
 msgstr "Aldoni novan fremdan dosieron"
 
-#: src/interface.c:1435
+#: src/interface.c:1467
 msgid "Foreign file:"
 msgstr "Fremda dosiero:"
 
-#: src/interface.c:1451 src/orage-appointment-window.c:2435
-#: src/parameters.c:1411
+#: src/interface.c:1484 src/orage-appointment-window.c:2404
+#: src/parameters.c:1392
 msgid "_Add"
 msgstr "_Aldoni"
 
-#: src/interface.c:1466
+#: src/interface.c:1499
 msgid "Visible name:"
 msgstr ""
 
-#: src/interface.c:1476
+#: src/interface.c:1509
 msgid "Read only"
 msgstr ""
 
-#: src/interface.c:1486
+#: src/interface.c:1519
 msgid ""
-"Set this if you want to make sure that this file is never modified by Orage.\n"
-"Note that modifying foreign files may make them incompatible with the original tool, where they came from!"
+"<b>Enable read-only mode</b> if you want to ensure that Orage never modifies this file.\n"
+"\n"
+"<b>Warning:</b> modifying foreign files may make them incompatible with the original application."
 msgstr ""
 
-#: src/interface.c:1488
+#: src/interface.c:1524
 msgid "This internal name is displayed to user instead of file name."
 msgstr ""
 
-#: src/interface.c:1502
+#: src/interface.c:1538
 msgid "Exchange data - Orage"
 msgstr ""
 
-#: src/main.c:53 src/orage-appointment-window.c:711
+#: src/main.c:52 src/orage-appointment-window.c:709
 #: org.xfce.orage.appdata.xml.in:7
 msgid "Orage"
 msgstr "Oraĝo"
 
-#: src/orage-about.c:47 org.xfce.orage.appdata.xml.in:8
+#: src/orage-about.c:44 org.xfce.orage.appdata.xml.in:8
 msgid "Orage is a time-managing application for the Xfce desktop environment"
 msgstr ""
 
-#: src/orage-about.c:54
+#: src/orage-about.c:51
 msgid "translator-credits"
 msgstr ""
 "Antono Vasiljev <antono.vasiljev@gmail.com>\n"
@@ -484,354 +500,359 @@ msgstr ""
 "Robin van der Vliet <info@robinvandervliet.com>\n"
 "Sylvain Vedrenne <gnu_sylvain@xfce.org>"
 
-#: src/orage-application.c:162
-#, c-format
-msgid ""
-"\tThis is %s version %s\n"
-"\n"
-msgstr ""
-
-#: src/orage-application.c:163
-msgid "\tReleased under the terms of the GNU General Public License.\n"
-msgstr ""
-
-#: src/orage-application.c:164
-#, c-format
-msgid "\tCompiled against GTK+-%d.%d.%d, "
-msgstr ""
-
-#: src/orage-application.c:166
-#, c-format
-msgid "using GTK+-%d.%d.%d.\n"
-msgstr ""
-
 #: src/orage-application.c:169
-#, c-format
-msgid "\tCompiled against libxfce4ui-%d.%d.%d, using libxfce4ui-%d.%d.%d.\n"
+msgid "Released under the terms of the GNU General Public License."
 msgstr ""
 
-#: src/orage-application.c:174
-msgid "\tUsing libnotify.\n"
+#: src/orage-application.c:171
+#, c-format
+msgid "Compiled against GTK+-%d.%d.%d, using GTK+-%d.%d.%d."
 msgstr ""
 
 #: src/orage-application.c:176
-msgid "\tNot using libnotify.\n"
-msgstr ""
-
-#: src/orage-application.c:179
-msgid "\tUsing automatic archiving.\n"
+#, c-format
+msgid "Compiled against libxfce4ui-%d.%d.%d, using libxfce4ui-%d.%d.%d."
 msgstr ""
 
 #: src/orage-application.c:181
-msgid "\tNot using archiving.\n"
+#, c-format
+msgid "Compiled against libical-%d.%d.%d."
 msgstr ""
 
-#: src/orage-application.c:692
+#: src/orage-application.c:186
+#, c-format
+msgid "Compiled against libnotify-%d.%d.%d."
+msgstr ""
+
+#: src/orage-application.c:189
+msgid "Not using libnotify."
+msgstr ""
+
+#: src/orage-application.c:194
+msgid "Using automatic archiving."
+msgstr ""
+
+#: src/orage-application.c:196
+msgid "Not using archiving."
+msgstr ""
+
+#: src/orage-application.c:200
+#, c-format
+msgid "Please report bugs to <%s>."
+msgstr ""
+
+#: src/orage-application.c:783
 msgid "Open today's tasks"
 msgstr ""
 
-#: src/orage-application.c:701
+#: src/orage-application.c:792
 msgid "Add new appointment"
 msgstr ""
 
-#: src/orage-application.c:710
+#: src/orage-application.c:801
 msgid "Show preferences form"
 msgstr ""
 
-#: src/orage-application.c:719
+#: src/orage-application.c:810
 msgid "Make Orage visible/unvisible"
 msgstr ""
 
-#: src/orage-application.c:728
+#: src/orage-application.c:819
 msgid "Add a foreign file"
 msgstr ""
 
-#: src/orage-application.c:737
+#: src/orage-application.c:828
 msgid "Remove a foreign file"
 msgstr ""
 
-#: src/orage-application.c:746
+#: src/orage-application.c:837
 msgid "Import appointments from file to Orage"
 msgstr ""
 
-#: src/orage-application.c:755
+#: src/orage-application.c:846
 msgid "Export appointments from Orage to file"
 msgstr ""
 
-#: src/orage-application.c:764
+#: src/orage-application.c:855
+msgid "Select logging backend (glib|orage)"
+msgstr ""
+
+#: src/orage-application.c:864
 msgid "Show version of Orage"
 msgstr ""
 
 #. if (gtk_toggle_button_get_active(
 #. GTK_TOGGLE_BUTTON(apptw->Type_journal_rb)))
 #. end time
-#: src/orage-appointment-window.c:527 src/orage-appointment-window.c:567
-#: src/orage-appointment-window.c:3644
+#: src/orage-appointment-window.c:525 src/orage-appointment-window.c:565
+#: src/orage-appointment-window.c:3627 src/orage-window-classic.c:507
+#: src/orage-window-next.c:916
 msgid "End"
 msgstr "Fino"
 
-#: src/orage-appointment-window.c:547
+#: src/orage-appointment-window.c:545 src/orage-window-classic.c:490
+#: src/orage-window-next.c:898
 msgid "Due"
 msgstr ""
 
-#: src/orage-appointment-window.c:941
+#: src/orage-appointment-window.c:940
 msgid "Sound Files"
 msgstr "Sonaj dosieroj"
 
-#: src/orage-appointment-window.c:987
+#: src/orage-appointment-window.c:981
 msgid "The appointment information has been modified."
 msgstr "La rendevua informo estis modifita"
 
-#: src/orage-appointment-window.c:989
+#: src/orage-appointment-window.c:983
 msgid "No, do not leave"
 msgstr ""
 
-#: src/orage-appointment-window.c:990
+#: src/orage-appointment-window.c:984
 msgid "Yes, ignore modifications and leave"
 msgstr ""
 
-#: src/orage-appointment-window.c:1019
+#: src/orage-appointment-window.c:1013
 msgid "The end of this appointment is earlier than the beginning."
 msgstr "La fino de tiu rendevuo estas pli frua ol la komenco!"
 
-#: src/orage-appointment-window.c:1432 src/orage-appointment-window.c:2221
+#: src/orage-appointment-window.c:1426 src/orage-appointment-window.c:2193
 msgid "Not set"
 msgstr ""
 
-#: src/orage-appointment-window.c:1477
+#: src/orage-appointment-window.c:1471
 msgid "Add new appointment to this file."
 msgstr ""
 
-#: src/orage-appointment-window.c:1478 src/orage-appointment-window.c:1532
+#: src/orage-appointment-window.c:1472 src/orage-appointment-window.c:1533
 msgid "Orage default file"
 msgstr ""
 
-#: src/orage-appointment-window.c:1570
+#: src/orage-appointment-window.c:1578
 msgid "Appointment addition failed."
 msgstr ""
 
-#: src/orage-appointment-window.c:1571
+#: src/orage-appointment-window.c:1579
 msgid ""
 "Error happened when adding appointment. Look more details from the log file."
 msgstr ""
 
-#: src/orage-appointment-window.c:1582
+#: src/orage-appointment-window.c:1591
 msgid "Appointment update failed."
 msgstr ""
 
-#: src/orage-appointment-window.c:1583
+#: src/orage-appointment-window.c:1592
 msgid ""
 "Look more details from the log file. (Perhaps file was updated external from"
 " Orage?)"
 msgstr ""
 
-#: src/orage-appointment-window.c:1633
+#: src/orage-appointment-window.c:1644
 msgid "This appointment will be permanently removed."
 msgstr "Tiu ĉi rendevuo estos permanente forigita."
 
-#: src/orage-appointment-window.c:1636
+#: src/orage-appointment-window.c:1647
 msgid "Yes, remove it"
 msgstr "Jes, forigi ĝin"
 
-#: src/orage-appointment-window.c:2173
+#: src/orage-appointment-window.c:2140
 msgid "This appointment does not exist."
 msgstr ""
 
-#: src/orage-appointment-window.c:2174
+#: src/orage-appointment-window.c:2141
 msgid "It was probably removed, please refresh your screen."
 msgstr ""
 
-#: src/orage-appointment-window.c:2386
+#: src/orage-appointment-window.c:2358
 msgid "Current categories"
 msgstr ""
 
-#: src/orage-appointment-window.c:2408
+#: src/orage-appointment-window.c:2380
 msgid "Add new category with color"
 msgstr ""
 
-#: src/orage-appointment-window.c:2419
+#: src/orage-appointment-window.c:2389
 msgid "Category:"
 msgstr ""
 
-#: src/orage-appointment-window.c:2463
+#: src/orage-appointment-window.c:2432
 msgid "Colors of categories - Orage"
 msgstr ""
 
-#: src/orage-appointment-window.c:2509
+#: src/orage-appointment-window.c:2479
 msgid "*** COPY ***"
 msgstr ""
 
-#: src/orage-appointment-window.c:2562 src/orage-appointment-window.c:3860
+#: src/orage-appointment-window.c:2532 src/orage-appointment-window.c:3855
 msgid "Before Start"
 msgstr ""
 
-#: src/orage-appointment-window.c:2562 src/orage-appointment-window.c:3860
+#: src/orage-appointment-window.c:2532 src/orage-appointment-window.c:3855
 msgid "Before End"
 msgstr ""
 
-#: src/orage-appointment-window.c:2562 src/orage-appointment-window.c:3861
+#: src/orage-appointment-window.c:2532 src/orage-appointment-window.c:3856
 msgid "After Start"
 msgstr ""
 
-#: src/orage-appointment-window.c:2562 src/orage-appointment-window.c:3861
+#: src/orage-appointment-window.c:2532 src/orage-appointment-window.c:3856
 msgid "After End"
 msgstr ""
 
 #. window title
-#: src/orage-appointment-window.c:2879
+#: src/orage-appointment-window.c:2850
 msgid "New appointment - Orage"
 msgstr "Novan rendevuon - Oraĝo"
 
-#: src/orage-appointment-window.c:2912
+#: src/orage-appointment-window.c:2883
 msgid "Sav_e and close"
 msgstr "_Konservu kaj fermu"
 
-#: src/orage-appointment-window.c:3227
+#: src/orage-appointment-window.c:3199
 msgid "first"
 msgstr ""
 
-#: src/orage-appointment-window.c:3227
+#: src/orage-appointment-window.c:3199
 msgid "second"
 msgstr ""
 
-#: src/orage-appointment-window.c:3227
+#: src/orage-appointment-window.c:3199
 msgid "third"
 msgstr ""
 
-#: src/orage-appointment-window.c:3227
+#: src/orage-appointment-window.c:3199
 msgid "fourth"
 msgstr ""
 
-#: src/orage-appointment-window.c:3227
+#: src/orage-appointment-window.c:3199
 msgid "last"
 msgstr ""
 
-#: src/orage-appointment-window.c:3237
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Monday"
 msgstr ""
 
-#: src/orage-appointment-window.c:3237
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Tuesday"
 msgstr ""
 
-#: src/orage-appointment-window.c:3237
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Wednesday"
 msgstr ""
 
-#: src/orage-appointment-window.c:3237
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Thursday"
 msgstr ""
 
-#: src/orage-appointment-window.c:3237
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
 msgid "Friday"
 msgstr ""
 
-#: src/orage-appointment-window.c:3238
+#: src/orage-appointment-window.c:3210 src/orage-month-view.c:340
 msgid "Saturday"
 msgstr ""
 
-#: src/orage-appointment-window.c:3238
+#: src/orage-appointment-window.c:3210 src/orage-month-view.c:340
 msgid "Sunday"
 msgstr ""
 
-#: src/orage-appointment-window.c:3251 src/orage-appointment-window.c:3284
-#: src/orage-appointment-window.c:3391 src/orage-appointment-window.c:3425
+#: src/orage-appointment-window.c:3223 src/orage-appointment-window.c:3256
+#: src/orage-appointment-window.c:3363 src/orage-appointment-window.c:3397
 msgid "Every"
 msgstr ""
 
-#: src/orage-appointment-window.c:3256
+#: src/orage-appointment-window.c:3228
 msgid "day(s)"
 msgstr ""
 
-#: src/orage-appointment-window.c:3273
+#: src/orage-appointment-window.c:3245
 msgid "Mon"
 msgstr "lu"
 
-#: src/orage-appointment-window.c:3273
+#: src/orage-appointment-window.c:3245
 msgid "Tue"
 msgstr "ma"
 
-#: src/orage-appointment-window.c:3273
+#: src/orage-appointment-window.c:3245
 msgid "Wed"
 msgstr "me"
 
-#: src/orage-appointment-window.c:3273
+#: src/orage-appointment-window.c:3245
 msgid "Thu"
 msgstr "ĵa"
 
-#: src/orage-appointment-window.c:3273
+#: src/orage-appointment-window.c:3245
 msgid "Fri"
 msgstr "ve"
 
-#: src/orage-appointment-window.c:3273
+#: src/orage-appointment-window.c:3245
 msgid "Sat"
 msgstr "sa"
 
-#: src/orage-appointment-window.c:3273
+#: src/orage-appointment-window.c:3245
 msgid "Sun"
 msgstr "di"
 
-#: src/orage-appointment-window.c:3291
+#: src/orage-appointment-window.c:3263
 msgid "week(s) on:"
 msgstr ""
 
-#: src/orage-appointment-window.c:3327
+#: src/orage-appointment-window.c:3299
 msgid "From the beginning of the month:"
 msgstr ""
 
-#: src/orage-appointment-window.c:3340
+#: src/orage-appointment-window.c:3312
 msgid "From the end of the month:"
 msgstr ""
 
-#: src/orage-appointment-window.c:3353
+#: src/orage-appointment-window.c:3325
 msgid "Every:"
 msgstr ""
 
-#: src/orage-appointment-window.c:3381
+#: src/orage-appointment-window.c:3353
 msgid "January"
 msgstr ""
 
-#: src/orage-appointment-window.c:3381
+#: src/orage-appointment-window.c:3353
 msgid "February"
 msgstr ""
 
-#: src/orage-appointment-window.c:3381
+#: src/orage-appointment-window.c:3353
 msgid "March"
 msgstr ""
 
-#: src/orage-appointment-window.c:3381
+#: src/orage-appointment-window.c:3353
 msgid "April"
 msgstr ""
 
-#: src/orage-appointment-window.c:3381
+#: src/orage-appointment-window.c:3353
 msgid "May"
 msgstr ""
 
-#: src/orage-appointment-window.c:3382
+#: src/orage-appointment-window.c:3354
 msgid "June"
 msgstr ""
 
-#: src/orage-appointment-window.c:3382
+#: src/orage-appointment-window.c:3354
 msgid "July"
 msgstr ""
 
-#: src/orage-appointment-window.c:3382
+#: src/orage-appointment-window.c:3354
 msgid "August"
 msgstr ""
 
-#: src/orage-appointment-window.c:3382
+#: src/orage-appointment-window.c:3354
 msgid "September"
 msgstr ""
 
-#: src/orage-appointment-window.c:3382
+#: src/orage-appointment-window.c:3354
 msgid "October"
 msgstr ""
 
-#: src/orage-appointment-window.c:3383
+#: src/orage-appointment-window.c:3355
 msgid "November"
 msgstr ""
 
-#: src/orage-appointment-window.c:3383
+#: src/orage-appointment-window.c:3355
 msgid "December"
 msgstr ""
 
@@ -839,206 +860,215 @@ msgstr ""
 #. * "second Thursday of August". In some languages ​​it is not necessary to
 #. use
 #. * the string "of", it can be replaced with an empty string.
-#: src/orage-appointment-window.c:3399
+#: src/orage-appointment-window.c:3371
 msgid "of"
 msgstr ""
 
-#: src/orage-appointment-window.c:3430
+#: src/orage-appointment-window.c:3402
 msgid "hour(s)"
 msgstr ""
 
-#: src/orage-appointment-window.c:3466
+#: src/orage-appointment-window.c:3438
 msgid "Repeat forever"
 msgstr "Ripetu ĉiam"
 
-#: src/orage-appointment-window.c:3471
+#: src/orage-appointment-window.c:3443
 msgid "Repeat"
 msgstr ""
 
-#: src/orage-appointment-window.c:3479 src/orage-appointment-window.c:3975
+#: src/orage-appointment-window.c:3451 src/orage-appointment-window.c:3976
 msgid "times"
 msgstr "foje"
 
-#: src/orage-appointment-window.c:3485
+#: src/orage-appointment-window.c:3457
 msgid "Repeat until"
 msgstr ""
 
 #. start time
-#: src/orage-appointment-window.c:3503 src/orage-appointment-window.c:3629
-#: src/orage-week-window.c:886
+#: src/orage-appointment-window.c:3475 src/orage-appointment-window.c:3612
+#: src/orage-week-window.c:967 src/orage-window-classic.c:489
+#: src/orage-window-classic.c:506 src/orage-window-next.c:897
+#: src/orage-window-next.c:915
 msgid "Start"
 msgstr "Komenco"
 
 #. completed (only for TODO)
-#: src/orage-appointment-window.c:3508 src/orage-appointment-window.c:3697
+#: src/orage-appointment-window.c:3480 src/orage-appointment-window.c:3680
 msgid "Completed"
-msgstr ""
+msgstr "Finita"
 
-#: src/orage-appointment-window.c:3511
+#: src/orage-appointment-window.c:3484
 msgid ""
-"TODO reoccurs regularly starting on start time and repeating after each "
-"interval no matter when it was last completed"
+"<b>Recurrence is based on the start time.</b>\n"
+"The TODO repeats at regular intervals regardless of when it was last completed."
 msgstr ""
 
-#: src/orage-appointment-window.c:3513
+#: src/orage-appointment-window.c:3488
 msgid ""
-"TODO reoccurrency is based on complete time and repeats after the interval counted from the last completed time.\n"
-"(Note that you can not tell anything about the history of the TODO since reoccurrence base changes after each completion.)"
+"<b>Recurrence is based on the completion time.</b>\n"
+"The TODO repeats after the interval counted from the last completion time.\n"
+"\n"
+"<b>Note:</b> the TODO history cannot be determined because the recurrence base changes after each completion."
 msgstr ""
 
-#: src/orage-appointment-window.c:3539
+#: src/orage-appointment-window.c:3517
 msgid "Save"
 msgstr "Konservu"
 
-#: src/orage-appointment-window.c:3541
+#: src/orage-appointment-window.c:3519
 msgid "Save and close"
 msgstr "Konservu kaj fermu"
 
-#: src/orage-appointment-window.c:3546
+#: src/orage-appointment-window.c:3524
 msgid "Revert"
 msgstr "Reversu"
 
-#: src/orage-appointment-window.c:3571
+#: src/orage-appointment-window.c:3549
 msgid "Free"
 msgstr "Libera"
 
-#: src/orage-appointment-window.c:3571
+#: src/orage-appointment-window.c:3549
 msgid "Busy"
 msgstr "Okupita"
 
-#: src/orage-appointment-window.c:3575
+#: src/orage-appointment-window.c:3553
 msgid "General"
 msgstr "Ĝeneralaĵoj"
 
 #. type
-#: src/orage-appointment-window.c:3581
+#: src/orage-appointment-window.c:3559
 msgid "Type"
+msgstr "Tipo"
+
+#: src/orage-appointment-window.c:3567
+msgid ""
+"<b>Event</b> that happens at a specific time.\n"
+"For example: meeting, birthday, or TV show."
 msgstr ""
 
-#: src/orage-appointment-window.c:3588
+#: src/orage-appointment-window.c:3576
 msgid ""
-"Event that will happen sometime. For example:\n"
-"Meeting or birthday or TV show."
+"<b>Task or reminder</b> that should be completed sometime.\n"
+"For example: wash your car or test a new version of Orage."
 msgstr ""
 
-#: src/orage-appointment-window.c:3596
+#: src/orage-appointment-window.c:3586
 msgid ""
-"Something that you should do sometime. For example:\n"
-"Wash your car or test new version of Orage."
-msgstr ""
-
-#: src/orage-appointment-window.c:3604
-msgid ""
-"Make a note that something happened. For example:\n"
-"Remark that your mother called or first snow came."
+"<b>Journal entry</b> used to record something that happened.\n"
+"For example: your mother called or the first snow arrived."
 msgstr ""
 
 #. location
-#: src/orage-appointment-window.c:3616 src/timezone_selection.c:234
-#: src/timezone_selection.c:239
+#: src/orage-appointment-window.c:3599 src/orage-window-classic.c:453
+#: src/orage-window-next.c:863 src/timezone_selection.c:230
+#: src/timezone_selection.c:235
 msgid "Location"
 msgstr "Loko"
 
-#: src/orage-appointment-window.c:3624
+#: src/orage-appointment-window.c:3607
 msgid "All day event"
 msgstr "Ĉiutaga evento"
 
-#: src/orage-appointment-window.c:3647
+#: src/orage-appointment-window.c:3630
 msgid "Set"
 msgstr ""
 
-#: src/orage-appointment-window.c:3671
+#: src/orage-appointment-window.c:3654
 msgid "Duration"
 msgstr "Daŭro"
 
-#: src/orage-appointment-window.c:3675 src/orage-appointment-window.c:3878
-#: src/reminder.c:604
+#: src/orage-appointment-window.c:3658 src/orage-appointment-window.c:3873
+#: src/reminder.c:660
 msgid "days"
 msgstr "tagoj"
 
-#: src/orage-appointment-window.c:3677 src/orage-appointment-window.c:3880
-#: src/reminder.c:606
+#: src/orage-appointment-window.c:3660 src/orage-appointment-window.c:3875
+#: src/reminder.c:662
 msgid "hours"
 msgstr "horoj"
 
-#: src/orage-appointment-window.c:3679 src/orage-appointment-window.c:3882
-#: src/reminder.c:608
+#: src/orage-appointment-window.c:3662 src/orage-appointment-window.c:3877
+#: src/reminder.c:664
 msgid "mins"
 msgstr "minutoj"
 
 #. Availability (only for EVENT)
-#: src/orage-appointment-window.c:3690
+#: src/orage-appointment-window.c:3673
 msgid "Availability"
 msgstr "Disponebleco"
 
-#: src/orage-appointment-window.c:3700
+#: src/orage-appointment-window.c:3683 src/orage-window-classic.c:491
+#: src/orage-window-next.c:899
 msgid "Done"
 msgstr "Finita"
 
 #. categories
-#: src/orage-appointment-window.c:3724
+#: src/orage-appointment-window.c:3707
 msgid "Categories"
 msgstr ""
 
-#: src/orage-appointment-window.c:3742
+#: src/orage-appointment-window.c:3726
 msgid ""
 "This is special category, which can be used to color this appointment in "
 "list views."
 msgstr ""
 
-#: src/orage-appointment-window.c:3743
+#: src/orage-appointment-window.c:3727
 msgid "_Colour"
 msgstr ""
 
-#: src/orage-appointment-window.c:3748
-msgid "update colors for categories."
+#: src/orage-appointment-window.c:3732
+msgid "Update colors for categories."
 msgstr ""
 
 #. priority
-#: src/orage-appointment-window.c:3754
+#: src/orage-appointment-window.c:3738
 msgid "Priority"
 msgstr ""
 
-#: src/orage-appointment-window.c:3758
+#: src/orage-appointment-window.c:3742
 msgid ""
-"If you set this 8 or bigger, the appointment is NOT shown on list windows.\n"
-"You can use that feature to unclutter your list windows, but it makes it more difficult to find this appointment.\n"
-"(Alarms will still fire normally.)\n"
-"(There is undocumented parameter so that you can change the default limit of 8.)"
+"<b>Priority 8 or higher</b> hides the appointment from list windows.\n"
+"\n"
+"This reduces clutter but may make the appointment harder to find.\n"
+"<b>Alarms still trigger normally.</b>\n"
+"The default limit of 8 can be changed using an undocumented parameter."
 msgstr ""
 
 #. note
-#: src/orage-appointment-window.c:3766
+#: src/orage-appointment-window.c:3754 src/orage-window-classic.c:466
+#: src/orage-window-next.c:873
 msgid "Note"
 msgstr "Noto"
 
-#: src/orage-appointment-window.c:3786
+#: src/orage-appointment-window.c:3774
 msgid ""
-"These shorthand commands take effect immediately:\n"
-"    <D> inserts current date in local date format\n"
-"    <T> inserts time\n"
-"    <DT> inserts date and time.\n"
+"<b>Shorthand commands (take effect immediately)</b>\n"
+"<b>&lt;D&gt;</b> inserts current date in local format\n"
+"<b>&lt;T&gt;</b> inserts current time\n"
+"<b>&lt;DT&gt;</b> inserts date and time\n"
 "\n"
-"These are converted only later when they are seen:\n"
-"    <&Ynnnn> is translated to current year minus nnnn.\n"
-"(This can be used for example in birthday reminders to tell how old the person will be.)"
+"<b>Delayed commands (processed later)</b>\n"
+"<b>&lt;&amp;Ynnnn&gt;</b> is replaced with current year minus nnnn\n"
+"Useful for example in birthday reminders (e.g. age calculation)."
 msgstr ""
 
-#: src/orage-appointment-window.c:3869
+#: src/orage-appointment-window.c:3864
 msgid "Alarm"
 msgstr "Alarmo"
 
 #. **** ALARM TIME ****
-#: src/orage-appointment-window.c:3875
+#: src/orage-appointment-window.c:3870
 msgid "Alarm time"
 msgstr ""
 
-#: src/orage-appointment-window.c:3899
+#: src/orage-appointment-window.c:3895
 msgid ""
-"Often you want to get alarm:\n"
-" 1) before Event start\n"
-" 2) before Todo end\n"
-" 3) after Todo start"
+"<b>Alarm timing options</b>\n"
+"You can trigger alarms:\n"
+"- before an event starts\n"
+"- before a TODO ends\n"
+"- after a TODO starts"
 msgstr ""
 
 #: src/orage-appointment-window.c:3904
@@ -1055,232 +1085,251 @@ msgstr ""
 msgid "Sound"
 msgstr "Sono"
 
-#: src/orage-appointment-window.c:3922 src/orage-appointment-window.c:4063
+#: src/orage-appointment-window.c:3922 src/orage-appointment-window.c:4064
 msgid "Use"
 msgstr ""
 
 #: src/orage-appointment-window.c:3927
-msgid "Select this if you want audible alarm"
+msgid "Select this if you want audible alarm."
 msgstr ""
 
 #: src/orage-appointment-window.c:3932
-msgid "Sound command is not set"
+msgid "Sound command is not set."
 msgstr ""
 
-#: src/orage-appointment-window.c:3960
+#: src/orage-appointment-window.c:3961
 msgid "Repeat alarm sound"
 msgstr "Ripetu la alarman sonon"
 
-#: src/orage-appointment-window.c:3991
+#: src/orage-appointment-window.c:3992
 msgid "sec interval"
 msgstr ""
 
 #. **** Display Alarm ****
-#: src/orage-appointment-window.c:4000
+#: src/orage-appointment-window.c:4001
 msgid "Visual"
 msgstr ""
 
-#: src/orage-appointment-window.c:4004
+#: src/orage-appointment-window.c:4005
 msgid "Use Orage window"
 msgstr ""
 
-#: src/orage-appointment-window.c:4006
-msgid "Select this if you want Orage window alarm"
+#: src/orage-appointment-window.c:4007
+msgid "Select this if you want Orage window alarm."
 msgstr ""
 
-#: src/orage-appointment-window.c:4018
+#: src/orage-appointment-window.c:4019
 msgid "Use notification"
 msgstr ""
 
-#: src/orage-appointment-window.c:4020
-msgid "Select this if you want notification alarm"
+#: src/orage-appointment-window.c:4021
+msgid "Select this if you want notification alarm."
 msgstr ""
 
-#: src/orage-appointment-window.c:4028
+#: src/orage-appointment-window.c:4029
 msgid "Set timeout"
 msgstr ""
 
-#: src/orage-appointment-window.c:4030
-msgid "Select this if you want notification to expire automatically"
+#: src/orage-appointment-window.c:4031
+msgid "Select this if you want notification to expire automatically."
 msgstr ""
 
-#: src/orage-appointment-window.c:4041
+#: src/orage-appointment-window.c:4042
 msgid "0 = system default expiration time"
 msgstr ""
 
-#: src/orage-appointment-window.c:4049
+#: src/orage-appointment-window.c:4050
 msgid "seconds"
 msgstr "sekundoj"
 
 #. **** Procedure Alarm ****
-#: src/orage-appointment-window.c:4059
+#: src/orage-appointment-window.c:4060
 msgid "Procedure"
 msgstr ""
 
-#: src/orage-appointment-window.c:4065
-msgid "Select this if you want procedure or script alarm"
+#: src/orage-appointment-window.c:4066
+msgid "Select this if you want procedure or script alarm."
 msgstr ""
 
-#: src/orage-appointment-window.c:4075
+#: src/orage-appointment-window.c:4078
 msgid ""
-"You must enter all escape etc characters yourself.\n"
-"This string is just given to shell to process.\n"
-"The following special commands are replaced at run time:\n"
-"\t<&T>  appointment title\n"
-"\t<&D>  appointment description\n"
-"\t<&AT> alarm time\n"
-"\t<&ST> appointment start time\n"
-"\t<&ET> appointment end time"
+"<b>Shell command processing</b>\n"
+"This string is passed directly to the shell, so you must handle all escaping yourself.\n"
+"\n"
+"The following placeholders are replaced at runtime:\n"
+"- &lt;&amp;T&gt;  appointment title\n"
+"- &lt;&amp;D&gt;  appointment description\n"
+"- &lt;&amp;AT&gt; alarm time\n"
+"- &lt;&amp;ST&gt; appointment start time\n"
+"- &lt;&amp;ET&gt; appointment end time"
 msgstr ""
 
-#: src/orage-appointment-window.c:4090
-msgid "Test this alarm by raising it now"
+#: src/orage-appointment-window.c:4102
+msgid "Test this alarm by raising it now."
 msgstr ""
 
-#: src/orage-appointment-window.c:4103
+#: src/orage-appointment-window.c:4115
 msgid "<b>Default alarm</b>"
 msgstr ""
 
-#: src/orage-appointment-window.c:4117
-msgid "Store current settings as default alarm"
+#: src/orage-appointment-window.c:4130
+msgid "Store current settings as default alarm."
 msgstr ""
 
-#: src/orage-appointment-window.c:4119
+#: src/orage-appointment-window.c:4132
 msgid "_Revert"
 msgstr ""
 
-#: src/orage-appointment-window.c:4127
-msgid "Set current settings from default alarm"
+#: src/orage-appointment-window.c:4141
+msgid "Set current settings from default alarm."
 msgstr ""
 
-#: src/orage-appointment-window.c:4192
+#: src/orage-appointment-window.c:4206
 msgid "None"
 msgstr "Nenia"
 
-#: src/orage-appointment-window.c:4192
+#: src/orage-appointment-window.c:4206
 msgid "Daily"
 msgstr "Tage"
 
-#: src/orage-appointment-window.c:4192
+#: src/orage-appointment-window.c:4206
 msgid "Weekly"
 msgstr "Semajne"
 
-#: src/orage-appointment-window.c:4193
+#: src/orage-appointment-window.c:4207
 msgid "Monthly"
 msgstr "Monate"
 
-#: src/orage-appointment-window.c:4193
+#: src/orage-appointment-window.c:4207
 msgid "Yearly"
 msgstr "Jare"
 
-#: src/orage-appointment-window.c:4193
+#: src/orage-appointment-window.c:4207
 msgid "Hourly"
 msgstr ""
 
-#: src/orage-appointment-window.c:4208
+#: src/orage-appointment-window.c:4222
 msgid "Recurrence"
 msgstr "Ripeteco"
 
 #. ****************************** Frequency *******************************
-#: src/orage-appointment-window.c:4215
+#: src/orage-appointment-window.c:4229
 msgid "Frequency"
 msgstr ""
 
 #. ****************************** Limit ***********************************
-#: src/orage-appointment-window.c:4256
+#: src/orage-appointment-window.c:4270
 msgid "Limit"
 msgstr ""
 
 #. ****************************** TODO base (only for TODOs) **************
-#: src/orage-appointment-window.c:4262
+#: src/orage-appointment-window.c:4276
 msgid "TODO base"
 msgstr ""
 
 #. exceptions
-#: src/orage-appointment-window.c:4269
+#: src/orage-appointment-window.c:4283
 msgid "Exceptions"
 msgstr ""
 
-#: src/orage-appointment-window.c:4295
+#: src/orage-appointment-window.c:4309
 msgid ""
-"Add more exception dates by clicking the calendar days below.\n"
-"Exception is either exclusion(-) or inclusion(+) depending on the selection.\n"
-"Remove by clicking the data."
+"<b>Exception dates</b>\n"
+"Add exception dates by clicking days in the calendar below.\n"
+"An exception can be either exclusion (-) or inclusion (+), depending on selection.\n"
+"Remove by clicking the date."
 msgstr ""
 
-#: src/orage-appointment-window.c:4306
+#: src/orage-appointment-window.c:4324
 msgid "Add excluded date (-)"
 msgstr ""
 
-#: src/orage-appointment-window.c:4308
-msgid "Excluded days are full days where this appointment is not happening"
+#: src/orage-appointment-window.c:4326
+msgid "Excluded days are full days where this appointment is not happening."
 msgstr ""
 
-#: src/orage-appointment-window.c:4315
+#: src/orage-appointment-window.c:4333
 msgid "Add included time (+)"
 msgstr ""
 
-#: src/orage-appointment-window.c:4317
+#: src/orage-appointment-window.c:4335
 msgid ""
 "Included times have same timezone than start time, but they may have "
-"different time"
+"different time."
 msgstr ""
 
 #. calendars showing the action days
-#: src/orage-appointment-window.c:4336
+#: src/orage-appointment-window.c:4354
 msgid "Action dates"
 msgstr ""
 
-#: src/orage-import.c:105
+#: src/orage-import.c:74
+msgid "Unsupported event type"
+msgstr ""
+
+#: src/orage-import.c:106
 msgid "<b>Summary</b>"
 msgstr ""
 
-#: src/orage-import.c:116
+#: src/orage-import.c:117
 msgid "<b>Type</b>"
 msgstr ""
 
-#: src/orage-import.c:131
+#: src/orage-import.c:132
 msgid "<b>Location</b>"
 msgstr ""
 
-#: src/orage-import.c:146
+#: src/orage-import.c:147
 msgid "<b>URL</b>"
 msgstr ""
 
-#: src/orage-import.c:165
+#: src/orage-import.c:166
 msgid "<b>All-day</b>"
 msgstr ""
 
-#: src/orage-import.c:180
+#: src/orage-import.c:181
 msgid "<b>From</b>"
 msgstr ""
 
-#: src/orage-import.c:195
+#: src/orage-import.c:196
 msgid "<b>To</b>"
 msgstr ""
 
-#: src/orage-import.c:209
+#: src/orage-import.c:210
 msgid "<b>Recurring</b>"
 msgstr ""
 
-#: src/orage-import.c:212
+#: src/orage-import.c:213
 msgid "Yes"
 msgstr ""
 
-#: src/orage-import.c:212
+#: src/orage-import.c:213
 msgid "No"
 msgstr ""
 
-#: src/orage-import.c:258
+#: src/orage-import.c:259
 msgid "Import calendar file"
 msgstr ""
 
-#: src/orage-import.c:260
+#: src/orage-import.c:261
 msgid "_Import"
 msgstr ""
 
-#: src/orage-import.c:269
+#: src/orage-import.c:270
 msgid "_Cancel"
+msgstr "_Nuligi"
+
+#. TRANSLATORS: "%B %Y" is used to display the month and year in the
+#. * calendar month view page, in "month year" format (for example,
+#. * "January 2025"). To use the "year month" format (e.g., "2025 January"),
+#. * use "%Y %B" instead.
+#: src/orage-month-view.c:272
+msgid "%B %Y"
+msgstr ""
+
+#. Setup title row.
+#: src/orage-month-view.c:541 src/orage-window-next.c:1121
+msgid "Week"
 msgstr ""
 
 #: src/orage-sync-edit-dialog.c:132
@@ -1300,406 +1349,478 @@ msgid "minutes"
 msgstr ""
 
 #: src/orage-sync-edit-dialog.c:141
-msgid "The name or description of this synchronization task"
+msgid "The name or description of this synchronization task."
 msgstr ""
 
 #: src/orage-sync-edit-dialog.c:144
-msgid "Command for synchronization"
+msgid "Command for synchronization."
 msgstr ""
 
 #: src/orage-sync-edit-dialog.c:147
-msgid "Synchronization period in minutes"
+msgid "Synchronization period in minutes."
 msgstr ""
 
-#: src/orage-sync-edit-dialog.c:166 src/parameters.c:1454 src/reminder.c:640
+#: src/orage-sync-edit-dialog.c:166 src/parameters.c:1435 src/reminder.c:696
 msgid "_Close"
 msgstr "_Fermi"
 
-#: src/orage-week-window.c:455
+#. Translate to calendar:week_start:0 if you want Sunday to be the first
+#. * day of the week to calendar:week_start:1 if you want Monday to be the
+#. * first day of the week, and so on.
+#: src/orage-time-utils.c:264
+msgid "calendar:week_start:0"
+msgstr ""
+
+#: src/orage-week-window.c:490
 msgid "Back one week"
 msgstr ""
 
-#: src/orage-week-window.c:457
+#: src/orage-week-window.c:492
 msgid "Back one day"
 msgstr ""
 
-#: src/orage-week-window.c:461
+#: src/orage-week-window.c:496
 msgid "Forward one day"
 msgstr ""
 
-#: src/orage-week-window.c:463
+#: src/orage-week-window.c:498
 msgid "Forward one week"
 msgstr ""
 
-#: src/orage-week-window.c:532
-msgid "_OK"
-msgstr ""
-
-#: src/orage-week-window.c:659
+#: src/orage-week-window.c:695
 msgid "Unknown"
 msgstr "Nekonata"
 
-#: src/orage-week-window.c:894
+#: src/orage-week-window.c:975
 msgid "Number of days to show"
 msgstr ""
 
-#: src/orage-week-window.c:1210
+#: src/orage-week-window.c:1280
 msgid "Orage - day view"
 msgstr ""
 
-#: src/orage-window.c:292
+#: src/orage-window-classic.c:294 src/orage-window-next.c:134
 msgid "_Exchange data"
 msgstr ""
 
 #. Edit menu
-#: src/orage-window.c:302
+#: src/orage-window-classic.c:304 src/orage-window-next.c:138
 msgid "_Edit"
 msgstr "_Modifu"
 
-#: src/orage-window.c:312
+#: src/orage-window-classic.c:313 src/orage-window-next.c:142
 msgid "View selected _date"
 msgstr "Vidu la elektitan _daton"
 
-#: src/orage-window.c:315
+#: src/orage-window-classic.c:316 src/orage-window-next.c:143
 msgid "View selected _week"
 msgstr ""
 
-#: src/orage-window.c:320
+#: src/orage-window-classic.c:321 src/orage-window-next.c:144
 msgid "Select _Today"
 msgstr "Elektu _Hodiaŭ"
 
 #. Help menu
 #. the rest
-#: src/orage-window.c:323 src/parameters.c:1451
+#: src/orage-window-classic.c:324 src/orage-window-next.c:146
+#: src/orage-window-next.c:147 src/parameters.c:1432
 msgid "_Help"
 msgstr "_Helpo"
 
-#: src/orage-window.c:385 src/reminder.c:967
+#: src/orage-window-classic.c:386 src/orage-window-next.c:792
+#: src/reminder.c:1028
 msgid "No title defined"
 msgstr ""
 
-#: src/orage-window.c:444
-#, c-format
-msgid " Location: %s\n"
-msgstr ""
-
-#: src/orage-window.c:454
-#, c-format
-msgid ""
-"\n"
-" Note:\n"
-"%s"
-msgstr ""
-
-#: src/orage-window.c:462
+#: src/orage-window-classic.c:476 src/orage-window-next.c:881
 msgid "Never"
 msgstr "Neniam"
 
-#: src/orage-window.c:470
-#, c-format
-msgid ""
-"Title: %s\n"
-"%s Start:\t%s\n"
-" Due:\t%s\n"
-" Done:\t%s%s"
-msgstr ""
-
-#: src/orage-window.c:477
-#, c-format
-msgid ""
-"Title: %s\n"
-"%s Start:\t%s\n"
-" End:\t%s%s"
-msgstr ""
-
-#: src/orage-window.c:558
+#: src/orage-window-classic.c:587
 msgid "<b>To do:</b>"
 msgstr ""
 
-#: src/orage-window.c:593
+#: src/orage-window-classic.c:624
 #, c-format
 msgid "<b>Events for %s:</b>"
 msgstr ""
 
-#: src/orage-window.c:603
+#: src/orage-window-classic.c:635
 #, c-format
 msgid "<b>Events for %s - %s:</b>"
 msgstr ""
 
-#: src/parameters.c:686
+#: src/orage-window-next.c:130
+msgid "Create a new appointment"
+msgstr ""
+
+#: src/orage-window-next.c:132
+msgid "Reload external files"
+msgstr ""
+
+#: src/orage-window-next.c:134
+msgid "Import/export data"
+msgstr ""
+
+#: src/orage-window-next.c:135
+msgid "Close window"
+msgstr ""
+
+#: src/orage-window-next.c:136
+msgid "_Quit"
+msgstr ""
+
+#: src/orage-window-next.c:136
+msgid "Quit program"
+msgstr ""
+
+#: src/orage-window-next.c:139
+msgid "_Preferences"
+msgstr "_Agordoj"
+
+#: src/orage-window-next.c:139 plugin/org.xfce.orage-settings.desktop.in:4
+msgid "Orage preferences"
+msgstr ""
+
+#: src/orage-window-next.c:142
+msgid "View selected date"
+msgstr ""
+
+#: src/orage-window-next.c:144
+msgid "Go to today"
+msgstr ""
+
+#: src/orage-window-next.c:147
+msgid "Display Orage user manual"
+msgstr ""
+
+#: src/orage-window-next.c:148
+msgid "_About"
+msgstr "_Pri"
+
+#: src/orage-window-next.c:148
+msgid "Display information about Orage"
+msgstr ""
+
+#: src/orage-window-next.c:375
+msgid "New event"
+msgstr ""
+
+#: src/orage-window-next.c:450
+#, c-format
+msgid "Events for %s:"
+msgstr ""
+
+#: src/orage-window-next.c:456
+#, c-format
+msgid "Events for %s - %s:"
+msgstr ""
+
+#: src/orage-window-next.c:665
+msgid "To do:"
+msgstr ""
+
+#: src/orage-window-next.c:1085
+msgid "Previous"
+msgstr ""
+
+#: src/orage-window-next.c:1105
+msgid "Next"
+msgstr ""
+
+#: src/orage-window-next.c:1119
+msgid "Day"
+msgstr ""
+
+#: src/orage-window-next.c:1124
+msgid "Month"
+msgstr ""
+
+#: src/orage-window-next.c:1127
+msgid "Year"
+msgstr ""
+
+#: src/parameters.c:643
 msgid "Remove selected synchronization task."
 msgstr ""
 
-#: src/parameters.c:689
+#: src/parameters.c:646
 msgid "Yes, remove"
 msgstr ""
 
-#: src/parameters.c:722
+#: src/parameters.c:684
 msgid "Main settings"
 msgstr ""
 
-#: src/parameters.c:728
+#: src/parameters.c:690
 msgid "Timezone"
 msgstr "Tempzono"
 
-#: src/parameters.c:749
+#: src/parameters.c:712
 msgid "You should always define your local timezone."
 msgstr ""
 
-#: src/parameters.c:757
+#: src/parameters.c:720
 msgid "Archive threshold (months)"
 msgstr ""
 
-#: src/parameters.c:770
+#: src/parameters.c:733
 msgid "(0 = no archiving)"
 msgstr ""
 
-#: src/parameters.c:774
+#: src/parameters.c:737
 msgid "Archiving is used to save time and space when handling events."
 msgstr ""
 
-#: src/parameters.c:782
+#: src/parameters.c:745
 msgid "Sound command"
 msgstr ""
 
-#: src/parameters.c:810
+#: src/parameters.c:773
 msgid "This command is given to shell to make sound in alarms."
 msgstr ""
 
-#: src/parameters.c:841
+#: src/parameters.c:805
 msgid "Calendar window"
 msgstr ""
 
-#: src/parameters.c:848
+#: src/parameters.c:812
 msgid "Calendar visual details"
 msgstr ""
 
-#: src/parameters.c:855
+#: src/parameters.c:819
+msgid "Use new user interface"
+msgstr ""
+
+#: src/parameters.c:821
+msgid "Enable the new interface layout (requires restart)."
+msgstr ""
+
+#: src/parameters.c:826
 msgid "Show borders"
 msgstr ""
 
-#: src/parameters.c:860
+#: src/parameters.c:835
 msgid "Show menu"
 msgstr ""
 
-#: src/parameters.c:868
+#: src/parameters.c:840
 msgid "Show day names"
 msgstr ""
 
-#: src/parameters.c:873
+#: src/parameters.c:849
 msgid "Show week numbers"
 msgstr ""
 
-#: src/parameters.c:881
+#: src/parameters.c:854
 msgid "Show month and year"
 msgstr ""
 
-#: src/parameters.c:901
+#: src/parameters.c:878
 msgid "Calendar info boxes"
 msgstr ""
 
-#: src/parameters.c:908
+#: src/parameters.c:885
 msgid "Show todo list"
 msgstr ""
 
-#: src/parameters.c:915
+#: src/parameters.c:892
+msgid ""
+"Number of days to show in the event window. Set to 0 to disable the display,"
+" 1 to show only the selected day, or a higher value to include additional "
+"days."
+msgstr ""
+
+#: src/parameters.c:896
 msgid "Number of days to show in event window"
 msgstr ""
 
-#: src/parameters.c:923
-msgid "0 = do not show event list at all"
-msgstr ""
-
-#: src/parameters.c:937
+#: src/parameters.c:918
 msgid "Calendar visibility"
 msgstr ""
 
-#: src/parameters.c:943
+#: src/parameters.c:924
 msgid "Show on all desktops"
 msgstr ""
 
-#: src/parameters.c:948
+#: src/parameters.c:929
 msgid "Keep on top"
 msgstr ""
 
-#: src/parameters.c:956
+#: src/parameters.c:937
 msgid "Show in taskbar"
 msgstr "Montru en la taskostrio"
 
-#: src/parameters.c:961
+#: src/parameters.c:942
 msgid "Show in pager"
 msgstr "Montru en la paĝilo"
 
-#: src/parameters.c:969
+#: src/parameters.c:950
 msgid "Show in systray"
 msgstr "Montru en la avizazono"
 
-#: src/parameters.c:997
+#: src/parameters.c:978
 msgid "Calendar start"
 msgstr "Lanĉo de la Kalendaro"
 
-#: src/parameters.c:1003
+#: src/parameters.c:984
 msgid "Show"
 msgstr "Montru"
 
-#: src/parameters.c:1019
+#: src/parameters.c:1000
 msgid "Hide"
 msgstr "Kaŝu"
 
-#: src/parameters.c:1036
+#: src/parameters.c:1017
 msgid "Minimized"
 msgstr "Malmaksimumigita"
 
-#: src/parameters.c:1062
+#: src/parameters.c:1043
 msgid "On calendar window open"
 msgstr ""
 
-#: src/parameters.c:1068
+#: src/parameters.c:1049
 msgid "Select today's date"
 msgstr ""
 
-#: src/parameters.c:1085
+#: src/parameters.c:1066
 msgid "Select previously selected date"
 msgstr ""
 
-#: src/parameters.c:1109
+#: src/parameters.c:1090
 msgid "Calendar day double click shows"
 msgstr ""
 
-#: src/parameters.c:1115
+#: src/parameters.c:1096
 msgid "Days view"
 msgstr ""
 
-#: src/parameters.c:1131
+#: src/parameters.c:1112
 msgid "Event list"
 msgstr ""
 
-#: src/parameters.c:1164
+#: src/parameters.c:1145
 msgid "Extra settings"
 msgstr ""
 
-#: src/parameters.c:1171
+#: src/parameters.c:1152
 msgid "Event list window"
 msgstr ""
 
-#: src/parameters.c:1178
+#: src/parameters.c:1159
 msgid "Number of extra days to show in event list"
 msgstr ""
 
-#: src/parameters.c:1188
+#: src/parameters.c:1169
 msgid ""
 "This is just the default value, you can change it in the actual eventlist "
 "window."
 msgstr ""
 
-#: src/parameters.c:1196
+#: src/parameters.c:1177
 msgid "Show only first repeating event"
 msgstr ""
 
-#: src/parameters.c:1213
+#: src/parameters.c:1194
 msgid "Day view window default first day"
 msgstr ""
 
-#: src/parameters.c:1220
+#: src/parameters.c:1201
 msgid "First day of week"
 msgstr ""
 
-#: src/parameters.c:1237
+#: src/parameters.c:1218
 msgid "Selected day"
 msgstr "Elektita tago"
 
-#: src/parameters.c:1260 src/parameters.c:1267
+#: src/parameters.c:1241 src/parameters.c:1248
 msgid "Use wakeup timer"
 msgstr ""
 
-#: src/parameters.c:1275
+#: src/parameters.c:1256
 msgid ""
 "Use this timer if Orage has problems waking up properly after suspend or "
 "hibernate. (For example tray icon not refreshed or alarms not firing.)"
 msgstr ""
 
-#: src/parameters.c:1285
+#: src/parameters.c:1266
 msgid "Foreign file default visual alarm"
 msgstr ""
 
-#: src/parameters.c:1292
+#: src/parameters.c:1273
 msgid "Orage window"
 msgstr ""
 
-#: src/parameters.c:1309
+#: src/parameters.c:1290
 msgid "Notify notification"
 msgstr ""
 
-#: src/parameters.c:1332
+#: src/parameters.c:1313
 msgid "Always quit when asked to close"
 msgstr ""
 
-#: src/parameters.c:1339
+#: src/parameters.c:1320
 msgid "Always quit"
 msgstr ""
 
-#: src/parameters.c:1346
+#: src/parameters.c:1327
 msgid ""
 "By default Orage stays open in the background when asked to close. This "
 "option changes Orage to quit and never stay in background when it is asked "
 "to close."
 msgstr ""
 
-#: src/parameters.c:1399
+#: src/parameters.c:1380
 msgid "Synchronization settings"
 msgstr ""
 
-#: src/parameters.c:1405
+#: src/parameters.c:1386
 msgid "Synchronization sources"
 msgstr ""
 
-#: src/parameters.c:1431 org.xfce.orage.desktop.in:26
+#: src/parameters.c:1412 org.xfce.orage.desktop.in:26
 msgid "Orage Preferences"
 msgstr "Parametroj de Oraĝo"
 
-#: src/reminder.c:419
+#: src/reminder.c:475
 msgid "Reminder"
 msgstr ""
 
-#: src/reminder.c:442
+#: src/reminder.c:498
 msgid "Open"
 msgstr "Malfermi"
 
-#: src/reminder.c:447
+#: src/reminder.c:503
 msgid "Silence"
 msgstr ""
 
-#: src/reminder.c:565
+#: src/reminder.c:621
 msgid "Reminder - Orage"
 msgstr ""
 
-#: src/reminder.c:648
+#: src/reminder.c:704
 msgid "_Stop"
-msgstr ""
+msgstr "_Halti"
 
-#: src/reminder.c:656
+#: src/reminder.c:712
 msgid "Postpone"
 msgstr ""
 
-#: src/reminder.c:658
-msgid "Remind me again after the specified time"
+#: src/reminder.c:714
+msgid "Remind me again after the specified time."
 msgstr ""
 
-#: src/reminder.c:935
+#: src/reminder.c:998
 msgid "Next active alarms:"
 msgstr ""
 
-#: src/reminder.c:974
+#: src/reminder.c:1040
 #, c-format
-msgid ""
-"\n"
-"%02d d %02d h %02d min to: %s"
+msgid "<span weight=\"bold\">%1$02d d %2$02d h %3$02d min to:</span> %4$s"
 msgstr ""
 
-#: src/reminder.c:988
-msgid ""
-"\n"
-"No active alarms found"
+#: src/reminder.c:1057
+msgid "No active alarms found"
 msgstr ""
 
 #: src/timezone_names.c:31
@@ -3946,46 +4067,46 @@ msgstr ""
 msgid "US/Samoa"
 msgstr ""
 
-#: src/timezone_selection.c:147
+#: src/timezone_selection.c:143
 #, c-format
 msgid "%d hour %d mins"
 msgstr "%d horoj kaj %d minutoj"
 
-#: src/timezone_selection.c:150
+#: src/timezone_selection.c:146
 #, c-format
 msgid "%d hour"
 msgstr ""
 
-#: src/timezone_selection.c:152
+#: src/timezone_selection.c:148
 #, c-format
 msgid "%d mins"
 msgstr "%d minutoj"
 
-#: src/timezone_selection.c:158
+#: src/timezone_selection.c:154
 msgid "backward"
 msgstr ""
 
-#: src/timezone_selection.c:161
+#: src/timezone_selection.c:157
 msgid "forward"
 msgstr ""
 
-#: src/timezone_selection.c:185
+#: src/timezone_selection.c:181
 msgid "not changed"
 msgstr ""
 
-#: src/timezone_selection.c:186
+#: src/timezone_selection.c:182
 msgid "not changing"
 msgstr ""
 
-#: src/timezone_selection.c:245
+#: src/timezone_selection.c:241
 msgid "GMT Offset"
 msgstr ""
 
-#: src/timezone_selection.c:251
+#: src/timezone_selection.c:247
 msgid "Previous/Next Change"
 msgstr ""
 
-#: src/timezone_selection.c:256
+#: src/timezone_selection.c:252
 msgid "Country"
 msgstr ""
 
@@ -3994,36 +4115,32 @@ msgstr ""
 #. done very seldom and we do not want to allow "floating" here.
 #. This test is ugly, but it is not worth an extra parameter.
 #. this is normal appointment
-#: src/timezone_selection.c:288 src/timezone_selection.c:297
-#: src/timezone_selection.c:308
+#: src/timezone_selection.c:284 src/timezone_selection.c:293
+#: src/timezone_selection.c:304
 msgid "Pick timezone"
 msgstr "Elektu tempzonon"
 
-#: src/timezone_selection.c:291 src/timezone_selection.c:300
-#: src/timezone_selection.c:311
+#: src/timezone_selection.c:287 src/timezone_selection.c:296
+#: src/timezone_selection.c:307
 msgid "Change mode"
 msgstr ""
 
-#: src/timezone_selection.c:292 src/timezone_selection.c:301
-#: src/timezone_selection.c:312 src/timezone_selection.c:351
+#: src/timezone_selection.c:288 src/timezone_selection.c:297
+#: src/timezone_selection.c:308 src/timezone_selection.c:346
 msgid "UTC"
 msgstr "UTC"
 
 #. NOTE: this exists only if ical timezones are being used
-#: src/timezone_selection.c:302 src/timezone_selection.c:356
+#: src/timezone_selection.c:298 src/timezone_selection.c:351
 msgid "floating"
 msgstr "flosanta"
 
-#: src/tray_icon.c:399
+#: src/tray_icon.c:394
 msgid "New appointment"
 msgstr "Novan rendevuon"
 
-#: src/tray_icon.c:415
+#: src/tray_icon.c:410
 msgid "Quit"
-msgstr ""
-
-#: plugin/org.xfce.orage-settings.desktop.in:4
-msgid "Orage preferences"
 msgstr ""
 
 #: plugin/org.xfce.orage-settings.desktop.in:5
