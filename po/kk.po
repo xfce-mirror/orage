@@ -26,7 +26,7 @@ msgstr ""
 #. date only appointment
 #: src/event-list.c:183
 msgid "All day"
-msgstr "Толық күн"
+msgstr "Күні бойы"
 
 #: src/event-list.c:607 src/event-list.c:1456
 msgid "Time"
@@ -42,12 +42,12 @@ msgstr "Жолды таңдау үшін оны шертіңіз, содан к�
 
 #: src/event-list.c:1014
 msgid "You will permanently remove all selected appointments."
-msgstr "Барлық таңдалған кездесулерді толығымен өшіресіз."
+msgstr "Таңдалған кездесулердің барлығы толығымен өшіріледі."
 
 #: src/event-list.c:1015 src/orage-appointment-window.c:982
 #: src/orage-appointment-window.c:1645 src/parameters.c:644
 msgid "Do you want to continue?"
-msgstr "Жалғастыруды қалайсыз ба?"
+msgstr "Жалғастыру керек пе?"
 
 #: src/event-list.c:1016 src/orage-appointment-window.c:1646
 #: src/parameters.c:645
@@ -90,7 +90,7 @@ msgstr "_Көшірмесін жасау"
 #: src/event-list.c:1157 src/orage-week-window.c:398
 #: src/orage-window-classic.c:310 src/orage-window-next.c:141
 msgid "_View"
-msgstr "Тү_рі"
+msgstr "Кө_рініс"
 
 #. ********* Go menu   *********
 #: src/event-list.c:1176 src/orage-week-window.c:412
@@ -104,7 +104,7 @@ msgstr "Жаңа"
 
 #: src/event-list.c:1224 src/orage-appointment-window.c:3526
 msgid "Duplicate"
-msgstr "Қосарландыру"
+msgstr "Көшірме жасау"
 
 #: src/event-list.c:1226 src/orage-appointment-window.c:3531
 msgid "Delete"
@@ -147,7 +147,7 @@ msgstr "Көрсетілетін қосымша күндер:"
 
 #: src/event-list.c:1298
 msgid "only first repeating"
-msgstr "тек бірінші қайталану"
+msgstr "тек бірінші қайталануы"
 
 #: src/event-list.c:1307
 msgid ""
@@ -158,16 +158,16 @@ msgid ""
 "- Urgencies are still shown for all events.\n"
 "- Repeating events may appear earlier in the list because only the first occurrence is displayed."
 msgstr ""
-"Қайталанатын оқиғалардың тек <b>алғашқы кездесуін</b> көрсету.\n"
-"Үнсіз келісім бойынша барлық кездесулер көрсетіледі.\n"
+"Қайталанатын оқиғалардың тек <b>бірінші қайталануын</b> көрсету.\n"
+"Бастапқыда барлық қайталануы көрсетіледі.\n"
 "\n"
 "<b>Ескертпе:</b>\n"
-"- Маңыздылықтар бәрібір барлық оқиғалар үшін көрсетіледі.\n"
-"- Тек алғашқы кездесу көрсетілгендіктен, қайталанатын оқиғалар тізімде ертерек көрінуі мүмкін."
+"- Барлық оқиғаның шұғылдық деңгейі бұрынғыдай көрсетіледі.\n"
+"- Тек бірінші қайталануы көрсетілгендіктен, оқиға тізімде ертерек көрінуі мүмкін."
 
 #: src/event-list.c:1319
 msgid "also old"
-msgstr "сондай-ақ ескілері"
+msgstr "бұрынғы оқиғаларды да көрсету"
 
 #: src/event-list.c:1325
 msgid ""
@@ -177,11 +177,11 @@ msgid ""
 "\n"
 "<b>Note:</b> The extra days setting still controls how many future appointments are shown."
 msgstr ""
-"Тізімде ескі оқиғаларды көрсету.\n"
+"Тізімде бұрынғы оқиғаларды көрсету.\n"
 "\n"
-"Бұл опция тізімдер тым ұзақ болмауы үшін тек <b>Тек алғашқы қайталанатын</b> іске қосылғанда ғана қолжетімді.\n"
+"Тізім тым ұзарып кетпеуі үшін бұл опция <b>Тек бірінші қайталануы</b> іске қосылғанда ғана қолжетімді.\n"
 "\n"
-"<b>Ескертпе:</b> Қосымша күндер баптауы бұрынғыша қанша болашақ кездесу көрсетілетінін басқарады."
+"<b>Ескертпе:</b> Алдағы кездесулердің қаншасы көрсетілетінін бұрынғыдай қосымша күндер баптауы анықтайды."
 
 #: src/event-list.c:1353 src/orage-appointment-window.c:3571
 #: src/orage-import.c:67
@@ -248,7 +248,7 @@ msgstr ""
 
 #: src/ical-code.c:863
 msgid "Orage default alarm"
-msgstr "Orage әдепкі дабылы"
+msgstr "Orage бағдарламасының бастапқы дабылы"
 
 #. to avoid timing problems when updating entry
 #. Create file chooser
@@ -270,15 +270,15 @@ msgstr "Ағымдағы сыртқы файлдар"
 
 #: src/interface.c:677
 msgid "READ ONLY"
-msgstr "ТЕК ОҚУ"
+msgstr "ТЕК ОҚУҒА АРНАЛҒАН"
 
 #: src/interface.c:679
 msgid "READ WRITE"
-msgstr "ОҚУ МЕН ЖАЗУ"
+msgstr "ОҚУ ЖӘНЕ ЖАЗУ"
 
 #: src/interface.c:684 src/orage-appointment-window.c:2331
 msgid "_Remove"
-msgstr "Ө_шіру"
+msgstr "Алып та_стау"
 
 #: src/interface.c:703
 msgid "***** No foreign files *****"
@@ -290,11 +290,11 @@ msgstr "Сыртқы файлды қосу сәтсіз аяқталды"
 
 #: src/interface.c:725
 msgid "Orage can only handle 10 foreign files. Limit reached"
-msgstr "Orage тек 10 сыртқы файлды өңдей алады. Шектеуге жетті"
+msgstr "Orage ең көбі 10 сыртқы файлды өңдей алады. Осы шекке жеттіңіз"
 
 #: src/interface.c:735
 msgid "Filename is empty."
-msgstr "Файл аты бос."
+msgstr "Файл атауы бос."
 
 #: src/interface.c:745
 msgid "Name is empty."
@@ -306,11 +306,11 @@ msgstr "Файл жоқ."
 
 #: src/interface.c:766
 msgid "Same filename already exists in Orage."
-msgstr "Orage ішінде дәл осындай файл аты бар."
+msgstr "Orage бағдарламасында мұндай файл атауы бар."
 
 #: src/interface.c:776
 msgid "Same name already exists in Orage."
-msgstr "Orage ішінде осындай ат бар."
+msgstr "Orage бағдарламасында мұндай атау бар."
 
 #: src/interface.c:1029
 msgid "Import/export"
@@ -318,7 +318,7 @@ msgstr "Импорт/экспорт"
 
 #: src/interface.c:1036
 msgid "Import"
-msgstr "Импорт"
+msgstr "Импорттау"
 
 #: src/interface.c:1044
 msgid "Read from file:"
@@ -348,7 +348,7 @@ msgstr ""
 
 #: src/interface.c:1082
 msgid "Export"
-msgstr "Экспорт"
+msgstr "Экспорттау"
 
 #: src/interface.c:1090
 msgid "Write to file:"
@@ -414,7 +414,7 @@ msgstr "Архив шегін параметрлер арқылы өзгерту
 
 #: src/interface.c:1224
 msgid "Revert archive now"
-msgstr "Архивті қазір қайтару"
+msgstr "Архивті қазір қалпына келтіру"
 
 #: src/interface.c:1232
 msgid ""
@@ -448,7 +448,7 @@ msgstr "Әрекет опциялары:"
 
 #: src/interface.c:1309 src/interface.c:1410
 msgid "Rename"
-msgstr "Атын ауыстыру"
+msgstr "Атын өзгерту"
 
 #: src/interface.c:1317
 msgid ""
@@ -503,7 +503,7 @@ msgstr "Көрінетін аты:"
 
 #: src/interface.c:1509
 msgid "Read only"
-msgstr "Тек оқу"
+msgstr "Тек оқуға арналған"
 
 #: src/interface.c:1519
 msgid ""
@@ -517,7 +517,7 @@ msgstr ""
 
 #: src/interface.c:1524
 msgid "This internal name is displayed to user instead of file name."
-msgstr "Бұл ішкі атау файл атының орнына пайдаланушыға көрсетіледі."
+msgstr "Пайдаланушыға файл атауының орнына осы ішкі атау көрсетіледі."
 
 #: src/interface.c:1538
 msgid "Exchange data - Orage"
@@ -544,23 +544,24 @@ msgstr "GNU General Public License шарттарымен шығарылған."
 #: src/orage-application.c:171
 #, c-format
 msgid "Compiled against GTK+-%d.%d.%d, using GTK+-%d.%d.%d."
-msgstr "GTK+-%d.%d.%d нұсқасымен жиналған, GTK+-%d.%d.%d қолданылуда."
+msgstr "GTK+-%d.%d.%d нұсқасымен құрастырылған, GTK+-%d.%d.%d қолданылуда."
 
 #: src/orage-application.c:176
 #, c-format
 msgid "Compiled against libxfce4ui-%d.%d.%d, using libxfce4ui-%d.%d.%d."
 msgstr ""
-"libxfce4ui-%d.%d.%d нұсқасымен жиналған, libxfce4ui-%d.%d.%d қолданылуда."
+"libxfce4ui-%d.%d.%d нұсқасымен құрастырылған, libxfce4ui-%d.%d.%d "
+"қолданылуда."
 
 #: src/orage-application.c:181
 #, c-format
 msgid "Compiled against libical-%d.%d.%d."
-msgstr "libical-%d.%d.%d нұсқасымен жиналған."
+msgstr "libical-%d.%d.%d нұсқасымен құрастырылған."
 
 #: src/orage-application.c:186
 #, c-format
 msgid "Compiled against libnotify-%d.%d.%d."
-msgstr "libnotify-%d.%d.%d нұсқасымен жиналған."
+msgstr "libnotify-%d.%d.%d нұсқасымен құрастырылған."
 
 #: src/orage-application.c:189
 msgid "Not using libnotify."
@@ -577,7 +578,7 @@ msgstr "Архивтеу қолданылмайды."
 #: src/orage-application.c:200
 #, c-format
 msgid "Please report bugs to <%s>."
-msgstr "Ақаулықтар жөнінде хабарлаңыз: <%s>."
+msgstr "Ақаулар туралы <%s> адресіне хабарлаңыз."
 
 #: src/orage-application.c:783
 msgid "Open today's tasks"
@@ -593,7 +594,7 @@ msgstr "Баптаулар формасын көрсету"
 
 #: src/orage-application.c:810
 msgid "Make Orage visible/unvisible"
-msgstr "Orage-ді көрінетін/көрінбейтін қылу"
+msgstr "Orage терезесін көрсету немесе жасыру"
 
 #: src/orage-application.c:819
 msgid "Add a foreign file"
@@ -601,7 +602,7 @@ msgstr "Сыртқы файлды қосу"
 
 #: src/orage-application.c:828
 msgid "Remove a foreign file"
-msgstr "Сыртқы файлды өшіру"
+msgstr "Сыртқы файлды тізімнен алып тастау"
 
 #: src/orage-application.c:837
 msgid "Import appointments from file to Orage"
@@ -643,7 +644,7 @@ msgstr "Кездесу туралы ақпарат өзгертілді."
 
 #: src/orage-appointment-window.c:983
 msgid "No, do not leave"
-msgstr "Жоқ, кетпеу"
+msgstr "Жоқ, қалу"
 
 #: src/orage-appointment-window.c:984
 msgid "Yes, ignore modifications and leave"
@@ -651,7 +652,7 @@ msgstr "Иә, өзгерістерді елемеу және шығу"
 
 #: src/orage-appointment-window.c:1013
 msgid "The end of this appointment is earlier than the beginning."
-msgstr "Бұл кездесудің аяқталуы басталуынан ертерек."
+msgstr "Кездесудің аяқталу уақыты басталу уақытынан ерте."
 
 #: src/orage-appointment-window.c:1426 src/orage-appointment-window.c:2193
 msgid "Not set"
@@ -663,7 +664,7 @@ msgstr "Бұл файлға жаңа кездесуді қосу."
 
 #: src/orage-appointment-window.c:1472 src/orage-appointment-window.c:1533
 msgid "Orage default file"
-msgstr "Orage әдепкі файлы"
+msgstr "Orage бастапқы файлы"
 
 #: src/orage-appointment-window.c:1578
 msgid "Appointment addition failed."
@@ -685,12 +686,12 @@ msgid ""
 "Look more details from the log file. (Perhaps file was updated external from"
 " Orage?)"
 msgstr ""
-"Толығырақ ақпаратты журнал файлынан қараңыз. (Файл Orage-ден тыс жерде "
-"жаңартылған болуы мүмкін бе?)"
+"Толық ақпаратты журнал файлынан қараңыз. Файл Orage бағдарламасынан тыс "
+"жаңартылған болуы мүмкін."
 
 #: src/orage-appointment-window.c:1644
 msgid "This appointment will be permanently removed."
-msgstr "Бұл кездесу біржола өшіріледі."
+msgstr "Бұл кездесу толығымен өшіріледі."
 
 #: src/orage-appointment-window.c:1647
 msgid "Yes, remove it"
@@ -702,7 +703,7 @@ msgstr "Бұл кездесу жоқ."
 
 #: src/orage-appointment-window.c:2141
 msgid "It was probably removed, please refresh your screen."
-msgstr "Ол өшірілген болуы мүмкін, экранды жаңартыңыз."
+msgstr "Кездесу өшірілген болуы мүмкін. Экранды жаңартыңыз."
 
 #: src/orage-appointment-window.c:2358
 msgid "Current categories"
@@ -718,7 +719,7 @@ msgstr "Санат:"
 
 #: src/orage-appointment-window.c:2432
 msgid "Colors of categories - Orage"
-msgstr "Санаттар түстері - Orage"
+msgstr "Санаттардың түстері — Orage"
 
 #: src/orage-appointment-window.c:2479
 msgid "*** COPY ***"
@@ -755,7 +756,7 @@ msgstr "бірінші"
 
 #: src/orage-appointment-window.c:3199
 msgid "second"
-msgstr "секунд"
+msgstr "екінші"
 
 #: src/orage-appointment-window.c:3199
 msgid "third"
@@ -804,7 +805,7 @@ msgstr "Әр"
 
 #: src/orage-appointment-window.c:3228
 msgid "day(s)"
-msgstr "күн(дер)"
+msgstr "күн"
 
 #: src/orage-appointment-window.c:3245
 msgid "Mon"
@@ -832,11 +833,11 @@ msgstr "Сн"
 
 #: src/orage-appointment-window.c:3245
 msgid "Sun"
-msgstr "Күн"
+msgstr "Жс"
 
 #: src/orage-appointment-window.c:3263
 msgid "week(s) on:"
-msgstr "апта(лар):"
+msgstr "апта:"
 
 #: src/orage-appointment-window.c:3299
 msgid "From the beginning of the month:"
@@ -908,7 +909,7 @@ msgstr "ішінен"
 
 #: src/orage-appointment-window.c:3402
 msgid "hour(s)"
-msgstr "сағат(тар)"
+msgstr "сағат"
 
 #: src/orage-appointment-window.c:3438
 msgid "Repeat forever"
@@ -932,12 +933,12 @@ msgstr "Мынаған дейін қайталау"
 #: src/orage-window-classic.c:506 src/orage-window-next.c:897
 #: src/orage-window-next.c:915
 msgid "Start"
-msgstr "Бастау"
+msgstr "Басталуы"
 
 #. completed (only for TODO)
 #: src/orage-appointment-window.c:3480 src/orage-appointment-window.c:3680
 msgid "Completed"
-msgstr "Аяқталған"
+msgstr "Аяқталуы"
 
 #: src/orage-appointment-window.c:3484
 msgid ""
@@ -969,7 +970,7 @@ msgstr "Сақтау және жабу"
 
 #: src/orage-appointment-window.c:3524
 msgid "Revert"
-msgstr "Қайтару"
+msgstr "Кері қайтару"
 
 #: src/orage-appointment-window.c:3549
 msgid "Free"
@@ -1009,8 +1010,8 @@ msgid ""
 "<b>Journal entry</b> used to record something that happened.\n"
 "For example: your mother called or the first snow arrived."
 msgstr ""
-"Болған жайтты жазу үшін қолданылатын <b>журнал жазбасы</b>.\n"
-"Мылы: анаңыз қоңырау шалды немесе бірінші қар жауды."
+"Болған жайтты тіркеуге арналған <b>журнал жазбасы</b>.\n"
+"Мысалы, анаңыз қоңырау шалды немесе алғашқы қар жауды."
 
 #. location
 #: src/orage-appointment-window.c:3599 src/orage-window-classic.c:453
@@ -1021,7 +1022,7 @@ msgstr "Орналасуы"
 
 #: src/orage-appointment-window.c:3607
 msgid "All day event"
-msgstr "Күні бойғы оқиға"
+msgstr "Күні бойына созылатын оқиға"
 
 #: src/orage-appointment-window.c:3630
 msgid "Set"
@@ -1029,7 +1030,7 @@ msgstr "Орнату"
 
 #: src/orage-appointment-window.c:3654
 msgid "Duration"
-msgstr "Уақыты"
+msgstr "Ұзақтық"
 
 #: src/orage-appointment-window.c:3658 src/orage-appointment-window.c:3873
 #: src/reminder.c:660
@@ -1049,7 +1050,7 @@ msgstr "мин"
 #. Availability (only for EVENT)
 #: src/orage-appointment-window.c:3673
 msgid "Availability"
-msgstr "Қол жетерлік"
+msgstr "Қолжетімділік"
 
 #: src/orage-appointment-window.c:3683 src/orage-window-classic.c:491
 #: src/orage-window-next.c:899
@@ -1066,8 +1067,8 @@ msgid ""
 "This is special category, which can be used to color this appointment in "
 "list views."
 msgstr ""
-"Бұл тізім көріністерінде осы кездесуді бояу үшін пайдалануға болатын арнайы "
-"категория."
+"Бұл арнайы санат тізімдерде осы кездесуді түспен ерекшелеуге мүмкіндік "
+"береді."
 
 #: src/orage-appointment-window.c:3727
 msgid "_Colour"
@@ -1080,7 +1081,7 @@ msgstr "Санаттар түстерін жаңарту."
 #. priority
 #: src/orage-appointment-window.c:3738
 msgid "Priority"
-msgstr "Приоритеті"
+msgstr "Басымдық"
 
 #: src/orage-appointment-window.c:3742
 msgid ""
@@ -1100,7 +1101,7 @@ msgstr ""
 #: src/orage-appointment-window.c:3754 src/orage-window-classic.c:466
 #: src/orage-window-next.c:873
 msgid "Note"
-msgstr "Қысқажазба"
+msgstr "Ескертпе"
 
 #: src/orage-appointment-window.c:3774
 msgid ""
@@ -1124,7 +1125,7 @@ msgstr ""
 
 #: src/orage-appointment-window.c:3864
 msgid "Alarm"
-msgstr "Оятқыш"
+msgstr "Дабыл"
 
 #. **** ALARM TIME ****
 #: src/orage-appointment-window.c:3870
@@ -1139,10 +1140,10 @@ msgid ""
 "- before a TODO ends\n"
 "- after a TODO starts"
 msgstr ""
-"<b>Дабыл уақытының опциялары</b>\n"
-"Дабылдарды келесі жағдайларда іске қосуға болады:\n"
-"- оқиға басталуына дейін\n"
-"- тапсырма аяқталуына дейін\n"
+"<b>Дабыл уақытын баптау</b>\n"
+"Дабылды мына уақытта іске қосуға болады:\n"
+"- оқиға басталғанға дейін\n"
+"- тапсырма аяқталғанға дейін\n"
 "- тапсырма басталғаннан кейін"
 
 #: src/orage-appointment-window.c:3904
@@ -1154,12 +1155,12 @@ msgid ""
 "Select this if you want Orage to remind you even if it has not been active "
 "when the alarm happened."
 msgstr ""
-"Егер Orage дабыл болған кезде белсенді болмаса да, оның сізге ескерткенін "
-"қаласаңыз, осыны таңдаңыз."
+"Дабыл уақыты келгенде Orage іске қосылмаған болса да, кейін ескерту алу үшін"
+" осыны таңдаңыз."
 
 #: src/orage-appointment-window.c:3918
 msgid "Sound"
-msgstr "Дыбыстар"
+msgstr "Дыбыс"
 
 #: src/orage-appointment-window.c:3922 src/orage-appointment-window.c:4064
 msgid "Use"
@@ -1167,7 +1168,7 @@ msgstr "Қолдану"
 
 #: src/orage-appointment-window.c:3927
 msgid "Select this if you want audible alarm."
-msgstr "Дыбыстық дабылды қаласаңыз, бұны таңдаңыз."
+msgstr "Дыбыстық дабылды іске қосу үшін осыны таңдаңыз."
 
 #: src/orage-appointment-window.c:3932
 msgid "Sound command is not set."
@@ -1179,7 +1180,7 @@ msgstr "Дабыл дыбысын қайталау"
 
 #: src/orage-appointment-window.c:3992
 msgid "sec interval"
-msgstr "сек аралығы"
+msgstr "секунд аралықпен"
 
 #. **** Display Alarm ****
 #: src/orage-appointment-window.c:4001
@@ -1192,7 +1193,7 @@ msgstr "Orage терезесін қолдану"
 
 #: src/orage-appointment-window.c:4007
 msgid "Select this if you want Orage window alarm."
-msgstr "Orage терезе дабылын қаласаңыз, бұны таңдаңыз."
+msgstr "Дабылды Orage терезесінде көрсету үшін осыны таңдаңыз."
 
 #: src/orage-appointment-window.c:4019
 msgid "Use notification"
@@ -1200,20 +1201,19 @@ msgstr "Хабарландыруды қолдану"
 
 #: src/orage-appointment-window.c:4021
 msgid "Select this if you want notification alarm."
-msgstr "Хабарландыру дабылын қаласаңыз, бұны таңдаңыз."
+msgstr "Дабылды хабарландыру түрінде алу үшін осыны таңдаңыз."
 
 #: src/orage-appointment-window.c:4029
 msgid "Set timeout"
-msgstr "Таймаут орнату"
+msgstr "Күту уақытын орнату"
 
 #: src/orage-appointment-window.c:4031
 msgid "Select this if you want notification to expire automatically."
-msgstr ""
-"Хабарландырудың автоматты түрде мерзімі бітуін қаласаңыз, бұны таңдаңыз."
+msgstr "Хабарландыру автоматты түрде жабылуы үшін осыны таңдаңыз."
 
 #: src/orage-appointment-window.c:4042
 msgid "0 = system default expiration time"
-msgstr "0 = жүйенің әдепкі мерзімі аяқталу уақыты"
+msgstr "0 = жүйенің бастапқы күту уақыты"
 
 #: src/orage-appointment-window.c:4050
 msgid "seconds"
@@ -1226,7 +1226,7 @@ msgstr "Процедура"
 
 #: src/orage-appointment-window.c:4066
 msgid "Select this if you want procedure or script alarm."
-msgstr "Процедуралық немесе скрипттік дабылды қаласаңыз, бұны таңдаңыз."
+msgstr "Дабыл кезінде процедура немесе скрипт орындау үшін осыны таңдаңыз."
 
 #: src/orage-appointment-window.c:4078
 msgid ""
@@ -1241,42 +1241,42 @@ msgid ""
 "- &lt;&amp;ET&gt; appointment end time"
 msgstr ""
 "<b>Қоршам командасын өңдеу</b>\n"
-"Бұл жол тікелей қоршамға жіберіледі, сондықтан барлық экрандауды өзіңіз өңдеуіңіз керек.\n"
+"Бұл жол қоршамға тікелей беріледі, сондықтан арнайы таңбаларды өзіңіз экрандауыңыз керек.\n"
 "\n"
-"Келесі орынбасарлар орындау ортасында алмастырылады:\n"
+"Орындау кезінде мына толтырғыштар алмастырылады:\n"
 "- &lt;&amp;T&gt;  кездесу атауы\n"
 "- &lt;&amp;D&gt;  кездесу сипаттамасы\n"
 "- &lt;&amp;AT&gt; дабыл уақыты\n"
-"- &lt;&amp;ST&gt; кездесудің бастау уақыты\n"
-"- &lt;&amp;ET&gt; кездесудің соңы уақыты"
+"- &lt;&amp;ST&gt; кездесудің басталу уақыты\n"
+"- &lt;&amp;ET&gt; кездесудің аяқталу уақыты"
 
 #: src/orage-appointment-window.c:4102
 msgid "Test this alarm by raising it now."
-msgstr "Бұл дабылды қазір көтеру арқылы сынақтан өткізіңіз."
+msgstr "Дабылды қазір іске қосып, тексеріңіз."
 
 #: src/orage-appointment-window.c:4115
 msgid "<b>Default alarm</b>"
-msgstr "<b>Әдепкі дабыл</b>"
+msgstr "<b>Бастапқы дабыл</b>"
 
 #: src/orage-appointment-window.c:4130
 msgid "Store current settings as default alarm."
-msgstr "Ағымдағы баптауларды үнсіз келісім бойынша дабыл ретінде сақтау."
+msgstr "Ағымдағы баптауларды бастапқы дабыл ретінде сақтау."
 
 #: src/orage-appointment-window.c:4132
 msgid "_Revert"
-msgstr "Қайта_ру"
+msgstr "Кері қайта_ру"
 
 #: src/orage-appointment-window.c:4141
 msgid "Set current settings from default alarm."
-msgstr "Ағымдағы баптауларды үнсіз келісім бойынша дабылдан орнату."
+msgstr "Бастапқы дабыл баптауларын қалпына келтіру."
 
 #: src/orage-appointment-window.c:4206
 msgid "None"
-msgstr "Ешнәрсе"
+msgstr "Жоқ"
 
 #: src/orage-appointment-window.c:4206
 msgid "Daily"
-msgstr "Күнде"
+msgstr "Күн сайын"
 
 #: src/orage-appointment-window.c:4206
 msgid "Weekly"
@@ -1311,7 +1311,7 @@ msgstr "Шегі"
 #. ****************************** TODO base (only for TODOs) **************
 #: src/orage-appointment-window.c:4276
 msgid "TODO base"
-msgstr "Істер тізімінің негізі"
+msgstr "Тапсырманың қайталану негізі"
 
 #. exceptions
 #: src/orage-appointment-window.c:4283
@@ -1325,30 +1325,30 @@ msgid ""
 "An exception can be either exclusion (-) or inclusion (+), depending on selection.\n"
 "Remove by clicking the date."
 msgstr ""
-"<b>Ерекшелік күндері</b>\n"
-"Төмендегі күнтізбедегі күндерді шерту арқылы ерекшелік күндерін қосыңыз.\n"
-"Ерекшелік таңдауға байланысты не алып тастау (-), не қамту (+) болуы мүмкін.\n"
-"Күнді шерту арқылы өшіріңіз."
+"<b>Ерекше күндер</b>\n"
+"Ерекше күнді қосу үшін төмендегі күнтізбеден тиісті күнді шертіңіз.\n"
+"Таңдауыңызға қарай күн қайталану кестесінен алынып тасталады (-) немесе оған қосылады (+).\n"
+"Ерекше күнді өшіру үшін оны қайта шертіңіз."
 
 #: src/orage-appointment-window.c:4324
 msgid "Add excluded date (-)"
-msgstr "Алып тасталған күнді қосу (-)"
+msgstr "Күнді алып тастау (-)"
 
 #: src/orage-appointment-window.c:4326
 msgid "Excluded days are full days where this appointment is not happening."
-msgstr "Алып тасталған күндер — бұл кездесу орын алмайтын толық күндер."
+msgstr "Алып тасталған күндері кездесу мүлде өткізілмейді."
 
 #: src/orage-appointment-window.c:4333
 msgid "Add included time (+)"
-msgstr "Қосылған уақытты қосу (+)"
+msgstr "Қосымша уақытты қосу (+)"
 
 #: src/orage-appointment-window.c:4335
 msgid ""
 "Included times have same timezone than start time, but they may have "
 "different time."
 msgstr ""
-"Қамтылған уақыттар бастау уақытымен бірдей уақыт белдеуіне ие, бірақ олардың"
-" уақыты басқаша болуы мүмкін."
+"Қосымша уақыттың белдеуі басталу уақытының белдеуімен бірдей, бірақ сағаты "
+"өзгеше болуы мүмкін."
 
 #. calendars showing the action days
 #: src/orage-appointment-window.c:4354
@@ -1357,7 +1357,7 @@ msgstr "Әрекет күндері"
 
 #: src/orage-import.c:74
 msgid "Unsupported event type"
-msgstr "Қолдауы жоқ оқиға түрі"
+msgstr "Қолдау көрсетілмейтін оқиға түрі"
 
 #: src/orage-import.c:106
 msgid "<b>Summary</b>"
@@ -1450,7 +1450,7 @@ msgstr "Синхрондауға арналған команда."
 
 #: src/orage-sync-edit-dialog.c:147
 msgid "Synchronization period in minutes."
-msgstr "Минутпен берілген синхрондау периоды."
+msgstr "Синхрондау аралығы (минутпен)."
 
 #: src/orage-sync-edit-dialog.c:166 src/parameters.c:1435 src/reminder.c:696
 msgid "_Close"
@@ -1493,7 +1493,7 @@ msgstr "Orage - күндік көрініс"
 
 #: src/orage-window-classic.c:294 src/orage-window-next.c:134
 msgid "_Exchange data"
-msgstr "_Мәліметтермен алмасу"
+msgstr "_Деректер алмасу"
 
 #. Edit menu
 #: src/orage-window-classic.c:304 src/orage-window-next.c:138
@@ -1530,7 +1530,7 @@ msgstr "Ешқашан"
 
 #: src/orage-window-classic.c:587
 msgid "<b>To do:</b>"
-msgstr "<b>Жоспарлар:</b>"
+msgstr "<b>Тапсырмалар:</b>"
 
 #: src/orage-window-classic.c:624
 #, c-format
@@ -1544,7 +1544,7 @@ msgstr "<b>%s - %s үшін оқиғалар:</b>"
 
 #: src/orage-window-next.c:130
 msgid "Create a new appointment"
-msgstr "Жаңа кездесуді жасау"
+msgstr "Жаңа кездесу жасау"
 
 #: src/orage-window-next.c:132
 msgid "Reload external files"
@@ -1552,7 +1552,7 @@ msgstr "Сыртқы файлдарды қайта жүктеу"
 
 #: src/orage-window-next.c:134
 msgid "Import/export data"
-msgstr "Мәліметтерді импорттау/экспорттау"
+msgstr "Деректерді импорттау/экспорттау"
 
 #: src/orage-window-next.c:135
 msgid "Close window"
@@ -1588,7 +1588,7 @@ msgstr "Orage пайдаланушы нұсқаулығын көрсету"
 
 #: src/orage-window-next.c:148
 msgid "_About"
-msgstr "Осы т_уралы"
+msgstr "Бағдарлама т_уралы"
 
 #: src/orage-window-next.c:148
 msgid "Display information about Orage"
@@ -1610,7 +1610,7 @@ msgstr "%s - %s үшін оқиғалар:"
 
 #: src/orage-window-next.c:665
 msgid "To do:"
-msgstr "Жасау керек:"
+msgstr "Тапсырмалар:"
 
 #: src/orage-window-next.c:1085
 msgid "Previous"
@@ -1650,11 +1650,11 @@ msgstr "Уақыт белдеуі"
 
 #: src/parameters.c:712
 msgid "You should always define your local timezone."
-msgstr "Жергілікті уақыт белдеуін әрқашан анықтауыңыз керек."
+msgstr "Жергілікті уақыт белдеуін міндетті түрде көрсетіңіз."
 
 #: src/parameters.c:720
 msgid "Archive threshold (months)"
-msgstr "Архивтеу шегі (айлар)"
+msgstr "Архивтеу шегі (ай)"
 
 #: src/parameters.c:733
 msgid "(0 = no archiving)"
@@ -1679,7 +1679,7 @@ msgstr "Күнтізбе терезесі"
 
 #: src/parameters.c:812
 msgid "Calendar visual details"
-msgstr "Күнтізбенің визуалды мәліметтері"
+msgstr "Күнтізбенің визуалды деректері"
 
 #: src/parameters.c:819
 msgid "Use new user interface"
@@ -1687,11 +1687,11 @@ msgstr "Жаңа пайдаланушы интерфейсін қолдану"
 
 #: src/parameters.c:821
 msgid "Enable the new interface layout (requires restart)."
-msgstr "Интерфейстің жаңа жаймасын іске қосу (қайта іске қосуды талап етеді)."
+msgstr "Интерфейстің жаңа жаймасын іске қосу (қайта іске қосу қажет)."
 
 #: src/parameters.c:826
 msgid "Show borders"
-msgstr "Қоршамасын көрсету"
+msgstr "Жиектерді көрсету"
 
 #: src/parameters.c:835
 msgid "Show menu"
@@ -1699,7 +1699,7 @@ msgstr "Мәзірді көрсету"
 
 #: src/parameters.c:840
 msgid "Show day names"
-msgstr "Күн аттарын көрсету"
+msgstr "Апта күндерінің атауларын көрсету"
 
 #: src/parameters.c:849
 msgid "Show week numbers"
@@ -1711,11 +1711,11 @@ msgstr "Ай мен жылды көрсету"
 
 #: src/parameters.c:878
 msgid "Calendar info boxes"
-msgstr "Күнтізбе ақпараттық блоктары"
+msgstr "Күнтізбенің ақпараттық блоктары"
 
 #: src/parameters.c:885
 msgid "Show todo list"
-msgstr "Жасалатын істер тізімін көрсету"
+msgstr "Тапсырмалар тізімін көрсету"
 
 #: src/parameters.c:892
 msgid ""
@@ -1723,6 +1723,9 @@ msgid ""
 " 1 to show only the selected day, or a higher value to include additional "
 "days."
 msgstr ""
+"Оқиғалар терезесінде көрсетілетін күндер саны. Көрсетуді сөндіру үшін 0, тек"
+" таңдалған күнді көрсету үшін 1, ал қосымша күндерді де көрсету үшін 1-ден "
+"үлкен мәнді орнатыңыз."
 
 #: src/parameters.c:896
 msgid "Number of days to show in event window"
@@ -1734,11 +1737,11 @@ msgstr "Күнтізбенің көрінуі"
 
 #: src/parameters.c:924
 msgid "Show on all desktops"
-msgstr "Барлық жұмыс үстелдерінде көрсету"
+msgstr "Барлық жұмыс үстелінде көрсету"
 
 #: src/parameters.c:929
 msgid "Keep on top"
-msgstr "Үстінде ұстау"
+msgstr "Әрқашан үстінде ұстау"
 
 #: src/parameters.c:937
 msgid "Show in taskbar"
@@ -1746,7 +1749,7 @@ msgstr "Тапсырмалар панелінде көрсету"
 
 #: src/parameters.c:942
 msgid "Show in pager"
-msgstr "Пейджерде көрсету"
+msgstr "Жұмыс орындарын ауыстырғышта көрсету"
 
 #: src/parameters.c:950
 msgid "Show in systray"
@@ -1782,11 +1785,11 @@ msgstr "Алдыңғы таңдалған күнді таңдау"
 
 #: src/parameters.c:1090
 msgid "Calendar day double click shows"
-msgstr "Күнтізбе күніне екі рет шерту көрсетеді"
+msgstr "Күнтізбедегі күнді екі рет шерткенде көрсету"
 
 #: src/parameters.c:1096
 msgid "Days view"
-msgstr "Күндер көрінісі"
+msgstr "Күндік көрініс"
 
 #: src/parameters.c:1112
 msgid "Event list"
@@ -1808,15 +1811,16 @@ msgstr "Оқиғалар тізімінде көрсетілетін қосым�
 msgid ""
 "This is just the default value, you can change it in the actual eventlist "
 "window."
-msgstr "Бұл тек әдепкі мән, оны оқиғалар тізімі терезесінде өзгертуге болады."
+msgstr ""
+"Бұл тек бастапқы мән, оны оқиғалар тізімі терезесінде өзгертуге болады."
 
 #: src/parameters.c:1177
 msgid "Show only first repeating event"
-msgstr "Тек бірінші қайталанатын оқиғаны көрсету"
+msgstr "Қайталанатын оқиғаның тек бірінші қайталануын көрсету"
 
 #: src/parameters.c:1194
 msgid "Day view window default first day"
-msgstr "Күндік көрініс терезесінің әдепкі бірінші күні"
+msgstr "Күндік көріністе бастапқыда көрсетілетін бірінші күн"
 
 #: src/parameters.c:1201
 msgid "First day of week"
@@ -1835,13 +1839,13 @@ msgid ""
 "Use this timer if Orage has problems waking up properly after suspend or "
 "hibernate. (For example tray icon not refreshed or alarms not firing.)"
 msgstr ""
-"Егер Orage ұйықтату немесе гибернация режимінен кейін дұрыс оянбаса, осы "
-"таймерді қолданыңыз. (Мысалы, трей таңбашасы жаңартылмаса немесе дабылдар "
-"іске қосылмаса.)"
+"Orage жүйені кідіртуден немесе гибернациядан кейін дұрыс жұмыс істемесе, осы"
+" таймерді қолданыңыз. Мысалы, жүйелік трей таңбашасы жаңармаса немесе "
+"дабылдар іске қосылмаса."
 
 #: src/parameters.c:1266
 msgid "Foreign file default visual alarm"
-msgstr "Сыртқы файлдың әдепкі визуалды дабылы"
+msgstr "Сыртқы файлдың бастапқы визуалды дабылы"
 
 #: src/parameters.c:1273
 msgid "Orage window"
@@ -1849,7 +1853,7 @@ msgstr "Orage терезесі"
 
 #: src/parameters.c:1290
 msgid "Notify notification"
-msgstr "Хабарлау хабарламасы"
+msgstr "Хабарландыру"
 
 #: src/parameters.c:1313
 msgid "Always quit when asked to close"
@@ -1865,8 +1869,8 @@ msgid ""
 "option changes Orage to quit and never stay in background when it is asked "
 "to close."
 msgstr ""
-"Әдепкі бойынша жабу сұралғанда Orage фонда ашық қалады. Бұл опция жабу "
-"сұралғанда Orage-ді шығатын және фонда ешқашан қалмайтын етіп өзгертеді."
+"Бастапқыда Orage терезесін жапқанда бағдарлама фонда жұмысын жалғастырады. "
+"Бұл опция іске қосылса, терезені жапқанда Orage жұмысын толық аяқтайды."
 
 #: src/parameters.c:1380
 msgid "Synchronization settings"
@@ -1890,7 +1894,7 @@ msgstr "Ашу"
 
 #: src/reminder.c:503
 msgid "Silence"
-msgstr "Үнсіздік"
+msgstr "Дыбысты сөндіру"
 
 #: src/reminder.c:621
 msgid "Reminder - Orage"
@@ -1915,7 +1919,7 @@ msgstr "Келесі белсенді дабылдар:"
 #: src/reminder.c:1040
 #, c-format
 msgid "<span weight=\"bold\">%1$02d d %2$02d h %3$02d min to:</span> %4$s"
-msgstr "<span weight=\"bold\">%1$02d к %2$02d сағ %3$02d мин қалды:</span> %4$s"
+msgstr "<span weight=\"bold\">%1$02d күн %2$02d сағ %3$02d мин қалды:</span> %4$s"
 
 #: src/reminder.c:1057
 msgid "No active alarms found"
@@ -2487,11 +2491,11 @@ msgstr "Америка/Джуно"
 
 #: src/timezone_names.c:172
 msgid "America/Kentucky/Louisville"
-msgstr "Америка//Кентуки/Луивилл"
+msgstr "Америка/Кентукки/Луисвилл"
 
 #: src/timezone_names.c:173
 msgid "America/Kentucky/Monticello"
-msgstr "Америка/Кентуки/Монтицелло"
+msgstr "Америка/Кентукки/Монтицелло"
 
 #: src/timezone_names.c:174
 msgid "America/Knox_IN"
@@ -2811,43 +2815,43 @@ msgstr "Антарктида/Кэйси"
 
 #: src/timezone_names.c:253
 msgid "Antarctica/Davis"
-msgstr "Антарктика/Дэвис"
+msgstr "Антарктида/Дэвис"
 
 #: src/timezone_names.c:254
 msgid "Antarctica/DumontDUrville"
-msgstr "Антарктика/Дюмон-д'Юрвил"
+msgstr "Антарктида/Дюмон-д'Юрвил"
 
 #: src/timezone_names.c:255
 msgid "Antarctica/Macquarie"
-msgstr "Антарктика/Маккуори"
+msgstr "Антарктида/Маккуори"
 
 #: src/timezone_names.c:256
 msgid "Antarctica/Mawson"
-msgstr "Антарктика/Моусон"
+msgstr "Антарктида/Моусон"
 
 #: src/timezone_names.c:257
 msgid "Antarctica/McMurdo"
-msgstr "Антарктика/Мак-Мердо"
+msgstr "Антарктида/Мак-Мердо"
 
 #: src/timezone_names.c:258
 msgid "Antarctica/Palmer"
-msgstr "Антарктика/Палмер"
+msgstr "Антарктида/Палмер"
 
 #: src/timezone_names.c:259
 msgid "Antarctica/Rothera"
-msgstr "Антарктика/Ротера"
+msgstr "Антарктида/Ротера"
 
 #: src/timezone_names.c:260
 msgid "Antarctica/South_Pole"
-msgstr "Антарктика/Оңтүстік полюс"
+msgstr "Антарктида/Оңтүстік полюс"
 
 #: src/timezone_names.c:261
 msgid "Antarctica/Syowa"
-msgstr "Антарктика/Сева"
+msgstr "Антарктида/Сева"
 
 #: src/timezone_names.c:262
 msgid "Antarctica/Vostok"
-msgstr "Антарктика/Восток"
+msgstr "Антарктида/Восток"
 
 #: src/timezone_names.c:263
 msgid "Arctic"
@@ -2995,7 +2999,7 @@ msgstr "Азия/Иркутск"
 
 #: src/timezone_names.c:299
 msgid "Asia/Istanbul"
-msgstr "Азия/Стамбул"
+msgstr "Азия/Ыстанбұл"
 
 #: src/timezone_names.c:300
 msgid "Asia/Jakarta"
@@ -3151,7 +3155,7 @@ msgstr "Азия/Сахалин"
 
 #: src/timezone_names.c:338
 msgid "Asia/Samarkand"
-msgstr "Азия/Самаркант"
+msgstr "Азия/Самарқанд"
 
 #: src/timezone_names.c:339
 msgid "Asia/Seoul"
@@ -3203,11 +3207,11 @@ msgstr "Азия/Уджунг-Панданг"
 
 #: src/timezone_names.c:351
 msgid "Asia/Ulaanbaatar"
-msgstr "Азия/Улан-Батор"
+msgstr "Азия/Ұланбатыр"
 
 #: src/timezone_names.c:352
 msgid "Asia/Ulan_Bator"
-msgstr "Азия/Улан-Батор"
+msgstr "Азия/Ұланбатыр"
 
 #: src/timezone_names.c:353
 msgid "Asia/Urumqi"
@@ -3263,7 +3267,7 @@ msgstr "Атлант мұхиты/Фаэро"
 
 #: src/timezone_names.c:366
 msgid "Atlantic/Faroe"
-msgstr "Атлантика/Фарер"
+msgstr "Атлант мұхиты/Фарер"
 
 #: src/timezone_names.c:367
 msgid "Atlantic/Jan_Mayen"
@@ -3291,11 +3295,11 @@ msgstr "Атлант мұхиты/Стэнли"
 
 #: src/timezone_names.c:373
 msgid "Australia"
-msgstr "Австралия"
+msgstr "Аустралия"
 
 #: src/timezone_names.c:374
 msgid "Australia/ACT"
-msgstr "Австралия/ACT"
+msgstr "Аустралия/ACT"
 
 #: src/timezone_names.c:375
 msgid "Australia/Adelaide"
@@ -3311,7 +3315,7 @@ msgstr "Аустралия/Брокен-Хилл"
 
 #: src/timezone_names.c:378
 msgid "Australia/Currie"
-msgstr "Австралия/Карри"
+msgstr "Аустралия/Карри"
 
 #: src/timezone_names.c:379
 msgid "Australia/Darwin"
@@ -3319,7 +3323,7 @@ msgstr "Аустралия/Дарвин"
 
 #: src/timezone_names.c:380
 msgid "Australia/Eucla"
-msgstr "Австралия/Юкла"
+msgstr "Аустралия/Юкла"
 
 #: src/timezone_names.c:381
 msgid "Australia/Hobart"
@@ -3639,7 +3643,7 @@ msgstr "Еуропа/Ман_Аралы"
 
 #: src/timezone_names.c:460
 msgid "Europe/Istanbul"
-msgstr "Еуропа/Ыстанбол"
+msgstr "Еуропа/Ыстанбұл"
 
 #: src/timezone_names.c:461
 msgid "Europe/Jersey"
@@ -3695,7 +3699,7 @@ msgstr "Еуропа/Мәскеу"
 
 #: src/timezone_names.c:474
 msgid "Europe/Nicosia"
-msgstr "Еуропа/Никосия"
+msgstr "Еуропа/Никозия"
 
 #: src/timezone_names.c:475
 msgid "Europe/Oslo"
@@ -3803,7 +3807,7 @@ msgstr "Еуропа/Цюрих"
 
 #: src/timezone_names.c:501
 msgid "Indian"
-msgstr "Үнді"
+msgstr "Үнді мұхиты"
 
 #: src/timezone_names.c:502
 msgid "Indian/Antananarivo"
@@ -3819,11 +3823,11 @@ msgstr "Үнді мұхиты/Рождество аралы"
 
 #: src/timezone_names.c:505
 msgid "Indian/Cocos"
-msgstr "Үнді мұхиты/Кокос а-ры"
+msgstr "Үнді мұхиты/Кокос аралдары"
 
 #: src/timezone_names.c:506
 msgid "Indian/Comoro"
-msgstr "Үнді мұхиты/Комор а-ры"
+msgstr "Үнді мұхиты/Комор аралдары"
 
 #: src/timezone_names.c:507
 msgid "Indian/Kerguelen"
@@ -3835,7 +3839,7 @@ msgstr "Үнді мұхиты/Махе"
 
 #: src/timezone_names.c:509
 msgid "Indian/Maldives"
-msgstr "Үнді мұхиты/Мальдив а-ры"
+msgstr "Үнді мұхиты/Мальдив аралдары"
 
 #: src/timezone_names.c:510
 msgid "Indian/Mauritius"
@@ -3843,11 +3847,11 @@ msgstr "Үнді мұхиты/Маврикий"
 
 #: src/timezone_names.c:511
 msgid "Indian/Mayotte"
-msgstr "Үнді мұхиты/Мариотт"
+msgstr "Үнді мұхиты/Майотта"
 
 #: src/timezone_names.c:512
 msgid "Indian/Reunion"
-msgstr "Үнді мұхит/Реюньон"
+msgstr "Үнді мұхиты/Реюньон"
 
 #: src/timezone_names.c:513
 msgid "Mexico"
@@ -3887,15 +3891,15 @@ msgstr "Тынық мұхиты"
 
 #: src/timezone_names.c:522
 msgid "Pacific/Apia"
-msgstr "Тынық мұхит/Апиа"
+msgstr "Тынық мұхиты/Апиа"
 
 #: src/timezone_names.c:523
 msgid "Pacific/Auckland"
-msgstr "Тынық мұхит/Окленд"
+msgstr "Тынық мұхиты/Окленд"
 
 #: src/timezone_names.c:524
 msgid "Pacific/Chatham"
-msgstr "Тынық мұхит/Чатем"
+msgstr "Тынық мұхиты/Чатем"
 
 #: src/timezone_names.c:525
 msgid "Pacific/Chuuk"
@@ -3903,103 +3907,103 @@ msgstr "Тынық мұхиты/Чуук"
 
 #: src/timezone_names.c:526
 msgid "Pacific/Easter"
-msgstr "Тынық мұхит/Пасха аралы"
+msgstr "Тынық мұхиты/Пасха аралы"
 
 #: src/timezone_names.c:527
 msgid "Pacific/Efate"
-msgstr "Тынық мұхит/Эфате"
+msgstr "Тынық мұхиты/Эфате"
 
 #: src/timezone_names.c:528
 msgid "Pacific/Enderbury"
-msgstr "Тынық мұхит/Эндербури"
+msgstr "Тынық мұхиты/Эндербури"
 
 #: src/timezone_names.c:529
 msgid "Pacific/Fakaofo"
-msgstr "Тынық мұхит/Факаофо"
+msgstr "Тынық мұхиты/Факаофо"
 
 #: src/timezone_names.c:530
 msgid "Pacific/Fiji"
-msgstr "Тынық мұхит/Фиджи"
+msgstr "Тынық мұхиты/Фиджи"
 
 #: src/timezone_names.c:531
 msgid "Pacific/Funafuti"
-msgstr "Тынық мұхит/Фунафути"
+msgstr "Тынық мұхиты/Фунафути"
 
 #: src/timezone_names.c:532
 msgid "Pacific/Galapagos"
-msgstr "Тынық мұхит/Галапагос а-ры"
+msgstr "Тынық мұхиты/Галапагос аралдары"
 
 #: src/timezone_names.c:533
 msgid "Pacific/Gambier"
-msgstr "Тынық мұхит/Гамбье"
+msgstr "Тынық мұхиты/Гамбье"
 
 #: src/timezone_names.c:534
 msgid "Pacific/Guadalcanal"
-msgstr "Тынық мұхит/Гуадалканал"
+msgstr "Тынық мұхиты/Гуадалканал"
 
 #: src/timezone_names.c:535
 msgid "Pacific/Guam"
-msgstr "Тынық мұхит/Гуам"
+msgstr "Тынық мұхиты/Гуам"
 
 #: src/timezone_names.c:536
 msgid "Pacific/Honolulu"
-msgstr "Тынық мұхит/Гонолулу"
+msgstr "Тынық мұхиты/Гонолулу"
 
 #: src/timezone_names.c:537
 msgid "Pacific/Johnston"
-msgstr "Тынық мұхит/Джонстон"
+msgstr "Тынық мұхиты/Джонстон"
 
 #: src/timezone_names.c:538
 msgid "Pacific/Kiritimati"
-msgstr "Тынық мұхит/Киритимати"
+msgstr "Тынық мұхиты/Киритимати"
 
 #: src/timezone_names.c:539
 msgid "Pacific/Kosrae"
-msgstr "Тынық мұхит/Косрае"
+msgstr "Тынық мұхиты/Косрае"
 
 #: src/timezone_names.c:540
 msgid "Pacific/Kwajalein"
-msgstr "Тынық мұхит/Кваялейн"
+msgstr "Тынық мұхиты/Кваялейн"
 
 #: src/timezone_names.c:541
 msgid "Pacific/Majuro"
-msgstr "Тынық мұхит/Маюро"
+msgstr "Тынық мұхиты/Маюро"
 
 #: src/timezone_names.c:542
 msgid "Pacific/Marquesas"
-msgstr "Тынық мұхит/Маркизас"
+msgstr "Тынық мұхиты/Маркизас"
 
 #: src/timezone_names.c:543
 msgid "Pacific/Midway"
-msgstr "Тынық мұхит/Мидуэй"
+msgstr "Тынық мұхиты/Мидуэй"
 
 #: src/timezone_names.c:544
 msgid "Pacific/Nauru"
-msgstr "Тынық мұхит/Науру"
+msgstr "Тынық мұхиты/Науру"
 
 #: src/timezone_names.c:545
 msgid "Pacific/Niue"
-msgstr "Тынық мұхит/Нуе"
+msgstr "Тынық мұхиты/Ниуэ"
 
 #: src/timezone_names.c:546
 msgid "Pacific/Norfolk"
-msgstr "Тынық мұхит/Норфолк"
+msgstr "Тынық мұхиты/Норфолк"
 
 #: src/timezone_names.c:547
 msgid "Pacific/Noumea"
-msgstr "Тынық мұхит/Нумеа"
+msgstr "Тынық мұхиты/Нумеа"
 
 #: src/timezone_names.c:548
 msgid "Pacific/Pago_Pago"
-msgstr "Тынық мұхит/Паго-Паго"
+msgstr "Тынық мұхиты/Паго-Паго"
 
 #: src/timezone_names.c:549
 msgid "Pacific/Palau"
-msgstr "Тынық мұхит/Палау"
+msgstr "Тынық мұхиты/Палау"
 
 #: src/timezone_names.c:550
 msgid "Pacific/Pitcairn"
-msgstr "Тынық мұхит/Питкарн"
+msgstr "Тынық мұхиты/Питкарн"
 
 #: src/timezone_names.c:551
 msgid "Pacific/Pohnpei"
@@ -4007,19 +4011,19 @@ msgstr "Тынық мұхиты/Понпеи"
 
 #: src/timezone_names.c:552
 msgid "Pacific/Ponape"
-msgstr "Тынық мұхит/Понапе"
+msgstr "Тынық мұхиты/Понапе"
 
 #: src/timezone_names.c:553
 msgid "Pacific/Port_Moresby"
-msgstr "Тынық мұхит/Порт-Морсби"
+msgstr "Тынық мұхиты/Порт-Морсби"
 
 #: src/timezone_names.c:554
 msgid "Pacific/Rarotonga"
-msgstr "Тынық мұхит/Раротонга"
+msgstr "Тынық мұхиты/Раротонга"
 
 #: src/timezone_names.c:555
 msgid "Pacific/Saipan"
-msgstr "Тынық мұхит/Сайпан"
+msgstr "Тынық мұхиты/Сайпан"
 
 #: src/timezone_names.c:556
 msgid "Pacific/Samoa"
@@ -4027,31 +4031,31 @@ msgstr "Тынық мұхиты/Самоа"
 
 #: src/timezone_names.c:557
 msgid "Pacific/Tahiti"
-msgstr "Тынық мұхит/Таити"
+msgstr "Тынық мұхиты/Таити"
 
 #: src/timezone_names.c:558
 msgid "Pacific/Tarawa"
-msgstr "Тынық мұхит/Тарава"
+msgstr "Тынық мұхиты/Тарава"
 
 #: src/timezone_names.c:559
 msgid "Pacific/Tongatapu"
-msgstr "Тынық мұхит/Тонгатапу"
+msgstr "Тынық мұхиты/Тонгатапу"
 
 #: src/timezone_names.c:560
 msgid "Pacific/Truk"
-msgstr "Тынық мұхит/Трук"
+msgstr "Тынық мұхиты/Трук"
 
 #: src/timezone_names.c:561
 msgid "Pacific/Wake"
-msgstr "Тынық мұхит/Уаке"
+msgstr "Тынық мұхиты/Уаке"
 
 #: src/timezone_names.c:562
 msgid "Pacific/Wallis"
-msgstr "Тынық мұхит/Уаллис"
+msgstr "Тынық мұхиты/Уаллис"
 
 #: src/timezone_names.c:563
 msgid "Pacific/Yap"
-msgstr "Тынық мұхит/Яп"
+msgstr "Тынық мұхиты/Яп"
 
 #: src/timezone_names.c:564
 msgid "SystemV"
@@ -4247,7 +4251,7 @@ msgstr "Xfce 4 күнтізбе қолданбасының (Orage) баптау�
 
 #: plugin/org.xfce.orage-settings.desktop.in:12
 msgid "Orage Calendar Preferences"
-msgstr "Orage күнтізбе баптаулары"
+msgstr "Orage күнтізбесінің баптаулары"
 
 #: plugin/org.xfce.orage-settings.desktop.in:14 org.xfce.orage.desktop.in:15
 msgid "calendar;date;schedule;appointment;time;"
@@ -4260,9 +4264,9 @@ msgid ""
 " ical format and includes common calendar features like repeating "
 "appointments and multiple alarming possibilities."
 msgstr ""
-"Orage - жылдам және пайдалануға оңай графикалық күнтізбе болуды мақсат "
-"етеді. Ол тасымалы ical пішімін қолданады және қайталанатын кездесулер мен "
-"бірнеше дабыл мүмкіндіктері сияқты жалпы күнтізбе мүмкіндіктерін қамтиды."
+"Orage — жылдам әрі қолдануға ыңғайлы графикалық күнтізбе. Ол тасымалданатын "
+"ical пішімін қолданады және қайталанатын кездесулер мен дабылды бірнеше "
+"тәсілмен орнату сияқты кең таралған күнтізбе мүмкіндіктерін ұсынады."
 
 #: org.xfce.orage.appdata.xml.in:15
 msgid ""
@@ -4271,10 +4275,9 @@ msgid ""
 "Contents of those files are read and converted into Orage, but those files "
 "are left untouched."
 msgstr ""
-"Orage-де топтық күнтізбе мүмкіндіктері жоқ, ол тек бір пайдаланушыға "
-"арналған. Ол импортталатын ical файлдарының тізімін алады. Осы файлдардың "
-"мазмұны оқылып, Orage-ге түрлендіріледі, бірақ бұл файлдар өзгеріссіз "
-"қалады."
+"Orage бір пайдаланушыға арналған және топтық күнтізбе мүмкіндіктерін "
+"қолдамайды. Импортталатын ical файлдарының мазмұны оқылып, Orage пішіміне "
+"түрлендіріледі. Бастапқы файлдар өзгеріссіз қалады."
 
 #: org.xfce.orage.appdata.xml.in:35
 msgid "Orage Team"
@@ -4286,7 +4289,7 @@ msgstr "Orage күнтізбе бағдарламасы"
 
 #: org.xfce.orage.desktop.in:5
 msgid "Desktop calendar"
-msgstr "Жұмыс үстел күнтізбесі"
+msgstr "Жұмыс үстелінің күнтізбесі"
 
 #: org.xfce.orage.desktop.in:13
 msgid "Calendar"
