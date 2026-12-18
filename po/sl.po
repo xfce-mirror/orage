@@ -46,7 +46,7 @@ msgstr "Kliknite na vrstico, da jo izberete, nato jo lahko kopirate."
 
 #: src/event-list.c:1014
 msgid "You will permanently remove all selected appointments."
-msgstr ""
+msgstr "Trajno boste odstranili vse izbrane sestanke."
 
 #: src/event-list.c:1015 src/orage-appointment-window.c:982
 #: src/orage-appointment-window.c:1645 src/parameters.c:644
@@ -504,7 +504,7 @@ msgstr ""
 
 #: src/orage-application.c:169
 msgid "Released under the terms of the GNU General Public License."
-msgstr ""
+msgstr "Izdano pod pogoji GNU General Public License."
 
 #: src/orage-application.c:171
 #, c-format
@@ -528,15 +528,15 @@ msgstr ""
 
 #: src/orage-application.c:189
 msgid "Not using libnotify."
-msgstr ""
+msgstr "Brez uporabe libnotify."
 
 #: src/orage-application.c:194
 msgid "Using automatic archiving."
-msgstr ""
+msgstr "Z uporabo samodejnega arhiviranja."
 
 #: src/orage-application.c:196
 msgid "Not using archiving."
-msgstr ""
+msgstr "Brez uporabe arhiviranja."
 
 #: src/orage-application.c:200
 #, c-format
@@ -1640,6 +1640,9 @@ msgid ""
 " 1 to show only the selected day, or a higher value to include additional "
 "days."
 msgstr ""
+"Število dni, ki naj se prikažejo v oknu dogodka. Nastavite vrednost na 0, če"
+" želite prikaz onemogočiti, 1, če želite prikazati le izbrani dan, ali višjo"
+" vrednost, če želite vključiti dodatne dni."
 
 #: src/parameters.c:896
 msgid "Number of days to show in event window"
@@ -1826,7 +1829,7 @@ msgstr "Preloži"
 
 #: src/reminder.c:714
 msgid "Remind me again after the specified time."
-msgstr ""
+msgstr "Po določenem času me znova opomni."
 
 #: src/reminder.c:998
 msgid "Next active alarms:"
