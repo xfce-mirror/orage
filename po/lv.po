@@ -3648,7 +3648,7 @@ msgstr "Eiropa/Džersija"
 
 #: src/timezone_names.c:462
 msgid "Europe/Kaliningrad"
-msgstr "Eiropa/Kaļiņingrada"
+msgstr "Eiropa/Karaļauči"
 
 #: src/timezone_names.c:463
 msgid "Europe/Kiev"
