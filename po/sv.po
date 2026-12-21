@@ -46,7 +46,7 @@ msgstr ""
 
 #: src/event-list.c:1014
 msgid "You will permanently remove all selected appointments."
-msgstr ""
+msgstr "Du kommer att permanent ta bort alla markerade bokningar."
 
 #: src/event-list.c:1015 src/orage-appointment-window.c:982
 #: src/orage-appointment-window.c:1645 src/parameters.c:644
@@ -162,6 +162,12 @@ msgid ""
 "- Urgencies are still shown for all events.\n"
 "- Repeating events may appear earlier in the list because only the first occurrence is displayed."
 msgstr ""
+"Visa endast den <b>första förekomsten</b> av återkommande händelser.\n"
+"Som standard, alla förekomster visas.\n"
+"\n"
+"<b>Notera:</b>\n"
+"- Brådskande händelser visas fortfarande för alla händelser.\n"
+"– Återkommande händelser kan visas tidigare i listan, eftersom endast det första tillfället visas."
 
 #: src/event-list.c:1319
 msgid "also old"
@@ -175,6 +181,11 @@ msgid ""
 "\n"
 "<b>Note:</b> The extra days setting still controls how many future appointments are shown."
 msgstr ""
+"Visa äldre händelser i listan.\n"
+"\n"
+"Detta alternativ är endast tillgängligt när <b>Endast första upprepningen</b> är aktiverat för att undvika mycket långa listor.\n"
+"\n"
+"<b>Notera:</b> Inställningen för extra dagar styr fortfarande hur många framtida bokningar som visas."
 
 #: src/event-list.c:1353 src/orage-appointment-window.c:3571
 #: src/orage-import.c:67
@@ -225,6 +236,19 @@ msgid ""
 "5. Appointment type:\n"
 "   E = event, T = todo, J = journal"
 msgstr ""
+"Dubbelklicka på raden för att redigera den.\n"
+"\n"
+"<b>Flaggor i ordning:</b>\n"
+"1. Alarm:\n"
+"   n = inget alarm, A = alarm är inställt, P = permanent larm är inställt\n"
+"2. Upprepning:\n"
+"   n = Ingen upprepning, T = varje timme, D = dagligen, W = varje vecka, M = månadsvis, Å = varje år\n"
+"3. Typ:\n"
+"   f = fri, B = upptagen\n"
+"4. Finns i fil:\n"
+"   O = Orage, A = arkiv, F = främmande\n"
+"5. Mötestyp:\n"
+"   E = händelse, T = att göra, J = journal"
 
 #: src/ical-code.c:863
 msgid "Orage default alarm"
@@ -322,6 +346,9 @@ msgid ""
 "\n"
 "<b>Note:</b> Commas are not allowed in Orage filenames."
 msgstr ""
+"Separera filnamn med kommatecken.\n"
+"\n"
+"<b>Notera:</b> Kommatecken är inte tillåtna i Orage-filnamn."
 
 #: src/interface.c:1082
 msgid "Export"
@@ -349,6 +376,9 @@ msgid ""
 "\n"
 "<b>Note:</b> Archived and foreign events are not included."
 msgstr ""
+"Endast händelser från huvudkalenderfilen exporteras.\n"
+"\n"
+"<b>Notera:</b> Arkiverade och främmande händelser ingår inte."
 
 #: src/interface.c:1173
 msgid ""
@@ -356,6 +386,9 @@ msgid ""
 "\n"
 "<b>Note:</b> Foreign events are not included."
 msgstr ""
+"Endast händelser från huvudkalenderfilen exporteras.\n"
+"\n"
+"<b>Notera:</b> främmande händelser ingår inte."
 
 #: src/interface.c:1178
 msgid "You can easily drag these from event-list window."
@@ -381,7 +414,7 @@ msgstr "Arkivera nu (gräns: %d månader)"
 
 #: src/interface.c:1212
 msgid "You can change archive threshold in parameters."
-msgstr ""
+msgstr "Du kan ändra arkivgränsen i parametrar."
 
 #: src/interface.c:1224
 msgid "Revert archive now"
@@ -393,6 +426,9 @@ msgid ""
 "\n"
 "This is useful, for example, when exporting or moving Orage appointments to another system."
 msgstr ""
+"<b>Återställ alla arkiverade händelser</b> till Orages huvudfil och ta bort arkivfilen.\n"
+"\n"
+"Detta är användbart, till exempel vid export eller flytt av Orage-möten till ett annat system. "
 
 #: src/interface.c:1246
 msgid "Orage files"
@@ -424,6 +460,9 @@ msgid ""
 "\n"
 "External filesystem is not modified. The new file must already exist."
 msgstr ""
+"<b>Endast intern namnändring av Orage-fil.</b>\n"
+"\n"
+"Externt filsystem ändras inte. Den nya filen måste redan finnas."
 
 #: src/interface.c:1323 src/interface.c:1418
 msgid "Copy"
@@ -476,6 +515,9 @@ msgid ""
 "\n"
 "<b>Warning:</b> modifying foreign files may make them incompatible with the original application."
 msgstr ""
+"<b>Aktivera skrivskyddat läge</b> om du vill säkerställa att Orage aldrig ändrar den här filen.\n"
+"\n"
+"<b>Varning:</b>att ändra främmande filer kan göra dem inkompatibla med originalprogrammet."
 
 #: src/interface.c:1524
 msgid "This internal name is displayed to user instead of file name."
@@ -515,7 +557,7 @@ msgstr "Kompilerad mot libxfce4ui-%d.%d.%d, använder libxfce4ui-%d.%d.%d."
 #: src/orage-application.c:181
 #, c-format
 msgid "Compiled against libical-%d.%d.%d."
-msgstr ""
+msgstr "Kompilerat mot libical-%d.%d.%d."
 
 #: src/orage-application.c:186
 #, c-format
@@ -905,6 +947,8 @@ msgid ""
 "<b>Recurrence is based on the start time.</b>\n"
 "The TODO repeats at regular intervals regardless of when it was last completed."
 msgstr ""
+"<b>Upprepning baseras på starttiden.</b>\n"
+"Att göra-uppgiften upprepas med jämna mellanrum, oavsett när den senast slutfördes."
 
 #: src/orage-appointment-window.c:3488
 msgid ""
@@ -913,6 +957,10 @@ msgid ""
 "\n"
 "<b>Note:</b> the TODO history cannot be determined because the recurrence base changes after each completion."
 msgstr ""
+"<b>Upprepning baseras på sluttidpunkten.</b>\n"
+"Att göra-uppgiften upprepas efter det intervall som räknas från den senaste slutförandetidpunkten.\n"
+"\n"
+"<b>Notera:</b> att göra-historiken kan inte fastställas eftersom basen för upprepningen ändras efter varje slutförande."
 
 #: src/orage-appointment-window.c:3517
 msgid "Save"
@@ -948,18 +996,24 @@ msgid ""
 "<b>Event</b> that happens at a specific time.\n"
 "For example: meeting, birthday, or TV show."
 msgstr ""
+"<b>Händelse</b> som händer vid en specifik tidpunkt.\n"
+"Till exempel: möte, födelsedag eller TV-program."
 
 #: src/orage-appointment-window.c:3576
 msgid ""
 "<b>Task or reminder</b> that should be completed sometime.\n"
 "For example: wash your car or test a new version of Orage."
 msgstr ""
+"<b>Uppgift eller påminnelse</b> som borde slutföras någon gång.\n"
+"Till exempel: tvätta bilen eller testa en ny version av Orage."
 
 #: src/orage-appointment-window.c:3586
 msgid ""
 "<b>Journal entry</b> used to record something that happened.\n"
 "For example: your mother called or the first snow arrived."
 msgstr ""
+"<b>Journalpost</b> används för att registrera något som har hänt.\n"
+"Till exempel: din mamma ringde eller den första snön kom."
 
 #. location
 #: src/orage-appointment-window.c:3599 src/orage-window-classic.c:453
@@ -1024,7 +1078,7 @@ msgstr "_Färg"
 
 #: src/orage-appointment-window.c:3732
 msgid "Update colors for categories."
-msgstr ""
+msgstr "Uppdatera färger för kategorier."
 
 #. priority
 #: src/orage-appointment-window.c:3738
@@ -1039,6 +1093,11 @@ msgid ""
 "<b>Alarms still trigger normally.</b>\n"
 "The default limit of 8 can be changed using an undocumented parameter."
 msgstr ""
+"<b>Prioritet 8 eller högre</b> döljer mötet från listfönster.\n"
+"\n"
+"Detta minskar röran, men kan göra det svårare att hitta mötet.\n"
+"<b>Larm utlöses fortfarande normalt.</b>\n"
+"Standardgränsen på 8 kan ändras med hjälp av en odokumenterad parameter."
 
 #. note
 #: src/orage-appointment-window.c:3754 src/orage-window-classic.c:466
@@ -1057,6 +1116,13 @@ msgid ""
 "<b>&lt;&amp;Ynnnn&gt;</b> is replaced with current year minus nnnn\n"
 "Useful for example in birthday reminders (e.g. age calculation)."
 msgstr ""
+"<b>Kortkommandon (träder i kraft omedelbart) </b>\n"
+"<b>&lt;D&gt;</b> infogar aktuellt datum i lokalt format\n"
+"<b>&lt;T&gt;</b> infogar nuvarande tid\n"
+"<b>&lt;DT&gt;</b> infogar datum och tid\n"
+"\n"
+"<b>Fördröjda kommandon (bearbetas senare)</b>\n"
+"<b>&lt;&amp;Ynnnn&gt;</b>ersätts med innevarande år minus nnnn Användbart till exempel i födelsedagspåminnelser (t.ex. för beräkning av ålder)."
 
 #: src/orage-appointment-window.c:3864
 msgid "Alarm"
@@ -1075,6 +1141,11 @@ msgid ""
 "- before a TODO ends\n"
 "- after a TODO starts"
 msgstr ""
+"<b>Alternativ för larmtid</b>\n"
+"Du kan utlösa alarm:\n"
+"- före en händelse startar\n"
+"- innan en att göra slutar\n"
+"- innan en att göra startar"
 
 #: src/orage-appointment-window.c:3904
 msgid "Persistent alarm"
@@ -1098,11 +1169,11 @@ msgstr "Använd"
 
 #: src/orage-appointment-window.c:3927
 msgid "Select this if you want audible alarm."
-msgstr ""
+msgstr "Välj detta om du vill ha ett hörbart larm."
 
 #: src/orage-appointment-window.c:3932
 msgid "Sound command is not set."
-msgstr ""
+msgstr "Ljudkommando är inte inställt"
 
 #: src/orage-appointment-window.c:3961
 msgid "Repeat alarm sound"
@@ -1123,7 +1194,7 @@ msgstr "Använd Orage-fönstret"
 
 #: src/orage-appointment-window.c:4007
 msgid "Select this if you want Orage window alarm."
-msgstr ""
+msgstr "Välj detta om du vill ha Orage-fönsterlarm."
 
 #: src/orage-appointment-window.c:4019
 msgid "Use notification"
@@ -1131,7 +1202,7 @@ msgstr "Använd notifiering"
 
 #: src/orage-appointment-window.c:4021
 msgid "Select this if you want notification alarm."
-msgstr ""
+msgstr "Välj detta om du vill ha ett aviseringslarm."
 
 #: src/orage-appointment-window.c:4029
 msgid "Set timeout"
@@ -1139,7 +1210,7 @@ msgstr "Ange tidsgräns"
 
 #: src/orage-appointment-window.c:4031
 msgid "Select this if you want notification to expire automatically."
-msgstr ""
+msgstr "Välj detta om du vill att aviseringen ska upphöra automatiskt."
 
 #: src/orage-appointment-window.c:4042
 msgid "0 = system default expiration time"
@@ -1156,7 +1227,7 @@ msgstr "Procedur"
 
 #: src/orage-appointment-window.c:4066
 msgid "Select this if you want procedure or script alarm."
-msgstr ""
+msgstr "Välj detta om du vill ha procedur eller skriptlarm."
 
 #: src/orage-appointment-window.c:4078
 msgid ""
@@ -1170,10 +1241,19 @@ msgid ""
 "- &lt;&amp;ST&gt; appointment start time\n"
 "- &lt;&amp;ET&gt; appointment end time"
 msgstr ""
+"<b>Bearbetning av skalkommandon\n"
+"Denna sträng skickas direkt till skalet, så du måste själv hantera all escape-hantering.\n"
+"\n"
+"Följande platshållare ersätts vid körning:\n"
+"- &lt;&amp;T&gt;  titel på mötet\n"
+"- &lt;&amp;D&gt;  beskrivning av mötet\n"
+"- &lt;&amp;AT&gt; alarmtid\n"
+"- &lt;&amp;ST&gt; starttid för möte\n"
+"- &lt;&amp;ET&gt; sluttid för möte"
 
 #: src/orage-appointment-window.c:4102
 msgid "Test this alarm by raising it now."
-msgstr ""
+msgstr "Testa detta larm genom att utlösa det nu."
 
 #: src/orage-appointment-window.c:4115
 msgid "<b>Default alarm</b>"
@@ -1181,7 +1261,7 @@ msgstr "<b>Standardalarm</b>"
 
 #: src/orage-appointment-window.c:4130
 msgid "Store current settings as default alarm."
-msgstr ""
+msgstr "Spara aktuella inställningar som standardalarm."
 
 #: src/orage-appointment-window.c:4132
 msgid "_Revert"
@@ -1189,7 +1269,7 @@ msgstr "_Återgå"
 
 #: src/orage-appointment-window.c:4141
 msgid "Set current settings from default alarm."
-msgstr ""
+msgstr "Ställ in aktuella inställningar utifrån standardlarm."
 
 #: src/orage-appointment-window.c:4206
 msgid "None"
@@ -1246,6 +1326,10 @@ msgid ""
 "An exception can be either exclusion (-) or inclusion (+), depending on selection.\n"
 "Remove by clicking the date."
 msgstr ""
+"<b>Undantagsdatum\n"
+"Lägg till undantagsdatum genom att klicka på dagar i kalendern nedan.\n"
+"Ett undantag kan vara antingen exkludering (-) eller inkludering (+), beroende på val.\n"
+"Ta bort genom att klicka på datumet."
 
 #: src/orage-appointment-window.c:4324
 msgid "Add excluded date (-)"
@@ -1253,7 +1337,7 @@ msgstr "Lägg till undantagsdatum (-)"
 
 #: src/orage-appointment-window.c:4326
 msgid "Excluded days are full days where this appointment is not happening."
-msgstr ""
+msgstr "Exkluderade dagar är hela dagar då detta möte inte äger rum."
 
 #: src/orage-appointment-window.c:4333
 msgid "Add included time (+)"
@@ -1264,6 +1348,8 @@ msgid ""
 "Included times have same timezone than start time, but they may have "
 "different time."
 msgstr ""
+"De inkluderade tidpunkterna har samma tidszon som starttiden, men de kan ha "
+"en annan tid."
 
 #. calendars showing the action days
 #: src/orage-appointment-window.c:4354
@@ -1357,15 +1443,15 @@ msgstr "minuter"
 
 #: src/orage-sync-edit-dialog.c:141
 msgid "The name or description of this synchronization task."
-msgstr ""
+msgstr "Namnet eller beskrivningen av den här synkroniseringsuppgiften."
 
 #: src/orage-sync-edit-dialog.c:144
 msgid "Command for synchronization."
-msgstr ""
+msgstr "Kommando för synkronisering"
 
 #: src/orage-sync-edit-dialog.c:147
 msgid "Synchronization period in minutes."
-msgstr ""
+msgstr "Synkroniseringsperiod i minuter"
 
 #: src/orage-sync-edit-dialog.c:166 src/parameters.c:1435 src/reminder.c:696
 msgid "_Close"
@@ -1604,7 +1690,7 @@ msgstr "Använd nytt användargränssnitt"
 
 #: src/parameters.c:821
 msgid "Enable the new interface layout (requires restart)."
-msgstr ""
+msgstr "Aktivera den nya gränssnittslayouten (kräver omstart)."
 
 #: src/parameters.c:826
 msgid "Show borders"
@@ -1640,6 +1726,9 @@ msgid ""
 " 1 to show only the selected day, or a higher value to include additional "
 "days."
 msgstr ""
+"Antal dagar som ska visas i händelsefönstret. Ange 0 för att inaktivera "
+"visningen, 1 för att endast visa den valda dagen, eller ett högre värde för "
+"att inkludera ytterligare dagar."
 
 #: src/parameters.c:896
 msgid "Number of days to show in event window"
@@ -1826,7 +1915,7 @@ msgstr "Skjut upp"
 
 #: src/reminder.c:714
 msgid "Remind me again after the specified time."
-msgstr ""
+msgstr "Påminn mig efter den angivna tiden"
 
 #: src/reminder.c:998
 msgid "Next active alarms:"
@@ -1835,11 +1924,11 @@ msgstr "Nästa aktiva alarm:"
 #: src/reminder.c:1040
 #, c-format
 msgid "<span weight=\"bold\">%1$02d d %2$02d h %3$02d min to:</span> %4$s"
-msgstr ""
+msgstr "<span weight=\"bold\">%1$02d d %2$02d t %3$02d min till:</span> %4$s"
 
 #: src/reminder.c:1057
 msgid "No active alarms found"
-msgstr ""
+msgstr "Inga aktiva alarm hittades"
 
 #: src/timezone_names.c:31
 msgid "Africa"
