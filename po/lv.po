@@ -3100,7 +3100,7 @@ msgstr "Āzija/Omska"
 
 #: src/timezone_names.c:325
 msgid "Asia/Oral"
-msgstr "Āzija/Uraļska"
+msgstr "Āzija/Orala"
 
 #: src/timezone_names.c:326
 msgid "Asia/Phnom_Penh"
@@ -3612,7 +3612,7 @@ msgstr "Eiropa/Bīzingena"
 
 #: src/timezone_names.c:453
 msgid "Europe/Chisinau"
-msgstr "Eiropa/Kišiņeva"
+msgstr "Eiropa/Kišinēva"
 
 #: src/timezone_names.c:454
 msgid "Europe/Copenhagen"
