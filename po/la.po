@@ -1,0 +1,4239 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-apps.orage package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Richard Neville, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce-apps.orage\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-12-07 00:56+0100\n"
+"PO-Revision-Date: 2022-02-01 14:01+0000\n"
+"Last-Translator: Richard Neville, 2026\n"
+"Language-Team: Latin (https://app.transifex.com/xfce/teams/16840/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. date only appointment
+#: src/event-list.c:183
+msgid "All day"
+msgstr "Tōtus diēs"
+
+#: src/event-list.c:607 src/event-list.c:1456
+msgid "Time"
+msgstr "Tempus"
+
+#: src/event-list.c:789
+msgid "No rows have been selected."
+msgstr "Nullae lineae selectur."
+
+#: src/event-list.c:790
+msgid "Click a row to select it and after that you can copy it."
+msgstr "Clicca lineam ut eam selgias deinde eam duplicare potes."
+
+#: src/event-list.c:1014
+msgid "You will permanently remove all selected appointments."
+msgstr "Omnia cōnstitūta sēlēcta perpetuō dēlēbis."
+
+#: src/event-list.c:1015 src/orage-appointment-window.c:982
+#: src/orage-appointment-window.c:1645 src/parameters.c:644
+msgid "Do you want to continue?"
+msgstr "Visne continure?"
+
+#: src/event-list.c:1016 src/orage-appointment-window.c:1646
+#: src/parameters.c:645
+msgid "No, cancel the removal"
+msgstr "Nōn, rescinde rēmovēre"
+
+#: src/event-list.c:1017
+msgid "Yes, remove them"
+msgstr "Ita, rēmovē eōs"
+
+#: src/event-list.c:1077 src/orage-appointment-window.c:1744
+#: src/orage-appointment-window.c:1759 src/orage-month-view.c:181
+#: src/orage-week-window.c:565
+msgid "Pick the date"
+msgstr "Sēlige diem"
+
+#: src/event-list.c:1079 src/event-list.c:1233
+#: src/orage-appointment-window.c:1746 src/orage-appointment-window.c:1761
+#: src/orage-week-window.c:494 src/orage-week-window.c:567 src/tray_icon.c:386
+msgid "Today"
+msgstr "Hodiē"
+
+#. ********* File menu *********
+#. File menu
+#. File menu stuff
+#. ********* File menu *********
+#. File menu
+#: src/event-list.c:1134 src/interface.c:865
+#: src/orage-appointment-window.c:2877 src/orage-week-window.c:388
+#: src/orage-window-classic.c:281 src/orage-window-next.c:129
+msgid "_File"
+msgstr "_Plica"
+
+#: src/event-list.c:1140 src/orage-appointment-window.c:2895
+msgid "D_uplicate"
+msgstr "D_uplica"
+
+#. ********* View menu *********
+#. View menu
+#: src/event-list.c:1157 src/orage-week-window.c:398
+#: src/orage-window-classic.c:310 src/orage-window-next.c:141
+msgid "_View"
+msgstr "_Aspectus"
+
+#. ********* Go menu   *********
+#: src/event-list.c:1176 src/orage-week-window.c:412
+msgid "_Go"
+msgstr "_Ī"
+
+#: src/event-list.c:1222 src/orage-week-window.c:485
+#: src/orage-window-next.c:130
+msgid "New"
+msgstr "Novum"
+
+#: src/event-list.c:1224 src/orage-appointment-window.c:3526
+msgid "Duplicate"
+msgstr "Duplica"
+
+#: src/event-list.c:1226 src/orage-appointment-window.c:3531
+msgid "Delete"
+msgstr "Dēlē"
+
+#: src/event-list.c:1231
+msgid "Back"
+msgstr "Redī"
+
+#: src/event-list.c:1235
+msgid "Forward"
+msgstr "Prōcēde"
+
+#: src/event-list.c:1240 src/orage-week-window.c:503
+#: src/orage-window-next.c:132
+msgid "Refresh"
+msgstr "Renovā"
+
+#: src/event-list.c:1242
+msgid "Find"
+msgstr "Quaere"
+
+#: src/event-list.c:1247 src/interface.c:883 src/orage-week-window.c:508
+#: src/orage-window-next.c:135
+msgid "Close"
+msgstr "Claude"
+
+#: src/event-list.c:1249
+msgid "Dayview"
+msgstr "Aspectus Diei"
+
+#: src/event-list.c:1279 src/orage-appointment-window.c:3561
+#: src/orage-import.c:64
+msgid "Event"
+msgstr "Eventum"
+
+#: src/event-list.c:1284
+msgid "Extra days to show:"
+msgstr "Plus dies ostendere:"
+
+#: src/event-list.c:1298
+msgid "only first repeating"
+msgstr "prīmā tantum vice"
+
+#: src/event-list.c:1307
+msgid ""
+"Show only the <b>first occurrence</b> of repeating events.\n"
+"By default, all occurrences are shown.\n"
+"\n"
+"<b>Note:</b>\n"
+"- Urgencies are still shown for all events.\n"
+"- Repeating events may appear earlier in the list because only the first occurrence is displayed."
+msgstr ""
+"Ostende ēventūs quī repetuntur <b>prīmā tantum vice</b>.\n"
+"Nisi aliud eligis, omnēs vicēs ostenduntur.\n"
+"\n"
+"<b>Nota:</b>\n"
+"- Urgentia omnium ēventuum adhūc ostenditur.\n"
+"- Ēventūs quī repetuntur possunt prius in indice apparēre, quia prīmā tantum vice ostenduntur."
+
+#: src/event-list.c:1319
+msgid "also old"
+msgstr "quoque vetus"
+
+#: src/event-list.c:1325
+msgid ""
+"Show old events in the list.\n"
+"\n"
+"This option is only available when <b>Only first repeating</b> is enabled to avoid very long lists.\n"
+"\n"
+"<b>Note:</b> The extra days setting still controls how many future appointments are shown."
+msgstr ""
+"Ostende ēventūs praeteritōs in indice.\n"
+"\n"
+"Haec optiō adest tantum cum <b>Prīmā tantum vice</b> adhibētur, nē indicēs nimis longī sint.\n"
+"\n"
+"<b>Nota:</b> Optiō diērum additiōnālium adhūc dēfīnit quot cōnstitūta futūra ostendantur."
+
+#: src/event-list.c:1353 src/orage-appointment-window.c:3571
+#: src/orage-import.c:67
+msgid "Todo"
+msgstr "Faciendum"
+
+#: src/event-list.c:1367 src/orage-appointment-window.c:3580
+#: src/orage-import.c:70
+msgid "Journal"
+msgstr "Diārium"
+
+#: src/event-list.c:1370
+msgid "Journal entries starting from:"
+msgstr "Notae diāriī ā diē:"
+
+#: src/event-list.c:1395
+msgid "Search"
+msgstr "Quaere"
+
+#: src/event-list.c:1398
+msgid "Search text "
+msgstr "Quaere textum "
+
+#: src/event-list.c:1464
+msgid "Flags"
+msgstr "Vexillia"
+
+#. title
+#: src/event-list.c:1472 src/orage-appointment-window.c:3593
+#: src/orage-window-classic.c:487 src/orage-window-classic.c:504
+#: src/orage-window-next.c:895 src/orage-window-next.c:913
+msgid "Title"
+msgstr "Titlus"
+
+#: src/event-list.c:1499
+msgid ""
+"Double click line to edit it.\n"
+"\n"
+"<b>Flags in order:</b>\n"
+"1. Alarm:\n"
+"   n = no alarm, A = alarm is set, P = persistent alarm is set\n"
+"2. Recurrence:\n"
+"   n = no recurrence, H = hourly, D = daily, W = weekly, M = monthly, Y = yearly\n"
+"3. Type:\n"
+"   f = free, B = busy\n"
+"4. Located in file:\n"
+"   O = Orage, A = archive, F = foreign\n"
+"5. Appointment type:\n"
+"   E = event, T = todo, J = journal"
+msgstr ""
+"Bis preme līneam ut eam mūtēs.\n"
+"\n"
+"<b>Signa ex ōrdine:</b>\n"
+"I. Monitum:\n"
+"   n = nūllum monitum, A = monitum positum est, P = monitum persistēns positum est\n"
+"II. Repetītiō:\n"
+"   n = nūlla repetītiō, H = singulīs hōrīs, D = cotīdiē, W = singulīs hebdomadibus, M = singulīs mēnsibus, Y = singulīs annīs\n"
+"III. Genus:\n"
+"   f = līberum, B = occupātum\n"
+"IV. Plica in quā continētur:\n"
+"   O = Orage, A = archīvum, F = plica aliena\n"
+"V. Genus cōnstitūtī:\n"
+"   E = ēventus, T = faciendum, J = diārium"
+
+#: src/ical-code.c:863
+msgid "Orage default alarm"
+msgstr "Excitābulum praedēsignātum Orage"
+
+#. to avoid timing problems when updating entry
+#. Create file chooser
+#: src/interface.c:269 src/orage-appointment-window.c:932 src/parameters.c:390
+msgid "Select a file..."
+msgstr "Sēlige plicam..."
+
+#: src/interface.c:276
+msgid "Calendar files"
+msgstr "Plicae Calendarīs"
+
+#: src/interface.c:282 src/orage-appointment-window.c:947
+msgid "All Files"
+msgstr "Omnēs Plicae"
+
+#: src/interface.c:654
+msgid "Current foreign files"
+msgstr "Plicae alienae praesentes"
+
+#: src/interface.c:677
+msgid "READ ONLY"
+msgstr "Legere tantum"
+
+#: src/interface.c:679
+msgid "READ WRITE"
+msgstr "Legere et scrībere"
+
+#: src/interface.c:684 src/orage-appointment-window.c:2331
+msgid "_Remove"
+msgstr "_Removē"
+
+#: src/interface.c:703
+msgid "***** No foreign files *****"
+msgstr "***** Nūllae plicae alienae *****"
+
+#: src/interface.c:718
+msgid "Foreign file add failed"
+msgstr "Alienam plicam addere nōn potuit"
+
+#: src/interface.c:725
+msgid "Orage can only handle 10 foreign files. Limit reached"
+msgstr ""
+"Orage tantum decem plicās alienās administrāre potest. Plūrēs plicae addī "
+"nōn possunt."
+
+#: src/interface.c:735
+msgid "Filename is empty."
+msgstr "Nōmen plicae vacuum est."
+
+#: src/interface.c:745
+msgid "Name is empty."
+msgstr "Nōmen vacuum est."
+
+#: src/interface.c:755
+msgid "File does not exist."
+msgstr "Plica nōn est."
+
+#: src/interface.c:766
+msgid "Same filename already exists in Orage."
+msgstr "Identem nōmen plicae iam in Orage est."
+
+#: src/interface.c:776
+msgid "Same name already exists in Orage."
+msgstr "Identem nōmen iam in Orage est."
+
+#: src/interface.c:1029
+msgid "Import/export"
+msgstr "Importā/Exportā"
+
+#: src/interface.c:1036
+msgid "Import"
+msgstr "Importā"
+
+#: src/interface.c:1044
+msgid "Read from file:"
+msgstr "Lege ex plicā:"
+
+#: src/interface.c:1054 src/interface.c:1103 src/interface.c:1287
+#: src/interface.c:1388 src/interface.c:1477
+#: src/orage-appointment-window.c:3948 src/parameters.c:395
+#: src/parameters.c:763 src/reminder.c:689
+msgid "_Open"
+msgstr "_Aperi"
+
+#: src/interface.c:1061 src/interface.c:1110 src/interface.c:1294
+#: src/interface.c:1395 src/orage-appointment-window.c:4121
+msgid "_Save"
+msgstr "_Servā"
+
+#: src/interface.c:1075
+msgid ""
+"Separate filenames with commas.\n"
+"\n"
+"<b>Note:</b> Commas are not allowed in Orage filenames."
+msgstr ""
+"Sēparā nōmina plicārum commatibus.\n"
+"\n"
+"<b>Nota:</b> Commata in nōminibus plicārum Orage nōn permittuntur."
+
+#: src/interface.c:1082
+msgid "Export"
+msgstr "Exportā"
+
+#: src/interface.c:1090
+msgid "Write to file:"
+msgstr "Scribe ad plicam:"
+
+#: src/interface.c:1125 src/interface.c:1143
+msgid "Select"
+msgstr "Sēlige"
+
+#: src/interface.c:1130
+msgid "All appointments"
+msgstr "Cōnstitūta omnēs"
+
+#: src/interface.c:1149
+msgid "Named appointments:"
+msgstr "Cōnstitūta nominatur:"
+
+#: src/interface.c:1168
+msgid ""
+"Only events from the main calendar file are exported.\n"
+"\n"
+"<b>Note:</b> Archived and foreign events are not included."
+msgstr ""
+"Tantum ēventūs ē plicā prīmāriā calendāriī exportantur.\n"
+"\n"
+"<b>Nota:</b> Ēventūs in archīvō et ēventūs alienī nōn comprehenduntur."
+
+#: src/interface.c:1173
+msgid ""
+"Only events from the main calendar file are exported.\n"
+"\n"
+"<b>Note:</b> Foreign events are not included."
+msgstr ""
+"Tantum ēventūs ē plicā prīmāriā calendāriī exportantur.\n"
+"\n"
+"<b>Nota:</b> Ēventūs alienī nōn comprehenduntur."
+
+#: src/interface.c:1178
+msgid "You can easily drag these from event-list window."
+msgstr "Eōs ex fenestrā indicis ēventuum facile trahere potes."
+
+#: src/interface.c:1180
+msgid "Orage appointment UIDs separated by commas."
+msgstr "Cōnstituta Orage UIDs commatibus sērperāt."
+
+#: src/interface.c:1186
+msgid "Archive"
+msgstr "Tabulārium"
+
+#: src/interface.c:1195 src/interface.c:1217
+#: src/orage-appointment-window.c:4100
+msgid "_Execute"
+msgstr "_Exsequere"
+
+#: src/interface.c:1201
+#, c-format
+msgid "Archive now (threshold: %d months)"
+msgstr "Nunc in archīvum pōne (līmes: %d mēnsēs)"
+
+#: src/interface.c:1212
+msgid "You can change archive threshold in parameters."
+msgstr "archīvum līmes in parametrā mūtāre potes"
+
+#: src/interface.c:1224
+msgid "Revert archive now"
+msgstr "Restitue archivum nunc"
+
+#: src/interface.c:1232
+msgid ""
+"<b>Restore all archived events</b> into the main Orage file and remove the archive file.\n"
+"\n"
+"This is useful, for example, when exporting or moving Orage appointments to another system."
+msgstr ""
+"<b>Restitue omnēs ēventūs ex archīvō</b> in plicam prīmāriam Orage et remove plicam archīvī.\n"
+"\n"
+"Hoc ūtile est, exempli grātiā, cum cōnstitūta Orage ad aliud systēma exportās aut transfers."
+
+#: src/interface.c:1246
+msgid "Orage files"
+msgstr "Orage plicae"
+
+#: src/interface.c:1253
+msgid "Orage main calendar file"
+msgstr "Orage primaria plica calendārīs"
+
+#: src/interface.c:1262 src/interface.c:1364
+msgid "Current file:"
+msgstr "Iam plica:"
+
+#: src/interface.c:1275 src/interface.c:1377
+msgid "New file:"
+msgstr "Nova plica:"
+
+#: src/interface.c:1305 src/interface.c:1406
+msgid "Action options:"
+msgstr "Optiōnēs Actiōnīs:"
+
+#: src/interface.c:1309 src/interface.c:1410
+msgid "Rename"
+msgstr "Trānsnōminā"
+
+#: src/interface.c:1317
+msgid ""
+"<b>Internal Orage file rename only.</b>\n"
+"\n"
+"External filesystem is not modified. The new file must already exist."
+msgstr ""
+"<b>Mūtā nōmen plicae tantum intrā Orage.</b>\n"
+"\n"
+"Systēma plicārum externum nōn mūtātur. Plica nova iam exsistere dēbet."
+
+#: src/interface.c:1323 src/interface.c:1418
+msgid "Copy"
+msgstr "Duplicā"
+
+#: src/interface.c:1330
+msgid "Current file is copied and stays unmodified in the old place."
+msgstr "Praesens plica duplicāt et nōn mūtātiō in vetō lōcō."
+
+#: src/interface.c:1334 src/interface.c:1426
+msgid "Move"
+msgstr "Movē"
+
+#: src/interface.c:1341
+msgid "Current file is moved and vanishes from the old place."
+msgstr "Praesēns plica movit et disapparit ex vetō lōcō."
+
+#: src/interface.c:1355
+msgid "Archive file"
+msgstr "Tabulāri plicam"
+
+#: src/interface.c:1452
+msgid "Foreign files"
+msgstr "Alienae plicae"
+
+#: src/interface.c:1459
+msgid "Add new foreign file"
+msgstr "Adde novam alienam plicam"
+
+#: src/interface.c:1467
+msgid "Foreign file:"
+msgstr "Aliena plica:"
+
+#: src/interface.c:1484 src/orage-appointment-window.c:2404
+#: src/parameters.c:1392
+msgid "_Add"
+msgstr "_Adde"
+
+#: src/interface.c:1499
+msgid "Visible name:"
+msgstr "Nōmen vīsibilis:"
+
+#: src/interface.c:1509
+msgid "Read only"
+msgstr "Legere tantum"
+
+#: src/interface.c:1519
+msgid ""
+"<b>Enable read-only mode</b> if you want to ensure that Orage never modifies this file.\n"
+"\n"
+"<b>Warning:</b> modifying foreign files may make them incompatible with the original application."
+msgstr ""
+"<b>Adhibe modum legendī tantum</b> sī vīs ut Orage numquam hanc plicam mūtet.\n"
+"\n"
+"<b>Monitum:</b> Sī plicās alienās mūtās, fierī potest ut eae cum applicātiōne orīginālī iam adhibērī nōn possint."
+
+#: src/interface.c:1524
+msgid "This internal name is displayed to user instead of file name."
+msgstr "internus nōmen ad ūsōrem ostendit, nōn nōmen plicae."
+
+#: src/interface.c:1538
+msgid "Exchange data - Orage"
+msgstr "Commūtātiō datōrum – Orage"
+
+#: src/main.c:52 src/orage-appointment-window.c:709
+#: org.xfce.orage.appdata.xml.in:7
+msgid "Orage"
+msgstr "Orage"
+
+#: src/orage-about.c:44 org.xfce.orage.appdata.xml.in:8
+msgid "Orage is a time-managing application for the Xfce desktop environment"
+msgstr ""
+
+#: src/orage-about.c:51
+msgid "translator-credits"
+msgstr "Richard Neville <aslanmane@protonmail.com> MMXXVI"
+
+#: src/orage-application.c:169
+msgid "Released under the terms of the GNU General Public License."
+msgstr ""
+
+#: src/orage-application.c:171
+#, c-format
+msgid "Compiled against GTK+-%d.%d.%d, using GTK+-%d.%d.%d."
+msgstr "Compīlātum cum GTK+ %d.%d.%d, coniūnctum cum GTK+ %d.%d.%d."
+
+#: src/orage-application.c:176
+#, c-format
+msgid "Compiled against libxfce4ui-%d.%d.%d, using libxfce4ui-%d.%d.%d."
+msgstr "Compīlātum cum libxfce4ui-%d.%d.%d, adhibit libxfce4ui-%d.%d.%d."
+
+#: src/orage-application.c:181
+#, c-format
+msgid "Compiled against libical-%d.%d.%d."
+msgstr "Compīlātum cum libical-%d.%d.%d."
+
+#: src/orage-application.c:186
+#, c-format
+msgid "Compiled against libnotify-%d.%d.%d."
+msgstr "Compīlātum cum libnotify-%d.%d.%d."
+
+#: src/orage-application.c:189
+msgid "Not using libnotify."
+msgstr "Libnotify nōn adhibit."
+
+#: src/orage-application.c:194
+msgid "Using automatic archiving."
+msgstr "Sponte tabulārit."
+
+#: src/orage-application.c:196
+msgid "Not using archiving."
+msgstr "Nōn tabulārit."
+
+#: src/orage-application.c:200
+#, c-format
+msgid "Please report bugs to <%s>."
+msgstr "Quaesō, vitia ad <%s> nūntiā."
+
+#: src/orage-application.c:783
+msgid "Open today's tasks"
+msgstr ""
+
+#: src/orage-application.c:792
+msgid "Add new appointment"
+msgstr ""
+
+#: src/orage-application.c:801
+msgid "Show preferences form"
+msgstr ""
+
+#: src/orage-application.c:810
+msgid "Make Orage visible/unvisible"
+msgstr ""
+
+#: src/orage-application.c:819
+msgid "Add a foreign file"
+msgstr "Adde alienam plicam"
+
+#: src/orage-application.c:828
+msgid "Remove a foreign file"
+msgstr "Rēmovē alienam plicam"
+
+#: src/orage-application.c:837
+msgid "Import appointments from file to Orage"
+msgstr ""
+
+#: src/orage-application.c:846
+msgid "Export appointments from Orage to file"
+msgstr ""
+
+#: src/orage-application.c:855
+msgid "Select logging backend (glib|orage)"
+msgstr ""
+
+#: src/orage-application.c:864
+msgid "Show version of Orage"
+msgstr "Ostende versiō Orage"
+
+#. if (gtk_toggle_button_get_active(
+#. GTK_TOGGLE_BUTTON(apptw->Type_journal_rb)))
+#. end time
+#: src/orage-appointment-window.c:525 src/orage-appointment-window.c:565
+#: src/orage-appointment-window.c:3627 src/orage-window-classic.c:507
+#: src/orage-window-next.c:916
+msgid "End"
+msgstr "Ultimus"
+
+#: src/orage-appointment-window.c:545 src/orage-window-classic.c:490
+#: src/orage-window-next.c:898
+msgid "Due"
+msgstr ""
+
+#: src/orage-appointment-window.c:940
+msgid "Sound Files"
+msgstr ""
+
+#: src/orage-appointment-window.c:981
+msgid "The appointment information has been modified."
+msgstr ""
+
+#: src/orage-appointment-window.c:983
+msgid "No, do not leave"
+msgstr ""
+
+#: src/orage-appointment-window.c:984
+msgid "Yes, ignore modifications and leave"
+msgstr ""
+
+#: src/orage-appointment-window.c:1013
+msgid "The end of this appointment is earlier than the beginning."
+msgstr ""
+
+#: src/orage-appointment-window.c:1426 src/orage-appointment-window.c:2193
+msgid "Not set"
+msgstr ""
+
+#: src/orage-appointment-window.c:1471
+msgid "Add new appointment to this file."
+msgstr ""
+
+#: src/orage-appointment-window.c:1472 src/orage-appointment-window.c:1533
+msgid "Orage default file"
+msgstr ""
+
+#: src/orage-appointment-window.c:1578
+msgid "Appointment addition failed."
+msgstr ""
+
+#: src/orage-appointment-window.c:1579
+msgid ""
+"Error happened when adding appointment. Look more details from the log file."
+msgstr ""
+
+#: src/orage-appointment-window.c:1591
+msgid "Appointment update failed."
+msgstr ""
+
+#: src/orage-appointment-window.c:1592
+msgid ""
+"Look more details from the log file. (Perhaps file was updated external from"
+" Orage?)"
+msgstr ""
+
+#: src/orage-appointment-window.c:1644
+msgid "This appointment will be permanently removed."
+msgstr ""
+
+#: src/orage-appointment-window.c:1647
+msgid "Yes, remove it"
+msgstr "Ita, rēmovē id"
+
+#: src/orage-appointment-window.c:2140
+msgid "This appointment does not exist."
+msgstr "Cōnstitum nōn est."
+
+#: src/orage-appointment-window.c:2141
+msgid "It was probably removed, please refresh your screen."
+msgstr ""
+
+#: src/orage-appointment-window.c:2358
+msgid "Current categories"
+msgstr "Catēgoriae praesentes"
+
+#: src/orage-appointment-window.c:2380
+msgid "Add new category with color"
+msgstr "Adde novam catergoriam cum colore"
+
+#: src/orage-appointment-window.c:2389
+msgid "Category:"
+msgstr "Catergoria:"
+
+#: src/orage-appointment-window.c:2432
+msgid "Colors of categories - Orage"
+msgstr "Colorēs catēgoriārum - Orage"
+
+#: src/orage-appointment-window.c:2479
+msgid "*** COPY ***"
+msgstr "*** DUPLICA ***"
+
+#: src/orage-appointment-window.c:2532 src/orage-appointment-window.c:3855
+msgid "Before Start"
+msgstr "Ante initiōnem"
+
+#: src/orage-appointment-window.c:2532 src/orage-appointment-window.c:3855
+msgid "Before End"
+msgstr "Ante ultimum"
+
+#: src/orage-appointment-window.c:2532 src/orage-appointment-window.c:3856
+msgid "After Start"
+msgstr "Post initiōnem"
+
+#: src/orage-appointment-window.c:2532 src/orage-appointment-window.c:3856
+msgid "After End"
+msgstr "Post ultimum"
+
+#. window title
+#: src/orage-appointment-window.c:2850
+msgid "New appointment - Orage"
+msgstr "Novum cōnstitutum"
+
+#: src/orage-appointment-window.c:2883
+msgid "Sav_e and close"
+msgstr "Servā et Claud_e"
+
+#: src/orage-appointment-window.c:3199
+msgid "first"
+msgstr "primus"
+
+#: src/orage-appointment-window.c:3199
+msgid "second"
+msgstr "secundus"
+
+#: src/orage-appointment-window.c:3199
+msgid "third"
+msgstr "tertius"
+
+#: src/orage-appointment-window.c:3199
+msgid "fourth"
+msgstr "quattour"
+
+#: src/orage-appointment-window.c:3199
+msgid "last"
+msgstr "ultimus"
+
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
+msgid "Monday"
+msgstr "Diēs Lūnae"
+
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
+msgid "Tuesday"
+msgstr "Diēs Mārtis"
+
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
+msgid "Wednesday"
+msgstr "Diēs Mercuriī"
+
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
+msgid "Thursday"
+msgstr "Diēs Iovis"
+
+#: src/orage-appointment-window.c:3209 src/orage-month-view.c:339
+msgid "Friday"
+msgstr "Diēs Veneris"
+
+#: src/orage-appointment-window.c:3210 src/orage-month-view.c:340
+msgid "Saturday"
+msgstr "Diēs Sabbatī"
+
+#: src/orage-appointment-window.c:3210 src/orage-month-view.c:340
+msgid "Sunday"
+msgstr "Diēs Dominī"
+
+#: src/orage-appointment-window.c:3223 src/orage-appointment-window.c:3256
+#: src/orage-appointment-window.c:3363 src/orage-appointment-window.c:3397
+msgid "Every"
+msgstr "Omnis"
+
+#: src/orage-appointment-window.c:3228
+msgid "day(s)"
+msgstr "diēs"
+
+#: src/orage-appointment-window.c:3245
+msgid "Mon"
+msgstr "Lūn"
+
+#: src/orage-appointment-window.c:3245
+msgid "Tue"
+msgstr "Mār"
+
+#: src/orage-appointment-window.c:3245
+msgid "Wed"
+msgstr "Mer"
+
+#: src/orage-appointment-window.c:3245
+msgid "Thu"
+msgstr "Iov"
+
+#: src/orage-appointment-window.c:3245
+msgid "Fri"
+msgstr "Ven"
+
+#: src/orage-appointment-window.c:3245
+msgid "Sat"
+msgstr "Sab"
+
+#: src/orage-appointment-window.c:3245
+msgid "Sun"
+msgstr "Dom"
+
+#: src/orage-appointment-window.c:3263
+msgid "week(s) on:"
+msgstr "septimana(e) in:"
+
+#: src/orage-appointment-window.c:3299
+msgid "From the beginning of the month:"
+msgstr ""
+
+#: src/orage-appointment-window.c:3312
+msgid "From the end of the month:"
+msgstr ""
+
+#: src/orage-appointment-window.c:3325
+msgid "Every:"
+msgstr "Omnia:"
+
+#: src/orage-appointment-window.c:3353
+msgid "January"
+msgstr "Iānuārius"
+
+#: src/orage-appointment-window.c:3353
+msgid "February"
+msgstr "Februārius"
+
+#: src/orage-appointment-window.c:3353
+msgid "March"
+msgstr "Mārtius"
+
+#: src/orage-appointment-window.c:3353
+msgid "April"
+msgstr "Aprīlis"
+
+#: src/orage-appointment-window.c:3353
+msgid "May"
+msgstr "Māius"
+
+#: src/orage-appointment-window.c:3354
+msgid "June"
+msgstr "Iūnius"
+
+#: src/orage-appointment-window.c:3354
+msgid "July"
+msgstr "Iūlius"
+
+#: src/orage-appointment-window.c:3354
+msgid "August"
+msgstr "Augustus"
+
+#: src/orage-appointment-window.c:3354
+msgid "September"
+msgstr "September"
+
+#: src/orage-appointment-window.c:3354
+msgid "October"
+msgstr "Octōber"
+
+#: src/orage-appointment-window.c:3355
+msgid "November"
+msgstr "November"
+
+#: src/orage-appointment-window.c:3355
+msgid "December"
+msgstr "December"
+
+#. TRANSLATORS: this string is part of date line, for example
+#. * "second Thursday of August". In some languages ​​it is not necessary to
+#. use
+#. * the string "of", it can be replaced with an empty string.
+#: src/orage-appointment-window.c:3371
+msgid "of"
+msgstr "ex"
+
+#: src/orage-appointment-window.c:3402
+msgid "hour(s)"
+msgstr "hōrā(e)"
+
+#: src/orage-appointment-window.c:3438
+msgid "Repeat forever"
+msgstr "Perpetuo iterum"
+
+#: src/orage-appointment-window.c:3443
+msgid "Repeat"
+msgstr "Iterum"
+
+#: src/orage-appointment-window.c:3451 src/orage-appointment-window.c:3976
+msgid "times"
+msgstr ""
+
+#: src/orage-appointment-window.c:3457
+msgid "Repeat until"
+msgstr "Iterum donec"
+
+#. start time
+#: src/orage-appointment-window.c:3475 src/orage-appointment-window.c:3612
+#: src/orage-week-window.c:967 src/orage-window-classic.c:489
+#: src/orage-window-classic.c:506 src/orage-window-next.c:897
+#: src/orage-window-next.c:915
+msgid "Start"
+msgstr "Incipe"
+
+#. completed (only for TODO)
+#: src/orage-appointment-window.c:3480 src/orage-appointment-window.c:3680
+msgid "Completed"
+msgstr "Perfectus"
+
+#: src/orage-appointment-window.c:3484
+msgid ""
+"<b>Recurrence is based on the start time.</b>\n"
+"The TODO repeats at regular intervals regardless of when it was last completed."
+msgstr ""
+
+#: src/orage-appointment-window.c:3488
+msgid ""
+"<b>Recurrence is based on the completion time.</b>\n"
+"The TODO repeats after the interval counted from the last completion time.\n"
+"\n"
+"<b>Note:</b> the TODO history cannot be determined because the recurrence base changes after each completion."
+msgstr ""
+
+#: src/orage-appointment-window.c:3517
+msgid "Save"
+msgstr "Servā"
+
+#: src/orage-appointment-window.c:3519
+msgid "Save and close"
+msgstr "Servā et claude"
+
+#: src/orage-appointment-window.c:3524
+msgid "Revert"
+msgstr ""
+
+#: src/orage-appointment-window.c:3549
+msgid "Free"
+msgstr ""
+
+#: src/orage-appointment-window.c:3549
+msgid "Busy"
+msgstr "Negōstium"
+
+#: src/orage-appointment-window.c:3553
+msgid "General"
+msgstr "Generalis"
+
+#. type
+#: src/orage-appointment-window.c:3559
+msgid "Type"
+msgstr "Genus"
+
+#: src/orage-appointment-window.c:3567
+msgid ""
+"<b>Event</b> that happens at a specific time.\n"
+"For example: meeting, birthday, or TV show."
+msgstr ""
+
+#: src/orage-appointment-window.c:3576
+msgid ""
+"<b>Task or reminder</b> that should be completed sometime.\n"
+"For example: wash your car or test a new version of Orage."
+msgstr ""
+
+#: src/orage-appointment-window.c:3586
+msgid ""
+"<b>Journal entry</b> used to record something that happened.\n"
+"For example: your mother called or the first snow arrived."
+msgstr ""
+
+#. location
+#: src/orage-appointment-window.c:3599 src/orage-window-classic.c:453
+#: src/orage-window-next.c:863 src/timezone_selection.c:230
+#: src/timezone_selection.c:235
+msgid "Location"
+msgstr "Locus"
+
+#: src/orage-appointment-window.c:3607
+msgid "All day event"
+msgstr "Totum dīes eventum"
+
+#: src/orage-appointment-window.c:3630
+msgid "Set"
+msgstr ""
+
+#: src/orage-appointment-window.c:3654
+msgid "Duration"
+msgstr "Dūrātiō"
+
+#: src/orage-appointment-window.c:3658 src/orage-appointment-window.c:3873
+#: src/reminder.c:660
+msgid "days"
+msgstr "diēs"
+
+#: src/orage-appointment-window.c:3660 src/orage-appointment-window.c:3875
+#: src/reminder.c:662
+msgid "hours"
+msgstr "hōrae"
+
+#: src/orage-appointment-window.c:3662 src/orage-appointment-window.c:3877
+#: src/reminder.c:664
+msgid "mins"
+msgstr "min."
+
+#. Availability (only for EVENT)
+#: src/orage-appointment-window.c:3673
+msgid "Availability"
+msgstr ""
+
+#: src/orage-appointment-window.c:3683 src/orage-window-classic.c:491
+#: src/orage-window-next.c:899
+msgid "Done"
+msgstr "Perfectus"
+
+#. categories
+#: src/orage-appointment-window.c:3707
+msgid "Categories"
+msgstr "Catēgoriae"
+
+#: src/orage-appointment-window.c:3726
+msgid ""
+"This is special category, which can be used to color this appointment in "
+"list views."
+msgstr ""
+
+#: src/orage-appointment-window.c:3727
+msgid "_Colour"
+msgstr "_Color"
+
+#: src/orage-appointment-window.c:3732
+msgid "Update colors for categories."
+msgstr ""
+
+#. priority
+#: src/orage-appointment-window.c:3738
+msgid "Priority"
+msgstr "Ōrdō initiī"
+
+#: src/orage-appointment-window.c:3742
+msgid ""
+"<b>Priority 8 or higher</b> hides the appointment from list windows.\n"
+"\n"
+"This reduces clutter but may make the appointment harder to find.\n"
+"<b>Alarms still trigger normally.</b>\n"
+"The default limit of 8 can be changed using an undocumented parameter."
+msgstr ""
+
+#. note
+#: src/orage-appointment-window.c:3754 src/orage-window-classic.c:466
+#: src/orage-window-next.c:873
+msgid "Note"
+msgstr "Nota"
+
+#: src/orage-appointment-window.c:3774
+msgid ""
+"<b>Shorthand commands (take effect immediately)</b>\n"
+"<b>&lt;D&gt;</b> inserts current date in local format\n"
+"<b>&lt;T&gt;</b> inserts current time\n"
+"<b>&lt;DT&gt;</b> inserts date and time\n"
+"\n"
+"<b>Delayed commands (processed later)</b>\n"
+"<b>&lt;&amp;Ynnnn&gt;</b> is replaced with current year minus nnnn\n"
+"Useful for example in birthday reminders (e.g. age calculation)."
+msgstr ""
+
+#: src/orage-appointment-window.c:3864
+msgid "Alarm"
+msgstr "Excitābulum"
+
+#. **** ALARM TIME ****
+#: src/orage-appointment-window.c:3870
+msgid "Alarm time"
+msgstr "Tempus excitābuli"
+
+#: src/orage-appointment-window.c:3895
+msgid ""
+"<b>Alarm timing options</b>\n"
+"You can trigger alarms:\n"
+"- before an event starts\n"
+"- before a TODO ends\n"
+"- after a TODO starts"
+msgstr ""
+
+#: src/orage-appointment-window.c:3904
+msgid "Persistent alarm"
+msgstr ""
+
+#: src/orage-appointment-window.c:3909
+msgid ""
+"Select this if you want Orage to remind you even if it has not been active "
+"when the alarm happened."
+msgstr ""
+
+#: src/orage-appointment-window.c:3918
+msgid "Sound"
+msgstr ""
+
+#: src/orage-appointment-window.c:3922 src/orage-appointment-window.c:4064
+msgid "Use"
+msgstr ""
+
+#: src/orage-appointment-window.c:3927
+msgid "Select this if you want audible alarm."
+msgstr ""
+
+#: src/orage-appointment-window.c:3932
+msgid "Sound command is not set."
+msgstr ""
+
+#: src/orage-appointment-window.c:3961
+msgid "Repeat alarm sound"
+msgstr ""
+
+#: src/orage-appointment-window.c:3992
+msgid "sec interval"
+msgstr ""
+
+#. **** Display Alarm ****
+#: src/orage-appointment-window.c:4001
+msgid "Visual"
+msgstr ""
+
+#: src/orage-appointment-window.c:4005
+msgid "Use Orage window"
+msgstr ""
+
+#: src/orage-appointment-window.c:4007
+msgid "Select this if you want Orage window alarm."
+msgstr ""
+
+#: src/orage-appointment-window.c:4019
+msgid "Use notification"
+msgstr ""
+
+#: src/orage-appointment-window.c:4021
+msgid "Select this if you want notification alarm."
+msgstr ""
+
+#: src/orage-appointment-window.c:4029
+msgid "Set timeout"
+msgstr ""
+
+#: src/orage-appointment-window.c:4031
+msgid "Select this if you want notification to expire automatically."
+msgstr ""
+
+#: src/orage-appointment-window.c:4042
+msgid "0 = system default expiration time"
+msgstr ""
+
+#: src/orage-appointment-window.c:4050
+msgid "seconds"
+msgstr "secundi"
+
+#. **** Procedure Alarm ****
+#: src/orage-appointment-window.c:4060
+msgid "Procedure"
+msgstr ""
+
+#: src/orage-appointment-window.c:4066
+msgid "Select this if you want procedure or script alarm."
+msgstr ""
+
+#: src/orage-appointment-window.c:4078
+msgid ""
+"<b>Shell command processing</b>\n"
+"This string is passed directly to the shell, so you must handle all escaping yourself.\n"
+"\n"
+"The following placeholders are replaced at runtime:\n"
+"- &lt;&amp;T&gt;  appointment title\n"
+"- &lt;&amp;D&gt;  appointment description\n"
+"- &lt;&amp;AT&gt; alarm time\n"
+"- &lt;&amp;ST&gt; appointment start time\n"
+"- &lt;&amp;ET&gt; appointment end time"
+msgstr ""
+
+#: src/orage-appointment-window.c:4102
+msgid "Test this alarm by raising it now."
+msgstr ""
+
+#: src/orage-appointment-window.c:4115
+msgid "<b>Default alarm</b>"
+msgstr ""
+
+#: src/orage-appointment-window.c:4130
+msgid "Store current settings as default alarm."
+msgstr ""
+
+#: src/orage-appointment-window.c:4132
+msgid "_Revert"
+msgstr "_Restitue"
+
+#: src/orage-appointment-window.c:4141
+msgid "Set current settings from default alarm."
+msgstr ""
+
+#: src/orage-appointment-window.c:4206
+msgid "None"
+msgstr "Nūllum"
+
+#: src/orage-appointment-window.c:4206
+msgid "Daily"
+msgstr ""
+
+#: src/orage-appointment-window.c:4206
+msgid "Weekly"
+msgstr ""
+
+#: src/orage-appointment-window.c:4207
+msgid "Monthly"
+msgstr ""
+
+#: src/orage-appointment-window.c:4207
+msgid "Yearly"
+msgstr ""
+
+#: src/orage-appointment-window.c:4207
+msgid "Hourly"
+msgstr ""
+
+#: src/orage-appointment-window.c:4222
+msgid "Recurrence"
+msgstr ""
+
+#. ****************************** Frequency *******************************
+#: src/orage-appointment-window.c:4229
+msgid "Frequency"
+msgstr ""
+
+#. ****************************** Limit ***********************************
+#: src/orage-appointment-window.c:4270
+msgid "Limit"
+msgstr ""
+
+#. ****************************** TODO base (only for TODOs) **************
+#: src/orage-appointment-window.c:4276
+msgid "TODO base"
+msgstr ""
+
+#. exceptions
+#: src/orage-appointment-window.c:4283
+msgid "Exceptions"
+msgstr ""
+
+#: src/orage-appointment-window.c:4309
+msgid ""
+"<b>Exception dates</b>\n"
+"Add exception dates by clicking days in the calendar below.\n"
+"An exception can be either exclusion (-) or inclusion (+), depending on selection.\n"
+"Remove by clicking the date."
+msgstr ""
+
+#: src/orage-appointment-window.c:4324
+msgid "Add excluded date (-)"
+msgstr ""
+
+#: src/orage-appointment-window.c:4326
+msgid "Excluded days are full days where this appointment is not happening."
+msgstr ""
+
+#: src/orage-appointment-window.c:4333
+msgid "Add included time (+)"
+msgstr ""
+
+#: src/orage-appointment-window.c:4335
+msgid ""
+"Included times have same timezone than start time, but they may have "
+"different time."
+msgstr ""
+
+#. calendars showing the action days
+#: src/orage-appointment-window.c:4354
+msgid "Action dates"
+msgstr ""
+
+#: src/orage-import.c:74
+msgid "Unsupported event type"
+msgstr ""
+
+#: src/orage-import.c:106
+msgid "<b>Summary</b>"
+msgstr ""
+
+#: src/orage-import.c:117
+msgid "<b>Type</b>"
+msgstr ""
+
+#: src/orage-import.c:132
+msgid "<b>Location</b>"
+msgstr ""
+
+#: src/orage-import.c:147
+msgid "<b>URL</b>"
+msgstr ""
+
+#: src/orage-import.c:166
+msgid "<b>All-day</b>"
+msgstr ""
+
+#: src/orage-import.c:181
+msgid "<b>From</b>"
+msgstr ""
+
+#: src/orage-import.c:196
+msgid "<b>To</b>"
+msgstr ""
+
+#: src/orage-import.c:210
+msgid "<b>Recurring</b>"
+msgstr ""
+
+#: src/orage-import.c:213
+msgid "Yes"
+msgstr "Ita"
+
+#: src/orage-import.c:213
+msgid "No"
+msgstr ""
+
+#: src/orage-import.c:259
+msgid "Import calendar file"
+msgstr ""
+
+#: src/orage-import.c:261
+msgid "_Import"
+msgstr "_Importā"
+
+#: src/orage-import.c:270
+msgid "_Cancel"
+msgstr "_Rescinde"
+
+#. TRANSLATORS: "%B %Y" is used to display the month and year in the
+#. * calendar month view page, in "month year" format (for example,
+#. * "January 2025"). To use the "year month" format (e.g., "2025 January"),
+#. * use "%Y %B" instead.
+#: src/orage-month-view.c:272
+msgid "%B %Y"
+msgstr ""
+
+#. Setup title row.
+#: src/orage-month-view.c:541 src/orage-window-next.c:1121
+msgid "Week"
+msgstr ""
+
+#: src/orage-sync-edit-dialog.c:132
+msgid "Description:"
+msgstr "Dēscrīptiō:"
+
+#: src/orage-sync-edit-dialog.c:134
+msgid "Command:"
+msgstr "Iussum:"
+
+#: src/orage-sync-edit-dialog.c:136
+msgid "Period:"
+msgstr ""
+
+#: src/orage-sync-edit-dialog.c:138
+msgid "minutes"
+msgstr "minūtae"
+
+#: src/orage-sync-edit-dialog.c:141
+msgid "The name or description of this synchronization task."
+msgstr ""
+
+#: src/orage-sync-edit-dialog.c:144
+msgid "Command for synchronization."
+msgstr ""
+
+#: src/orage-sync-edit-dialog.c:147
+msgid "Synchronization period in minutes."
+msgstr ""
+
+#: src/orage-sync-edit-dialog.c:166 src/parameters.c:1435 src/reminder.c:696
+msgid "_Close"
+msgstr "_Claude"
+
+#. Translate to calendar:week_start:0 if you want Sunday to be the first
+#. * day of the week to calendar:week_start:1 if you want Monday to be the
+#. * first day of the week, and so on.
+#: src/orage-time-utils.c:264
+msgid "calendar:week_start:0"
+msgstr ""
+
+#: src/orage-week-window.c:490
+msgid "Back one week"
+msgstr ""
+
+#: src/orage-week-window.c:492
+msgid "Back one day"
+msgstr ""
+
+#: src/orage-week-window.c:496
+msgid "Forward one day"
+msgstr ""
+
+#: src/orage-week-window.c:498
+msgid "Forward one week"
+msgstr ""
+
+#: src/orage-week-window.c:695
+msgid "Unknown"
+msgstr "Ignōtus"
+
+#: src/orage-week-window.c:975
+msgid "Number of days to show"
+msgstr ""
+
+#: src/orage-week-window.c:1280
+msgid "Orage - day view"
+msgstr ""
+
+#: src/orage-window-classic.c:294 src/orage-window-next.c:134
+msgid "_Exchange data"
+msgstr ""
+
+#. Edit menu
+#: src/orage-window-classic.c:304 src/orage-window-next.c:138
+msgid "_Edit"
+msgstr "_Mūtā"
+
+#: src/orage-window-classic.c:313 src/orage-window-next.c:142
+msgid "View selected _date"
+msgstr ""
+
+#: src/orage-window-classic.c:316 src/orage-window-next.c:143
+msgid "View selected _week"
+msgstr ""
+
+#: src/orage-window-classic.c:321 src/orage-window-next.c:144
+msgid "Select _Today"
+msgstr ""
+
+#. Help menu
+#. the rest
+#: src/orage-window-classic.c:324 src/orage-window-next.c:146
+#: src/orage-window-next.c:147 src/parameters.c:1432
+msgid "_Help"
+msgstr "Au_xilium"
+
+#: src/orage-window-classic.c:386 src/orage-window-next.c:792
+#: src/reminder.c:1028
+msgid "No title defined"
+msgstr ""
+
+#: src/orage-window-classic.c:476 src/orage-window-next.c:881
+msgid "Never"
+msgstr "Numquam"
+
+#: src/orage-window-classic.c:587
+msgid "<b>To do:</b>"
+msgstr ""
+
+#: src/orage-window-classic.c:624
+#, c-format
+msgid "<b>Events for %s:</b>"
+msgstr ""
+
+#: src/orage-window-classic.c:635
+#, c-format
+msgid "<b>Events for %s - %s:</b>"
+msgstr ""
+
+#: src/orage-window-next.c:130
+msgid "Create a new appointment"
+msgstr ""
+
+#: src/orage-window-next.c:132
+msgid "Reload external files"
+msgstr ""
+
+#: src/orage-window-next.c:134
+msgid "Import/export data"
+msgstr ""
+
+#: src/orage-window-next.c:135
+msgid "Close window"
+msgstr "Claude fenestram"
+
+#: src/orage-window-next.c:136
+msgid "_Quit"
+msgstr "_Exi"
+
+#: src/orage-window-next.c:136
+msgid "Quit program"
+msgstr ""
+
+#: src/orage-window-next.c:139
+msgid "_Preferences"
+msgstr "_Optiōnēs"
+
+#: src/orage-window-next.c:139 plugin/org.xfce.orage-settings.desktop.in:4
+msgid "Orage preferences"
+msgstr ""
+
+#: src/orage-window-next.c:142
+msgid "View selected date"
+msgstr ""
+
+#: src/orage-window-next.c:144
+msgid "Go to today"
+msgstr ""
+
+#: src/orage-window-next.c:147
+msgid "Display Orage user manual"
+msgstr ""
+
+#: src/orage-window-next.c:148
+msgid "_About"
+msgstr "_Dē"
+
+#: src/orage-window-next.c:148
+msgid "Display information about Orage"
+msgstr ""
+
+#: src/orage-window-next.c:375
+msgid "New event"
+msgstr ""
+
+#: src/orage-window-next.c:450
+#, c-format
+msgid "Events for %s:"
+msgstr ""
+
+#: src/orage-window-next.c:456
+#, c-format
+msgid "Events for %s - %s:"
+msgstr ""
+
+#: src/orage-window-next.c:665
+msgid "To do:"
+msgstr ""
+
+#: src/orage-window-next.c:1085
+msgid "Previous"
+msgstr ""
+
+#: src/orage-window-next.c:1105
+msgid "Next"
+msgstr ""
+
+#: src/orage-window-next.c:1119
+msgid "Day"
+msgstr ""
+
+#: src/orage-window-next.c:1124
+msgid "Month"
+msgstr ""
+
+#: src/orage-window-next.c:1127
+msgid "Year"
+msgstr "Annus"
+
+#: src/parameters.c:643
+msgid "Remove selected synchronization task."
+msgstr ""
+
+#: src/parameters.c:646
+msgid "Yes, remove"
+msgstr ""
+
+#: src/parameters.c:684
+msgid "Main settings"
+msgstr ""
+
+#: src/parameters.c:690
+msgid "Timezone"
+msgstr ""
+
+#: src/parameters.c:712
+msgid "You should always define your local timezone."
+msgstr ""
+
+#: src/parameters.c:720
+msgid "Archive threshold (months)"
+msgstr ""
+
+#: src/parameters.c:733
+msgid "(0 = no archiving)"
+msgstr ""
+
+#: src/parameters.c:737
+msgid "Archiving is used to save time and space when handling events."
+msgstr ""
+
+#: src/parameters.c:745
+msgid "Sound command"
+msgstr ""
+
+#: src/parameters.c:773
+msgid "This command is given to shell to make sound in alarms."
+msgstr ""
+
+#: src/parameters.c:805
+msgid "Calendar window"
+msgstr ""
+
+#: src/parameters.c:812
+msgid "Calendar visual details"
+msgstr ""
+
+#: src/parameters.c:819
+msgid "Use new user interface"
+msgstr ""
+
+#: src/parameters.c:821
+msgid "Enable the new interface layout (requires restart)."
+msgstr ""
+
+#: src/parameters.c:826
+msgid "Show borders"
+msgstr ""
+
+#: src/parameters.c:835
+msgid "Show menu"
+msgstr ""
+
+#: src/parameters.c:840
+msgid "Show day names"
+msgstr ""
+
+#: src/parameters.c:849
+msgid "Show week numbers"
+msgstr ""
+
+#: src/parameters.c:854
+msgid "Show month and year"
+msgstr ""
+
+#: src/parameters.c:878
+msgid "Calendar info boxes"
+msgstr ""
+
+#: src/parameters.c:885
+msgid "Show todo list"
+msgstr ""
+
+#: src/parameters.c:892
+msgid ""
+"Number of days to show in the event window. Set to 0 to disable the display,"
+" 1 to show only the selected day, or a higher value to include additional "
+"days."
+msgstr ""
+
+#: src/parameters.c:896
+msgid "Number of days to show in event window"
+msgstr ""
+
+#: src/parameters.c:918
+msgid "Calendar visibility"
+msgstr ""
+
+#: src/parameters.c:924
+msgid "Show on all desktops"
+msgstr ""
+
+#: src/parameters.c:929
+msgid "Keep on top"
+msgstr ""
+
+#: src/parameters.c:937
+msgid "Show in taskbar"
+msgstr ""
+
+#: src/parameters.c:942
+msgid "Show in pager"
+msgstr ""
+
+#: src/parameters.c:950
+msgid "Show in systray"
+msgstr ""
+
+#: src/parameters.c:978
+msgid "Calendar start"
+msgstr ""
+
+#: src/parameters.c:984
+msgid "Show"
+msgstr ""
+
+#: src/parameters.c:1000
+msgid "Hide"
+msgstr ""
+
+#: src/parameters.c:1017
+msgid "Minimized"
+msgstr ""
+
+#: src/parameters.c:1043
+msgid "On calendar window open"
+msgstr ""
+
+#: src/parameters.c:1049
+msgid "Select today's date"
+msgstr ""
+
+#: src/parameters.c:1066
+msgid "Select previously selected date"
+msgstr ""
+
+#: src/parameters.c:1090
+msgid "Calendar day double click shows"
+msgstr ""
+
+#: src/parameters.c:1096
+msgid "Days view"
+msgstr ""
+
+#: src/parameters.c:1112
+msgid "Event list"
+msgstr ""
+
+#: src/parameters.c:1145
+msgid "Extra settings"
+msgstr ""
+
+#: src/parameters.c:1152
+msgid "Event list window"
+msgstr ""
+
+#: src/parameters.c:1159
+msgid "Number of extra days to show in event list"
+msgstr ""
+
+#: src/parameters.c:1169
+msgid ""
+"This is just the default value, you can change it in the actual eventlist "
+"window."
+msgstr ""
+
+#: src/parameters.c:1177
+msgid "Show only first repeating event"
+msgstr ""
+
+#: src/parameters.c:1194
+msgid "Day view window default first day"
+msgstr ""
+
+#: src/parameters.c:1201
+msgid "First day of week"
+msgstr ""
+
+#: src/parameters.c:1218
+msgid "Selected day"
+msgstr ""
+
+#: src/parameters.c:1241 src/parameters.c:1248
+msgid "Use wakeup timer"
+msgstr ""
+
+#: src/parameters.c:1256
+msgid ""
+"Use this timer if Orage has problems waking up properly after suspend or "
+"hibernate. (For example tray icon not refreshed or alarms not firing.)"
+msgstr ""
+
+#: src/parameters.c:1266
+msgid "Foreign file default visual alarm"
+msgstr ""
+
+#: src/parameters.c:1273
+msgid "Orage window"
+msgstr ""
+
+#: src/parameters.c:1290
+msgid "Notify notification"
+msgstr ""
+
+#: src/parameters.c:1313
+msgid "Always quit when asked to close"
+msgstr ""
+
+#: src/parameters.c:1320
+msgid "Always quit"
+msgstr ""
+
+#: src/parameters.c:1327
+msgid ""
+"By default Orage stays open in the background when asked to close. This "
+"option changes Orage to quit and never stay in background when it is asked "
+"to close."
+msgstr ""
+
+#: src/parameters.c:1380
+msgid "Synchronization settings"
+msgstr ""
+
+#: src/parameters.c:1386
+msgid "Synchronization sources"
+msgstr ""
+
+#: src/parameters.c:1412 org.xfce.orage.desktop.in:26
+msgid "Orage Preferences"
+msgstr ""
+
+#: src/reminder.c:475
+msgid "Reminder"
+msgstr ""
+
+#: src/reminder.c:498
+msgid "Open"
+msgstr "Aperī"
+
+#: src/reminder.c:503
+msgid "Silence"
+msgstr ""
+
+#: src/reminder.c:621
+msgid "Reminder - Orage"
+msgstr ""
+
+#: src/reminder.c:704
+msgid "_Stop"
+msgstr ""
+
+#: src/reminder.c:712
+msgid "Postpone"
+msgstr ""
+
+#: src/reminder.c:714
+msgid "Remind me again after the specified time."
+msgstr ""
+
+#: src/reminder.c:998
+msgid "Next active alarms:"
+msgstr ""
+
+#: src/reminder.c:1040
+#, c-format
+msgid "<span weight=\"bold\">%1$02d d %2$02d h %3$02d min to:</span> %4$s"
+msgstr ""
+
+#: src/reminder.c:1057
+msgid "No active alarms found"
+msgstr ""
+
+#: src/timezone_names.c:31
+msgid "Africa"
+msgstr "Āfrica"
+
+#: src/timezone_names.c:32
+msgid "Africa/Abidjan"
+msgstr "Āfrica/Abidjan"
+
+#: src/timezone_names.c:33
+msgid "Africa/Accra"
+msgstr "Āfrica/Accara Magna"
+
+#: src/timezone_names.c:34
+msgid "Africa/Addis_Ababa"
+msgstr "Āfrica/Neanthopolis"
+
+#: src/timezone_names.c:35
+msgid "Africa/Algiers"
+msgstr "Āfrica/Algeria"
+
+#: src/timezone_names.c:36
+msgid "Africa/Asmara"
+msgstr "Āfrica/Asmara"
+
+#: src/timezone_names.c:37
+msgid "Africa/Asmera"
+msgstr "Āfrica/Asmera"
+
+#: src/timezone_names.c:38
+msgid "Africa/Bamako"
+msgstr "Āfrica/Bamako"
+
+#: src/timezone_names.c:39
+msgid "Africa/Bangui"
+msgstr "Āfrica/Bangui"
+
+#: src/timezone_names.c:40
+msgid "Africa/Banjul"
+msgstr "Āfrica/Banjul"
+
+#: src/timezone_names.c:41
+msgid "Africa/Bissau"
+msgstr "Āfrica/Bissau"
+
+#: src/timezone_names.c:42
+msgid "Africa/Blantyre"
+msgstr "Āfrica/Blantyre"
+
+#: src/timezone_names.c:43
+msgid "Africa/Brazzaville"
+msgstr "Āfrica/Brazzaville"
+
+#: src/timezone_names.c:44
+msgid "Africa/Bujumbura"
+msgstr "Āfrica/Bujumbura"
+
+#: src/timezone_names.c:45
+msgid "Africa/Cairo"
+msgstr "Āfrica/Cairus"
+
+#: src/timezone_names.c:46
+msgid "Africa/Casablanca"
+msgstr "Āfrica/Casablanca"
+
+#: src/timezone_names.c:47
+msgid "Africa/Ceuta"
+msgstr "Āfrica/Septa"
+
+#: src/timezone_names.c:48
+msgid "Africa/Conakry"
+msgstr "Āfrica/Conakry"
+
+#: src/timezone_names.c:49
+msgid "Africa/Dakar"
+msgstr "Āfrica/Dakar"
+
+#: src/timezone_names.c:50
+msgid "Africa/Dar_es_Salaam"
+msgstr "Āfrica/Dar es Salaam"
+
+#: src/timezone_names.c:51
+msgid "Africa/Djibouti"
+msgstr "Āfrica/Djibouti"
+
+#: src/timezone_names.c:52
+msgid "Africa/Douala"
+msgstr "Āfrica/Douala"
+
+#: src/timezone_names.c:53
+msgid "Africa/El_Aaiun"
+msgstr "Āfrica/El Aaiun"
+
+#: src/timezone_names.c:54
+msgid "Africa/Freetown"
+msgstr "Āfrica/Freetown"
+
+#: src/timezone_names.c:55
+msgid "Africa/Gaborone"
+msgstr "Āfrica/Gaborone"
+
+#: src/timezone_names.c:56
+msgid "Africa/Harare"
+msgstr "Āfrica/Harare"
+
+#: src/timezone_names.c:57
+msgid "Africa/Juba"
+msgstr "Āfrica/Iuba"
+
+#: src/timezone_names.c:58
+msgid "Africa/Johannesburg"
+msgstr "Āfrica/Johannesburg"
+
+#: src/timezone_names.c:59
+msgid "Africa/Kampala"
+msgstr "Āfrica/Kampala"
+
+#: src/timezone_names.c:60
+msgid "Africa/Khartoum"
+msgstr "Āfrica/Khartum"
+
+#: src/timezone_names.c:61
+msgid "Africa/Kigali"
+msgstr "Āfrica/Kigali"
+
+#: src/timezone_names.c:62
+msgid "Africa/Kinshasa"
+msgstr "Āfrica/Kinshasa"
+
+#: src/timezone_names.c:63
+msgid "Africa/Lagos"
+msgstr "Āfrica/Lagos"
+
+#: src/timezone_names.c:64
+msgid "Africa/Libreville"
+msgstr "Āfrica/Libreville"
+
+#: src/timezone_names.c:65
+msgid "Africa/Lome"
+msgstr "Āfrica/Lome"
+
+#: src/timezone_names.c:66
+msgid "Africa/Luanda"
+msgstr "Āfrica/Luanda"
+
+#: src/timezone_names.c:67
+msgid "Africa/Lubumbashi"
+msgstr "Āfrica/Lubumbashi"
+
+#: src/timezone_names.c:68
+msgid "Africa/Lusaka"
+msgstr "Āfrica/Lusaca"
+
+#: src/timezone_names.c:69
+msgid "Africa/Malabo"
+msgstr "Āfrica/Malabo"
+
+#: src/timezone_names.c:70
+msgid "Africa/Maputo"
+msgstr "Āfrica/Maputo"
+
+#: src/timezone_names.c:71
+msgid "Africa/Maseru"
+msgstr "Āfrica/Maseru"
+
+#: src/timezone_names.c:72
+msgid "Africa/Mbabane"
+msgstr "Āfrica/Mbabane"
+
+#: src/timezone_names.c:73
+msgid "Africa/Mogadishu"
+msgstr "Āfrica/Mogadiscium"
+
+#: src/timezone_names.c:74
+msgid "Africa/Monrovia"
+msgstr "Āfrica/Monrovia"
+
+#: src/timezone_names.c:75
+msgid "Africa/Nairobi"
+msgstr "Āfrica/Nairobi"
+
+#: src/timezone_names.c:76
+msgid "Africa/Ndjamena"
+msgstr "Āfrica/Ndjamena"
+
+#: src/timezone_names.c:77
+msgid "Africa/Niamey"
+msgstr "Āfrica/Niamey"
+
+#: src/timezone_names.c:78
+msgid "Africa/Nouakchott"
+msgstr "Āfrica/Nouakchott"
+
+#: src/timezone_names.c:79
+msgid "Africa/Ouagadougou"
+msgstr "Āfrica/Ouagadougou"
+
+#: src/timezone_names.c:80
+msgid "Africa/Porto-Novo"
+msgstr "Āfrica/Portus Novus"
+
+#: src/timezone_names.c:81
+msgid "Africa/Sao_Tome"
+msgstr "Āfrica/Sānctus Thōmās"
+
+#: src/timezone_names.c:82
+msgid "Africa/Timbuktu"
+msgstr "Āfrica/Timbuktu"
+
+#: src/timezone_names.c:83
+msgid "Africa/Tripoli"
+msgstr "Āfrica/Tripolis"
+
+#: src/timezone_names.c:84
+msgid "Africa/Tunis"
+msgstr "Āfrica/Tunis"
+
+#: src/timezone_names.c:85
+msgid "Africa/Windhoek"
+msgstr "Āfrica/Windhoek"
+
+#: src/timezone_names.c:86
+msgid "America"
+msgstr "America"
+
+#: src/timezone_names.c:87
+msgid "America/Adak"
+msgstr "America/Adak"
+
+#: src/timezone_names.c:88
+msgid "America/Anchorage"
+msgstr "America/Anchorage"
+
+#: src/timezone_names.c:89
+msgid "America/Anguilla"
+msgstr "America/Anguilla"
+
+#: src/timezone_names.c:90
+msgid "America/Antigua"
+msgstr "America/Antigua"
+
+#: src/timezone_names.c:91
+msgid "America/Araguaina"
+msgstr "America/Araguaina"
+
+#: src/timezone_names.c:92
+msgid "America/Argentina/Buenos_Aires"
+msgstr "America/Argentina/Bonaeropolis"
+
+#: src/timezone_names.c:93
+msgid "America/Argentina/Catamarca"
+msgstr "America/Argentina/Catamarca"
+
+#: src/timezone_names.c:94
+msgid "America/Argentina/ComodRivadavia"
+msgstr "America/Argentina/ComodRivadavia"
+
+#: src/timezone_names.c:95
+msgid "America/Argentina/Cordoba"
+msgstr "America/Argentina/Cordoba"
+
+#: src/timezone_names.c:96
+msgid "America/Argentina/Jujuy"
+msgstr "America/Argentina/Jujuy"
+
+#: src/timezone_names.c:97
+msgid "America/Argentina/La_Rioja"
+msgstr "America/Argentina/La Rioja"
+
+#: src/timezone_names.c:98
+msgid "America/Argentina/Mendoza"
+msgstr "America/Argentina/Mendoza"
+
+#: src/timezone_names.c:99
+msgid "America/Argentina/Rio_Gallegos"
+msgstr "America/Argentina/Río Gallegos"
+
+#: src/timezone_names.c:100
+msgid "America/Argentina/Salta"
+msgstr "America/Argentina/Salta"
+
+#: src/timezone_names.c:101
+msgid "America/Argentina/San_Juan"
+msgstr "America/Argentina/Sānctus Iōannēs"
+
+#: src/timezone_names.c:102
+msgid "America/Argentina/San_Luis"
+msgstr "America/Argentina/Sānctus Ludovīcus"
+
+#: src/timezone_names.c:103
+msgid "America/Argentina/Tucuman"
+msgstr "America/Argentina/Tucumán"
+
+#: src/timezone_names.c:104
+msgid "America/Argentina/Ushuaia"
+msgstr "America/Argentina/Ushuaia"
+
+#: src/timezone_names.c:105
+msgid "America/Aruba"
+msgstr "America/Aruba"
+
+#: src/timezone_names.c:106
+msgid "America/Asuncion"
+msgstr "America/Assūmptiō"
+
+#: src/timezone_names.c:107
+msgid "America/Atikokan"
+msgstr "America/Atikokan"
+
+#: src/timezone_names.c:108
+msgid "America/Atka"
+msgstr "America/Atka"
+
+#: src/timezone_names.c:109
+msgid "America/Bahia"
+msgstr "America/Bahia"
+
+#: src/timezone_names.c:110
+msgid "America/Bahia_Banderas"
+msgstr "America/Bahía Banderas"
+
+#: src/timezone_names.c:111
+msgid "America/Barbados"
+msgstr "America/Barbadus"
+
+#: src/timezone_names.c:112
+msgid "America/Belem"
+msgstr "America/Belém"
+
+#: src/timezone_names.c:113
+msgid "America/Belize"
+msgstr "America/Belize"
+
+#: src/timezone_names.c:114
+msgid "America/Blanc-Sablon"
+msgstr "America/Blanc-Sablon"
+
+#: src/timezone_names.c:115
+msgid "America/Boa_Vista"
+msgstr "America/Boa Vista"
+
+#: src/timezone_names.c:116
+msgid "America/Bogota"
+msgstr "America/Bogota"
+
+#: src/timezone_names.c:117
+msgid "America/Boise"
+msgstr "America/Boise"
+
+#: src/timezone_names.c:118
+msgid "America/Buenos_Aires"
+msgstr "America/Bonaeropolis"
+
+#: src/timezone_names.c:119
+msgid "America/Cambridge_Bay"
+msgstr "America/Sinus Cambridge"
+
+#: src/timezone_names.c:120
+msgid "America/Campo_Grande"
+msgstr "America/Campo Grande"
+
+#: src/timezone_names.c:121
+msgid "America/Cancun"
+msgstr "America/Cancún"
+
+#: src/timezone_names.c:122
+msgid "America/Caracas"
+msgstr "America/Caracae"
+
+#: src/timezone_names.c:123
+msgid "America/Catamarca"
+msgstr "America/Catamarca"
+
+#: src/timezone_names.c:124
+msgid "America/Cayenne"
+msgstr "America/Cayenne"
+
+#: src/timezone_names.c:125
+msgid "America/Cayman"
+msgstr "America/Īnsulae Cayman"
+
+#: src/timezone_names.c:126
+msgid "America/Chicago"
+msgstr "America/Chicagia"
+
+#: src/timezone_names.c:127
+msgid "America/Chihuahua"
+msgstr "America/Chihuahua"
+
+#: src/timezone_names.c:128
+msgid "America/Coral_Harbour"
+msgstr "America/Coral Harbour"
+
+#: src/timezone_names.c:129
+msgid "America/Cordoba"
+msgstr "America/Cordoba"
+
+#: src/timezone_names.c:130
+msgid "America/Costa_Rica"
+msgstr "America/Costa Rica"
+
+#: src/timezone_names.c:131
+msgid "America/Creston"
+msgstr "America/Creston"
+
+#: src/timezone_names.c:132
+msgid "America/Cuiaba"
+msgstr "America/Cuiaba"
+
+#: src/timezone_names.c:133
+msgid "America/Curacao"
+msgstr "America/Curaçao"
+
+#: src/timezone_names.c:134
+msgid "America/Danmarkshavn"
+msgstr "America/Danmarkshavn"
+
+#: src/timezone_names.c:135
+msgid "America/Dawson"
+msgstr "America/Dawson"
+
+#: src/timezone_names.c:136
+msgid "America/Dawson_Creek"
+msgstr "America/Dawson Creek"
+
+#: src/timezone_names.c:137
+msgid "America/Denver"
+msgstr "America/Denver"
+
+#: src/timezone_names.c:138
+msgid "America/Detroit"
+msgstr "America/Detroitum"
+
+#: src/timezone_names.c:139
+msgid "America/Dominica"
+msgstr "America/Dominica"
+
+#: src/timezone_names.c:140
+msgid "America/Edmonton"
+msgstr "America/Edmonton"
+
+#: src/timezone_names.c:141
+msgid "America/Ensenada"
+msgstr "America/Ensenada"
+
+#: src/timezone_names.c:142
+msgid "America/Eirunepe"
+msgstr "America/Eirunepe"
+
+#: src/timezone_names.c:143
+msgid "America/El_Salvador"
+msgstr "America/Salvator"
+
+#: src/timezone_names.c:144
+msgid "America/Fortaleza"
+msgstr "America/Fortaleza"
+
+#: src/timezone_names.c:145
+msgid "America/Fort_Wayne"
+msgstr "America/Fort Wayne"
+
+#: src/timezone_names.c:146
+msgid "America/Glace_Bay"
+msgstr "America/Glace Bay"
+
+#: src/timezone_names.c:147
+msgid "America/Godthab"
+msgstr "America/Godthab"
+
+#: src/timezone_names.c:148
+msgid "America/Goose_Bay"
+msgstr "America/Goose Bay"
+
+#: src/timezone_names.c:149
+msgid "America/Grand_Turk"
+msgstr "America/Grand Turk"
+
+#: src/timezone_names.c:150
+msgid "America/Grenada"
+msgstr "America/Grenada"
+
+#: src/timezone_names.c:151
+msgid "America/Guadeloupe"
+msgstr "America/Guadalupa"
+
+#: src/timezone_names.c:152
+msgid "America/Guatemala"
+msgstr "America/Guatimala"
+
+#: src/timezone_names.c:153
+msgid "America/Guayaquil"
+msgstr "America/Guayaquil"
+
+#: src/timezone_names.c:154
+msgid "America/Guyana"
+msgstr "America/Guiana"
+
+#: src/timezone_names.c:155
+msgid "America/Halifax"
+msgstr "America/Halifax"
+
+#: src/timezone_names.c:156
+msgid "America/Havana"
+msgstr "America/Havana"
+
+#: src/timezone_names.c:157
+msgid "America/Hermosillo"
+msgstr "America/Hermosillo"
+
+#: src/timezone_names.c:158
+msgid "America/Indiana/Indianapolis"
+msgstr "America/Indiāna/Indianapolis"
+
+#: src/timezone_names.c:159
+msgid "America/Indiana/Knox"
+msgstr "America/Indiāna/Knox"
+
+#: src/timezone_names.c:160
+msgid "America/Indiana/Marengo"
+msgstr "America/Indiāna/Marengo"
+
+#: src/timezone_names.c:161
+msgid "America/Indiana/Petersburg"
+msgstr "America/Indiāna/Petersburg"
+
+#: src/timezone_names.c:162
+msgid "America/Indiana/Tell_City"
+msgstr "America/Indiāna/Tell City"
+
+#: src/timezone_names.c:163
+msgid "America/Indiana/Vevay"
+msgstr "America/Indiāna/Vevay"
+
+#: src/timezone_names.c:164
+msgid "America/Indiana/Vincennes"
+msgstr "America/Indiāna/Vincennes"
+
+#: src/timezone_names.c:165
+msgid "America/Indiana/Winamac"
+msgstr "America/Indiāna/Winamac"
+
+#: src/timezone_names.c:166
+msgid "America/Indianapolis"
+msgstr "America/Indianapolis"
+
+#: src/timezone_names.c:167
+msgid "America/Inuvik"
+msgstr "America/Inuvik"
+
+#: src/timezone_names.c:168
+msgid "America/Iqaluit"
+msgstr "America/Iqaluit"
+
+#: src/timezone_names.c:169
+msgid "America/Jamaica"
+msgstr "America/Iamaica"
+
+#: src/timezone_names.c:170
+msgid "America/Jujuy"
+msgstr "America/Jujuy"
+
+#: src/timezone_names.c:171
+msgid "America/Juneau"
+msgstr "America/Juneau"
+
+#: src/timezone_names.c:172
+msgid "America/Kentucky/Louisville"
+msgstr "America/Kentucky/Louisville"
+
+#: src/timezone_names.c:173
+msgid "America/Kentucky/Monticello"
+msgstr "America/Kentucky/Monticello"
+
+#: src/timezone_names.c:174
+msgid "America/Knox_IN"
+msgstr "America/Knox (Indiāna)"
+
+#: src/timezone_names.c:175
+msgid "America/Kralendijk"
+msgstr "America/Kralendijk"
+
+#: src/timezone_names.c:176
+msgid "America/La_Paz"
+msgstr "America/Pāx"
+
+#: src/timezone_names.c:177
+msgid "America/Lima"
+msgstr "America/Lima"
+
+#: src/timezone_names.c:178
+msgid "America/Los_Angeles"
+msgstr "America/Angelopolis"
+
+#: src/timezone_names.c:179
+msgid "America/Louisville"
+msgstr "America/Louisville"
+
+#: src/timezone_names.c:180
+msgid "America/Lower_Princes"
+msgstr "America/Lower Princes"
+
+#: src/timezone_names.c:181
+msgid "America/Maceio"
+msgstr "America/Maceio"
+
+#: src/timezone_names.c:182
+msgid "America/Managua"
+msgstr "America/Managua"
+
+#: src/timezone_names.c:183
+msgid "America/Manaus"
+msgstr "America/Manaus"
+
+#: src/timezone_names.c:184
+msgid "America/Marigot"
+msgstr "America/Marigot"
+
+#: src/timezone_names.c:185
+msgid "America/Martinique"
+msgstr "America/Martinica"
+
+#: src/timezone_names.c:186
+msgid "America/Matamoros"
+msgstr "America/Matamoros"
+
+#: src/timezone_names.c:187
+msgid "America/Mazatlan"
+msgstr "America/Mazatlan"
+
+#: src/timezone_names.c:188
+msgid "America/Mendoza"
+msgstr "America/Mendoza"
+
+#: src/timezone_names.c:189
+msgid "America/Menominee"
+msgstr "America/Menominee"
+
+#: src/timezone_names.c:190
+msgid "America/Merida"
+msgstr "America/Merida"
+
+#: src/timezone_names.c:191
+msgid "America/Metlakatla"
+msgstr "America/Metlakatla"
+
+#: src/timezone_names.c:192
+msgid "America/Mexico_City"
+msgstr "America/Mexicum"
+
+#: src/timezone_names.c:193
+msgid "America/Miquelon"
+msgstr "America/Miquelon"
+
+#: src/timezone_names.c:194
+msgid "America/Moncton"
+msgstr "America/Moncton"
+
+#: src/timezone_names.c:195
+msgid "America/Monterrey"
+msgstr "America/Monterrey"
+
+#: src/timezone_names.c:196
+msgid "America/Montevideo"
+msgstr "America/Mons Videus"
+
+#: src/timezone_names.c:197
+msgid "America/Montreal"
+msgstr "America/Mons Rēgālis"
+
+#: src/timezone_names.c:198
+msgid "America/Montserrat"
+msgstr "America/Montserrat"
+
+#: src/timezone_names.c:199
+msgid "America/Nassau"
+msgstr "America/Nassau"
+
+#: src/timezone_names.c:200
+msgid "America/New_York"
+msgstr "America/Novum Eborācum"
+
+#: src/timezone_names.c:201
+msgid "America/Nipigon"
+msgstr "America/Nipigon"
+
+#: src/timezone_names.c:202
+msgid "America/Nome"
+msgstr "America/Nome"
+
+#: src/timezone_names.c:203
+msgid "America/North_Dakota/Beulah"
+msgstr "America/Dakota Septentriōnālis/Beulah"
+
+#: src/timezone_names.c:204
+msgid "America/North_Dakota/Center"
+msgstr "America/Dakota Septentriōnālis/Center"
+
+#: src/timezone_names.c:205
+msgid "America/North_Dakota/New_Salem"
+msgstr "America/Dakota Septentriōnālis/Salem Novum"
+
+#: src/timezone_names.c:206
+msgid "America/Noronha"
+msgstr "America/Noronha"
+
+#: src/timezone_names.c:207
+msgid "America/Ojinaga"
+msgstr "America/Ojinaga"
+
+#: src/timezone_names.c:208
+msgid "America/Panama"
+msgstr "America/Panama"
+
+#: src/timezone_names.c:209
+msgid "America/Pangnirtung"
+msgstr "America/Pangnirtung"
+
+#: src/timezone_names.c:210
+msgid "America/Paramaribo"
+msgstr "America/Paramaribo"
+
+#: src/timezone_names.c:211
+msgid "America/Phoenix"
+msgstr "America/Phoenīx"
+
+#: src/timezone_names.c:212
+msgid "America/Port-au-Prince"
+msgstr "America/Portus Prīncipis"
+
+#: src/timezone_names.c:213
+msgid "America/Port_of_Spain"
+msgstr "America/Portus Hispāniae"
+
+#: src/timezone_names.c:214
+msgid "America/Porto_Acre"
+msgstr "America/Portus Acre"
+
+#: src/timezone_names.c:215
+msgid "America/Porto_Velho"
+msgstr "America/Portus Vetus"
+
+#: src/timezone_names.c:216
+msgid "America/Puerto_Rico"
+msgstr "America/Portus Dīves"
+
+#: src/timezone_names.c:217
+msgid "America/Rainy_River"
+msgstr "America/Rainy River"
+
+#: src/timezone_names.c:218
+msgid "America/Rankin_Inlet"
+msgstr "America/Rankin Inlet"
+
+#: src/timezone_names.c:219
+msgid "America/Recife"
+msgstr "America/Recife"
+
+#: src/timezone_names.c:220
+msgid "America/Regina"
+msgstr "America/Rēgīna"
+
+#: src/timezone_names.c:221
+msgid "America/Resolute"
+msgstr "America/Resolute"
+
+#: src/timezone_names.c:222
+msgid "America/Rio_Branco"
+msgstr "America/Rio Branco"
+
+#: src/timezone_names.c:223
+msgid "America/Rosario"
+msgstr "America/Rosario"
+
+#: src/timezone_names.c:224
+msgid "America/Santa_Isabel"
+msgstr "America/Sāncta Elisabeth"
+
+#: src/timezone_names.c:225
+msgid "America/Santarem"
+msgstr "America/Santarem"
+
+#: src/timezone_names.c:226
+msgid "America/Santiago"
+msgstr "America/Sānctus Iācōbus"
+
+#: src/timezone_names.c:227
+msgid "America/Santo_Domingo"
+msgstr "America/Sānctus Dominicus"
+
+#: src/timezone_names.c:228
+msgid "America/Sao_Paulo"
+msgstr "America/Sānctus Paulus"
+
+#: src/timezone_names.c:229
+msgid "America/Scoresbysund"
+msgstr "America/Scoresbysund"
+
+#: src/timezone_names.c:230
+msgid "America/Shiprock"
+msgstr "America/Shiprock"
+
+#: src/timezone_names.c:231
+msgid "America/Sitka"
+msgstr "America/Sitka"
+
+#: src/timezone_names.c:232
+msgid "America/St_Barthelemy"
+msgstr "America/Sānctus Bartholomaeus"
+
+#: src/timezone_names.c:233
+msgid "America/St_Johns"
+msgstr "America/Sānctus Iōannēs"
+
+#: src/timezone_names.c:234
+msgid "America/St_Kitts"
+msgstr "America/Sānctus Christophorus"
+
+#: src/timezone_names.c:235
+msgid "America/St_Lucia"
+msgstr "America/Sāncta Lūcia"
+
+#: src/timezone_names.c:236
+msgid "America/St_Thomas"
+msgstr "America/Sānctus Thōmās"
+
+#: src/timezone_names.c:237
+msgid "America/St_Vincent"
+msgstr "America/Sānctus Vincentius"
+
+#: src/timezone_names.c:238
+msgid "America/Swift_Current"
+msgstr "America/Swift Current"
+
+#: src/timezone_names.c:239
+msgid "America/Tegucigalpa"
+msgstr "America/Tegucigalpa"
+
+#: src/timezone_names.c:240
+msgid "America/Thule"
+msgstr "America/Thule"
+
+#: src/timezone_names.c:241
+msgid "America/Thunder_Bay"
+msgstr "America/Thunder Bay"
+
+#: src/timezone_names.c:242
+msgid "America/Tijuana"
+msgstr "America/Tijuana"
+
+#: src/timezone_names.c:243
+msgid "America/Toronto"
+msgstr "America/Torontum"
+
+#: src/timezone_names.c:244
+msgid "America/Tortola"
+msgstr "America/Tortola"
+
+#: src/timezone_names.c:245
+msgid "America/Vancouver"
+msgstr "America/Vancuverium"
+
+#: src/timezone_names.c:246
+msgid "America/Virgin"
+msgstr "America/Īnsulae Virginum"
+
+#: src/timezone_names.c:247
+msgid "America/Whitehorse"
+msgstr "America/Whitehorse"
+
+#: src/timezone_names.c:248
+msgid "America/Winnipeg"
+msgstr "America/Winnipeg"
+
+#: src/timezone_names.c:249
+msgid "America/Yakutat"
+msgstr "America/Yakutat"
+
+#: src/timezone_names.c:250
+msgid "America/Yellowknife"
+msgstr "America/Yellowknife"
+
+#: src/timezone_names.c:251
+msgid "Antarctica"
+msgstr "Antarctica"
+
+#: src/timezone_names.c:252
+msgid "Antarctica/Casey"
+msgstr "Antarctica/Casey"
+
+#: src/timezone_names.c:253
+msgid "Antarctica/Davis"
+msgstr "Antarctica/Davis"
+
+#: src/timezone_names.c:254
+msgid "Antarctica/DumontDUrville"
+msgstr "Antarctica/DumontDUrville"
+
+#: src/timezone_names.c:255
+msgid "Antarctica/Macquarie"
+msgstr "Antarctica/Macquarie"
+
+#: src/timezone_names.c:256
+msgid "Antarctica/Mawson"
+msgstr "Antarctica/Mawson"
+
+#: src/timezone_names.c:257
+msgid "Antarctica/McMurdo"
+msgstr "Antarctica/McMurdo"
+
+#: src/timezone_names.c:258
+msgid "Antarctica/Palmer"
+msgstr "Antarctica/Palmer"
+
+#: src/timezone_names.c:259
+msgid "Antarctica/Rothera"
+msgstr "Antarctica/Rothera"
+
+#: src/timezone_names.c:260
+msgid "Antarctica/South_Pole"
+msgstr "Antarctica/Polus Austrālis"
+
+#: src/timezone_names.c:261
+msgid "Antarctica/Syowa"
+msgstr "Antarctica/Syowa"
+
+#: src/timezone_names.c:262
+msgid "Antarctica/Vostok"
+msgstr "Antarctica/Vostok"
+
+#: src/timezone_names.c:263
+msgid "Arctic"
+msgstr "Arctica"
+
+#: src/timezone_names.c:264
+msgid "Arctic/Longyearbyen"
+msgstr "Arctica/Longyearbyen"
+
+#: src/timezone_names.c:265
+msgid "Asia"
+msgstr "Asia"
+
+#: src/timezone_names.c:266
+msgid "Asia/Aden"
+msgstr "Asia/Aden"
+
+#: src/timezone_names.c:267
+msgid "Asia/Almaty"
+msgstr "Asia/Almaty"
+
+#: src/timezone_names.c:268
+msgid "Asia/Amman"
+msgstr "Asia/Amman"
+
+#: src/timezone_names.c:269
+msgid "Asia/Anadyr"
+msgstr "Asia/Anadyr"
+
+#: src/timezone_names.c:270
+msgid "Asia/Aqtau"
+msgstr "Asia/Aqtau"
+
+#: src/timezone_names.c:271
+msgid "Asia/Aqtobe"
+msgstr "Asia/Aqtobe"
+
+#: src/timezone_names.c:272
+msgid "Asia/Ashgabat"
+msgstr "Asia/Ashgabat"
+
+#: src/timezone_names.c:273
+msgid "Asia/Ashkhabad"
+msgstr "Asia/Ashkhabad"
+
+#: src/timezone_names.c:274
+msgid "Asia/Baghdad"
+msgstr "Asia/Bagdatum"
+
+#: src/timezone_names.c:275
+msgid "Asia/Bahrain"
+msgstr "Asia/Bahrein"
+
+#: src/timezone_names.c:276
+msgid "Asia/Baku"
+msgstr "Asia/Bacua"
+
+#: src/timezone_names.c:277
+msgid "Asia/Bangkok"
+msgstr "Asia/Bangkokum"
+
+#: src/timezone_names.c:278
+msgid "Asia/Beirut"
+msgstr "Asia/Bērytus"
+
+#: src/timezone_names.c:279
+msgid "Asia/Bishkek"
+msgstr "Asia/Bishkek"
+
+#: src/timezone_names.c:280
+msgid "Asia/Brunei"
+msgstr "Asia/Brunei"
+
+#: src/timezone_names.c:281
+msgid "Asia/Calcutta"
+msgstr "Asia/Calcutta"
+
+#: src/timezone_names.c:282
+msgid "Asia/Choibalsan"
+msgstr "Asia/Choibalsan"
+
+#: src/timezone_names.c:283
+msgid "Asia/Chongqing"
+msgstr "Asia/Chongqing"
+
+#: src/timezone_names.c:284
+msgid "Asia/Chungking"
+msgstr "Asia/Chungking"
+
+#: src/timezone_names.c:285
+msgid "Asia/Colombo"
+msgstr "Asia/Colombo"
+
+#: src/timezone_names.c:286
+msgid "Asia/Dacca"
+msgstr "Asia/Dacca"
+
+#: src/timezone_names.c:287
+msgid "Asia/Damascus"
+msgstr "Asia/Damascus"
+
+#: src/timezone_names.c:288
+msgid "Asia/Dhaka"
+msgstr "Asia/Dhaka"
+
+#: src/timezone_names.c:289
+msgid "Asia/Dili"
+msgstr "Asia/Dili"
+
+#: src/timezone_names.c:290
+msgid "Asia/Dubai"
+msgstr "Asia/Dubai"
+
+#: src/timezone_names.c:291
+msgid "Asia/Dushanbe"
+msgstr "Asia/Dushanbe"
+
+#: src/timezone_names.c:292
+msgid "Asia/Gaza"
+msgstr "Asia/Gaza"
+
+#: src/timezone_names.c:293
+msgid "Asia/Harbin"
+msgstr "Asia/Harbin"
+
+#: src/timezone_names.c:294
+msgid "Asia/Hebron"
+msgstr "Asia/Hebron"
+
+#: src/timezone_names.c:295
+msgid "Asia/Hong_Kong"
+msgstr "Asia/Hong Kong"
+
+#: src/timezone_names.c:296
+msgid "Asia/Ho_Chi_Minh"
+msgstr "Asia/Hochiminhopolis"
+
+#: src/timezone_names.c:297
+msgid "Asia/Hovd"
+msgstr "Asia/Hovd"
+
+#: src/timezone_names.c:298
+msgid "Asia/Irkutsk"
+msgstr "Asia/Irkutsk"
+
+#: src/timezone_names.c:299
+msgid "Asia/Istanbul"
+msgstr "Asia/Cōnstantīnopolis"
+
+#: src/timezone_names.c:300
+msgid "Asia/Jakarta"
+msgstr "Asia/Iacarta"
+
+#: src/timezone_names.c:301
+msgid "Asia/Jayapura"
+msgstr "Asia/Jayapura"
+
+#: src/timezone_names.c:302
+msgid "Asia/Jerusalem"
+msgstr "Asia/Hierosolyma"
+
+#: src/timezone_names.c:303
+msgid "Asia/Kabul"
+msgstr "Asia/Kabul"
+
+#: src/timezone_names.c:304
+msgid "Asia/Kamchatka"
+msgstr "Asia/Kamchatka"
+
+#: src/timezone_names.c:305
+msgid "Asia/Karachi"
+msgstr "Asia/Karachium"
+
+#: src/timezone_names.c:306
+msgid "Asia/Kashgar"
+msgstr "Asia/Kashgar"
+
+#: src/timezone_names.c:307
+msgid "Asia/Kathmandu"
+msgstr "Asia/Catmandum"
+
+#: src/timezone_names.c:308
+msgid "Asia/Katmandu"
+msgstr "Asia/Katmandu"
+
+#: src/timezone_names.c:309
+msgid "Asia/Khandyga"
+msgstr "Asia/Khandyga"
+
+#: src/timezone_names.c:310
+msgid "Asia/Kolkata"
+msgstr "Asia/Kolkata"
+
+#: src/timezone_names.c:311
+msgid "Asia/Krasnoyarsk"
+msgstr "Asia/Krasnoyarsk"
+
+#: src/timezone_names.c:312
+msgid "Asia/Kuala_Lumpur"
+msgstr "Asia/Cuala Lumpuria"
+
+#: src/timezone_names.c:313
+msgid "Asia/Kuching"
+msgstr "Asia/Kuching"
+
+#: src/timezone_names.c:314
+msgid "Asia/Kuwait"
+msgstr "Asia/Cuvaitum"
+
+#: src/timezone_names.c:315
+msgid "Asia/Macao"
+msgstr "Asia/Macao"
+
+#: src/timezone_names.c:316
+msgid "Asia/Macau"
+msgstr "Asia/Macau"
+
+#: src/timezone_names.c:317
+msgid "Asia/Magadan"
+msgstr "Asia/Magadan"
+
+#: src/timezone_names.c:318
+msgid "Asia/Makassar"
+msgstr "Asia/Makassar"
+
+#: src/timezone_names.c:319
+msgid "Asia/Manila"
+msgstr "Asia/Manila"
+
+#: src/timezone_names.c:320
+msgid "Asia/Muscat"
+msgstr "Asia/Mascatum"
+
+#: src/timezone_names.c:321
+msgid "Asia/Nicosia"
+msgstr "Asia/Nicosia"
+
+#: src/timezone_names.c:322
+msgid "Asia/Novokuznetsk"
+msgstr "Asia/Novokuznetsk"
+
+#: src/timezone_names.c:323
+msgid "Asia/Novosibirsk"
+msgstr "Asia/Novosibirsk"
+
+#: src/timezone_names.c:324
+msgid "Asia/Omsk"
+msgstr "Asia/Omsk"
+
+#: src/timezone_names.c:325
+msgid "Asia/Oral"
+msgstr "Asia/Oral"
+
+#: src/timezone_names.c:326
+msgid "Asia/Phnom_Penh"
+msgstr "Asia/Phnom Penh"
+
+#: src/timezone_names.c:327
+msgid "Asia/Pontianak"
+msgstr "Asia/Pontianak"
+
+#: src/timezone_names.c:328
+msgid "Asia/Pyongyang"
+msgstr "Asia/Pyongyang"
+
+#: src/timezone_names.c:329
+msgid "Asia/Qatar"
+msgstr "Asia/Quataria"
+
+#: src/timezone_names.c:330
+msgid "Asia/Qyzylorda"
+msgstr "Asia/Qyzylorda"
+
+#: src/timezone_names.c:331
+msgid "Asia/Rangoon"
+msgstr "Asia/Rangoon"
+
+#: src/timezone_names.c:332
+msgid "Asia/Riyadh"
+msgstr "Asia/Riadum"
+
+#: src/timezone_names.c:333
+msgid "Asia/Riyadh87"
+msgstr "Asia/Riyadh87"
+
+#: src/timezone_names.c:334
+msgid "Asia/Riyadh88"
+msgstr "Asia/Riyadh88"
+
+#: src/timezone_names.c:335
+msgid "Asia/Riyadh89"
+msgstr "Asia/Riyadh89"
+
+#: src/timezone_names.c:336
+msgid "Asia/Saigon"
+msgstr "Asia/Saigon"
+
+#: src/timezone_names.c:337
+msgid "Asia/Sakhalin"
+msgstr "Asia/Sakhalin"
+
+#: src/timezone_names.c:338
+msgid "Asia/Samarkand"
+msgstr "Asia/Samarkand"
+
+#: src/timezone_names.c:339
+msgid "Asia/Seoul"
+msgstr "Asia/Seulum"
+
+#: src/timezone_names.c:340
+msgid "Asia/Shanghai"
+msgstr "Asia/Sciamhaevum"
+
+#: src/timezone_names.c:341
+msgid "Asia/Singapore"
+msgstr "Asia/Singapura"
+
+#: src/timezone_names.c:342
+msgid "Asia/Taipei"
+msgstr "Asia/Taipeia"
+
+#: src/timezone_names.c:343
+msgid "Asia/Tashkent"
+msgstr "Asia/Tashkent"
+
+#: src/timezone_names.c:344
+msgid "Asia/Tbilisi"
+msgstr "Asia/Tiphlis"
+
+#: src/timezone_names.c:345
+msgid "Asia/Tehran"
+msgstr "Asia/Teheranum"
+
+#: src/timezone_names.c:346
+msgid "Asia/Tel_Aviv"
+msgstr "Asia/Tel Aviv"
+
+#: src/timezone_names.c:347
+msgid "Asia/Thimbu"
+msgstr "Asia/Thimbu"
+
+#: src/timezone_names.c:348
+msgid "Asia/Thimphu"
+msgstr "Asia/Thimphu"
+
+#: src/timezone_names.c:349
+msgid "Asia/Tokyo"
+msgstr "Asia/Tokium"
+
+#: src/timezone_names.c:350
+msgid "Asia/Ujung_Pandang"
+msgstr "Asia/Ujung Pandang"
+
+#: src/timezone_names.c:351
+msgid "Asia/Ulaanbaatar"
+msgstr "Asia/Ulaanbaatar"
+
+#: src/timezone_names.c:352
+msgid "Asia/Ulan_Bator"
+msgstr "Asia/Ulan Bator"
+
+#: src/timezone_names.c:353
+msgid "Asia/Urumqi"
+msgstr "Asia/Urumqi"
+
+#: src/timezone_names.c:354
+msgid "Asia/Ust-Nera"
+msgstr "Asia/Ust-Nera"
+
+#: src/timezone_names.c:355
+msgid "Asia/Vientiane"
+msgstr "Asia/Vientiane"
+
+#: src/timezone_names.c:356
+msgid "Asia/Vladivostok"
+msgstr "Asia/Vladivostok"
+
+#: src/timezone_names.c:357
+msgid "Asia/Yakutsk"
+msgstr "Asia/Yakutsk"
+
+#: src/timezone_names.c:358
+msgid "Asia/Yekaterinburg"
+msgstr "Asia/Yekaterinburg"
+
+#: src/timezone_names.c:359
+msgid "Asia/Yerevan"
+msgstr "Asia/Yerevan"
+
+#: src/timezone_names.c:360
+msgid "Atlantic"
+msgstr "Ōceanus Atlanticus"
+
+#: src/timezone_names.c:361
+msgid "Atlantic/Azores"
+msgstr "Ōceanus Atlanticus/Īnsulae Azorēs"
+
+#: src/timezone_names.c:362
+msgid "Atlantic/Bermuda"
+msgstr "Ōceanus Atlanticus/Bermuda"
+
+#: src/timezone_names.c:363
+msgid "Atlantic/Canary"
+msgstr "Ōceanus Atlanticus/Īnsulae Canāriae"
+
+#: src/timezone_names.c:364
+msgid "Atlantic/Cape_Verde"
+msgstr "Ōceanus Atlanticus/Caput Viride"
+
+#: src/timezone_names.c:365
+msgid "Atlantic/Faeroe"
+msgstr "Ōceanus Atlanticus/Īnsulae Faeroe"
+
+#: src/timezone_names.c:366
+msgid "Atlantic/Faroe"
+msgstr "Ōceanus Atlanticus/Īnsulae Faroe"
+
+#: src/timezone_names.c:367
+msgid "Atlantic/Jan_Mayen"
+msgstr "Ōceanus Atlanticus/Jan Mayen"
+
+#: src/timezone_names.c:368
+msgid "Atlantic/Madeira"
+msgstr "Ōceanus Atlanticus/Madeira"
+
+#: src/timezone_names.c:369
+msgid "Atlantic/Reykjavik"
+msgstr "Ōceanus Atlanticus/Reykiavica"
+
+#: src/timezone_names.c:370
+msgid "Atlantic/South_Georgia"
+msgstr "Ōceanus Atlanticus/Geōrgia Austrālis"
+
+#: src/timezone_names.c:371
+msgid "Atlantic/St_Helena"
+msgstr "Ōceanus Atlanticus/Sāncta Helena"
+
+#: src/timezone_names.c:372
+msgid "Atlantic/Stanley"
+msgstr "Ōceanus Atlanticus/Stanley"
+
+#: src/timezone_names.c:373
+msgid "Australia"
+msgstr "Austrālia"
+
+#: src/timezone_names.c:374
+msgid "Australia/ACT"
+msgstr "Austrālia/ACT"
+
+#: src/timezone_names.c:375
+msgid "Australia/Adelaide"
+msgstr "Austrālia/Adelaidis"
+
+#: src/timezone_names.c:376
+msgid "Australia/Brisbane"
+msgstr "Austrālia/Brisbanum"
+
+#: src/timezone_names.c:377
+msgid "Australia/Broken_Hill"
+msgstr "Austrālia/Broken Hill"
+
+#: src/timezone_names.c:378
+msgid "Australia/Currie"
+msgstr "Austrālia/Currie"
+
+#: src/timezone_names.c:379
+msgid "Australia/Darwin"
+msgstr "Austrālia/Darvinum"
+
+#: src/timezone_names.c:380
+msgid "Australia/Eucla"
+msgstr "Austrālia/Eucla"
+
+#: src/timezone_names.c:381
+msgid "Australia/Hobart"
+msgstr "Austrālia/Hobart"
+
+#: src/timezone_names.c:382
+msgid "Australia/Lindeman"
+msgstr "Austrālia/Lindeman"
+
+#: src/timezone_names.c:383
+msgid "Australia/Lord_Howe"
+msgstr "Austrālia/Īnsula Lord Howe"
+
+#: src/timezone_names.c:384
+msgid "Australia/Melbourne"
+msgstr "Austrālia/Melburnia"
+
+#: src/timezone_names.c:385
+msgid "Australia/Perth"
+msgstr "Austrālia/Perthia"
+
+#: src/timezone_names.c:386
+msgid "Australia/Sydney"
+msgstr "Austrālia/Sydneium"
+
+#: src/timezone_names.c:387
+msgid "Brazil"
+msgstr "Brasilia"
+
+#: src/timezone_names.c:388
+msgid "Brazil/Acre"
+msgstr "Brasilia/Acre"
+
+#: src/timezone_names.c:389
+msgid "Brazil/DeNoronha"
+msgstr "Brasilia/DeNoronha"
+
+#: src/timezone_names.c:390
+msgid "Brazil/East"
+msgstr "Brasilia/Orientālis"
+
+#: src/timezone_names.c:391
+msgid "Brazil/West"
+msgstr "Brasilia/Occidentālis"
+
+#: src/timezone_names.c:392
+msgid "Canada"
+msgstr "Canada"
+
+#: src/timezone_names.c:393
+msgid "Canada/Atlantic"
+msgstr "Canada/Atlantica"
+
+#: src/timezone_names.c:394
+msgid "Canada/Central"
+msgstr "Canada/Mediāna"
+
+#: src/timezone_names.c:395
+msgid "Canada/East-Saskatchewan"
+msgstr "Canada/Saskatchewan Orientālis"
+
+#: src/timezone_names.c:396
+msgid "Canada/Eastern"
+msgstr "Canada/Orientālis"
+
+#: src/timezone_names.c:397
+msgid "Canada/Mountain"
+msgstr "Canada/Montāna"
+
+#: src/timezone_names.c:398
+msgid "Canada/Newfoundland"
+msgstr "Canada/Terra Nova"
+
+#: src/timezone_names.c:399
+msgid "Canada/Pacific"
+msgstr "Canada/Pācifica"
+
+#: src/timezone_names.c:400
+msgid "Canada/Saskatchewan"
+msgstr "Canada/Saskatchewan"
+
+#: src/timezone_names.c:401
+msgid "Canada/Yukon"
+msgstr "Canada/Yukon"
+
+#: src/timezone_names.c:402
+msgid "Chile"
+msgstr "Chilia"
+
+#: src/timezone_names.c:403
+msgid "Chile/Continental"
+msgstr "Chilia/Continēns"
+
+#: src/timezone_names.c:404
+msgid "Chile/EasterIsland"
+msgstr "Chilia/Īnsula Paschālis"
+
+#: src/timezone_names.c:405
+msgid "Etc"
+msgstr "Etc"
+
+#: src/timezone_names.c:406
+msgid "Etc/GMT"
+msgstr "Etc/GMT"
+
+#: src/timezone_names.c:407
+msgid "Etc/GMT+0"
+msgstr "Etc/GMT+0"
+
+#: src/timezone_names.c:408
+msgid "Etc/GMT+1"
+msgstr "Etc/GMT+1"
+
+#: src/timezone_names.c:409
+msgid "Etc/GMT+10"
+msgstr "Etc/GMT+10"
+
+#: src/timezone_names.c:410
+msgid "Etc/GMT+11"
+msgstr "Etc/GMT+11"
+
+#: src/timezone_names.c:411
+msgid "Etc/GMT+12"
+msgstr "Etc/GMT+12"
+
+#: src/timezone_names.c:412
+msgid "Etc/GMT+2"
+msgstr "Etc/GMT+2"
+
+#: src/timezone_names.c:413
+msgid "Etc/GMT+3"
+msgstr "Etc/GMT+3"
+
+#: src/timezone_names.c:414
+msgid "Etc/GMT+4"
+msgstr "Etc/GMT+4"
+
+#: src/timezone_names.c:415
+msgid "Etc/GMT+5"
+msgstr "Etc/GMT+5"
+
+#: src/timezone_names.c:416
+msgid "Etc/GMT+6"
+msgstr "Etc/GMT+6"
+
+#: src/timezone_names.c:417
+msgid "Etc/GMT+7"
+msgstr "Etc/GMT+7"
+
+#: src/timezone_names.c:418
+msgid "Etc/GMT+8"
+msgstr "Etc/GMT+8"
+
+#: src/timezone_names.c:419
+msgid "Etc/GMT+9"
+msgstr "Etc/GMT+9"
+
+#: src/timezone_names.c:420
+msgid "Etc/GMT-0"
+msgstr "Etc/GMT-0"
+
+#: src/timezone_names.c:421
+msgid "Etc/GMT-1"
+msgstr "Etc/GMT-1"
+
+#: src/timezone_names.c:422
+msgid "Etc/GMT-10"
+msgstr "Etc/GMT-10"
+
+#: src/timezone_names.c:423
+msgid "Etc/GMT-11"
+msgstr "Etc/GMT-11"
+
+#: src/timezone_names.c:424
+msgid "Etc/GMT-12"
+msgstr "Etc/GMT-12"
+
+#: src/timezone_names.c:425
+msgid "Etc/GMT-13"
+msgstr "Etc/GMT-13"
+
+#: src/timezone_names.c:426
+msgid "Etc/GMT-14"
+msgstr "Etc/GMT-14"
+
+#: src/timezone_names.c:427
+msgid "Etc/GMT-2"
+msgstr "Etc/GMT-2"
+
+#: src/timezone_names.c:428
+msgid "Etc/GMT-3"
+msgstr "Etc/GMT-3"
+
+#: src/timezone_names.c:429
+msgid "Etc/GMT-4"
+msgstr "Etc/GMT-4"
+
+#: src/timezone_names.c:430
+msgid "Etc/GMT-5"
+msgstr "Etc/GMT-5"
+
+#: src/timezone_names.c:431
+msgid "Etc/GMT-6"
+msgstr "Etc/GMT-6"
+
+#: src/timezone_names.c:432
+msgid "Etc/GMT-7"
+msgstr "Etc/GMT-7"
+
+#: src/timezone_names.c:433
+msgid "Etc/GMT-8"
+msgstr "Etc/GMT-8"
+
+#: src/timezone_names.c:434
+msgid "Etc/GMT-9"
+msgstr "Etc/GMT-9"
+
+#: src/timezone_names.c:435
+msgid "Etc/GMT0"
+msgstr "Etc/GMT-0"
+
+#: src/timezone_names.c:436
+msgid "Etc/Greenwich"
+msgstr "Etc/Greenwich"
+
+#: src/timezone_names.c:437
+msgid "Etc/UCT"
+msgstr "Etc/UCT"
+
+#: src/timezone_names.c:438
+msgid "Etc/UTC"
+msgstr "Etc/UTC"
+
+#: src/timezone_names.c:439
+msgid "Etc/Universal"
+msgstr "Etc/Universal"
+
+#: src/timezone_names.c:440
+msgid "Etc/Zulu"
+msgstr "Etc/Zulu"
+
+#: src/timezone_names.c:441
+msgid "Europe"
+msgstr "Eurōpa"
+
+#: src/timezone_names.c:442
+msgid "Europe/Amsterdam"
+msgstr "Eurōpa/Amstelodamum"
+
+#: src/timezone_names.c:443
+msgid "Europe/Andorra"
+msgstr "Eurōpa/Andorra"
+
+#: src/timezone_names.c:444
+msgid "Europe/Athens"
+msgstr "Eurōpa/Athēnae"
+
+#: src/timezone_names.c:445
+msgid "Europe/Belfast"
+msgstr "Eurōpa/Belfast"
+
+#: src/timezone_names.c:446
+msgid "Europe/Belgrade"
+msgstr "Eurōpa/Belgradum"
+
+#: src/timezone_names.c:447
+msgid "Europe/Berlin"
+msgstr "Eurōpa/Berolīnum"
+
+#: src/timezone_names.c:448
+msgid "Europe/Bratislava"
+msgstr "Eurōpa/Bratislavia"
+
+#: src/timezone_names.c:449
+msgid "Europe/Brussels"
+msgstr "Eurōpa/Bruxellae"
+
+#: src/timezone_names.c:450
+msgid "Europe/Bucharest"
+msgstr "Eurōpa/Bucaresta"
+
+#: src/timezone_names.c:451
+msgid "Europe/Budapest"
+msgstr "Eurōpa/Budapestinum"
+
+#: src/timezone_names.c:452
+msgid "Europe/Busingen"
+msgstr "Eurōpa/Busingen"
+
+#: src/timezone_names.c:453
+msgid "Europe/Chisinau"
+msgstr "Eurōpa/Chisinau"
+
+#: src/timezone_names.c:454
+msgid "Europe/Copenhagen"
+msgstr "Eurōpa/Hafnia"
+
+#: src/timezone_names.c:455
+msgid "Europe/Dublin"
+msgstr "Eurōpa/Dublinum"
+
+#: src/timezone_names.c:456
+msgid "Europe/Gibraltar"
+msgstr "Eurōpa/Gibraltar"
+
+#: src/timezone_names.c:457
+msgid "Europe/Guernsey"
+msgstr "Eurōpa/Guernsey"
+
+#: src/timezone_names.c:458
+msgid "Europe/Helsinki"
+msgstr "Eurōpa/Helsinkium"
+
+#: src/timezone_names.c:459
+msgid "Europe/Isle_of_Man"
+msgstr "Eurōpa/Īnsula Manniae"
+
+#: src/timezone_names.c:460
+msgid "Europe/Istanbul"
+msgstr "Eurōpa/Cōnstantīnopolis"
+
+#: src/timezone_names.c:461
+msgid "Europe/Jersey"
+msgstr "Eurōpa/Jersey"
+
+#: src/timezone_names.c:462
+msgid "Europe/Kaliningrad"
+msgstr "Eurōpa/Kaliningrad"
+
+#: src/timezone_names.c:463
+msgid "Europe/Kiev"
+msgstr "Eurōpa/Kiovia"
+
+#: src/timezone_names.c:464
+msgid "Europe/Lisbon"
+msgstr "Eurōpa/Olīsipō"
+
+#: src/timezone_names.c:465
+msgid "Europe/Ljubljana"
+msgstr "Eurōpa/Labacum"
+
+#: src/timezone_names.c:466
+msgid "Europe/London"
+msgstr "Eurōpa/Londīnium"
+
+#: src/timezone_names.c:467
+msgid "Europe/Luxembourg"
+msgstr "Eurōpa/Luxemburgum"
+
+#: src/timezone_names.c:468
+msgid "Europe/Madrid"
+msgstr "Eurōpa/Matrītum"
+
+#: src/timezone_names.c:469
+msgid "Europe/Malta"
+msgstr "Eurōpa/Melita"
+
+#: src/timezone_names.c:470
+msgid "Europe/Mariehamn"
+msgstr "Eurōpa/Mariehamn"
+
+#: src/timezone_names.c:471
+msgid "Europe/Minsk"
+msgstr "Eurōpa/Minsk"
+
+#: src/timezone_names.c:472
+msgid "Europe/Monaco"
+msgstr "Eurōpa/Monaco"
+
+#: src/timezone_names.c:473
+msgid "Europe/Moscow"
+msgstr "Eurōpa/Moscua"
+
+#: src/timezone_names.c:474
+msgid "Europe/Nicosia"
+msgstr "Eurōpa/Nicosia"
+
+#: src/timezone_names.c:475
+msgid "Europe/Oslo"
+msgstr "Eurōpa/Asloa"
+
+#: src/timezone_names.c:476
+msgid "Europe/Paris"
+msgstr "Eurōpa/Lūtētia"
+
+#: src/timezone_names.c:477
+msgid "Europe/Podgorica"
+msgstr "Eurōpa/Podgorica"
+
+#: src/timezone_names.c:478
+msgid "Europe/Prague"
+msgstr "Eurōpa/Praga"
+
+#: src/timezone_names.c:479
+msgid "Europe/Riga"
+msgstr "Eurōpa/Rīga"
+
+#: src/timezone_names.c:480
+msgid "Europe/Rome"
+msgstr "Eurōpa/Rōma"
+
+#: src/timezone_names.c:481
+msgid "Europe/Samara"
+msgstr "Eurōpa/Samara"
+
+#: src/timezone_names.c:482
+msgid "Europe/San_Marino"
+msgstr "Eurōpa/Sānctus Marīnus"
+
+#: src/timezone_names.c:483
+msgid "Europe/Sarajevo"
+msgstr "Eurōpa/Seraium"
+
+#: src/timezone_names.c:484
+msgid "Europe/Simferopol"
+msgstr "Eurōpa/Simferopol"
+
+#: src/timezone_names.c:485
+msgid "Europe/Skopje"
+msgstr "Eurōpa/Skopje"
+
+#: src/timezone_names.c:486
+msgid "Europe/Sofia"
+msgstr "Eurōpa/Sofia"
+
+#: src/timezone_names.c:487
+msgid "Europe/Stockholm"
+msgstr "Eurōpa/Holmia"
+
+#: src/timezone_names.c:488
+msgid "Europe/Tallinn"
+msgstr "Eurōpa/Tallinn"
+
+#: src/timezone_names.c:489
+msgid "Europe/Tirane"
+msgstr "Eurōpa/Tirane"
+
+#: src/timezone_names.c:490
+msgid "Europe/Tiraspol"
+msgstr "Eurōpa/Tiraspol"
+
+#: src/timezone_names.c:491
+msgid "Europe/Uzhgorod"
+msgstr "Eurōpa/Uzhgorod"
+
+#: src/timezone_names.c:492
+msgid "Europe/Vaduz"
+msgstr "Eurōpa/Vaduz"
+
+#: src/timezone_names.c:493
+msgid "Europe/Vatican"
+msgstr "Eurōpa/Vāticānum"
+
+#: src/timezone_names.c:494
+msgid "Europe/Vienna"
+msgstr "Eurōpa/Vindobona"
+
+#: src/timezone_names.c:495
+msgid "Europe/Vilnius"
+msgstr "Eurōpa/Vilna"
+
+#: src/timezone_names.c:496
+msgid "Europe/Volgograd"
+msgstr "Eurōpa/Volgograd"
+
+#: src/timezone_names.c:497
+msgid "Europe/Warsaw"
+msgstr "Eurōpa/Varsovia"
+
+#: src/timezone_names.c:498
+msgid "Europe/Zagreb"
+msgstr "Eurōpa/Zagrabia"
+
+#: src/timezone_names.c:499
+msgid "Europe/Zaporozhye"
+msgstr "Eurōpa/Zaporozhye"
+
+#: src/timezone_names.c:500
+msgid "Europe/Zurich"
+msgstr "Eurōpa/Tūricum"
+
+#: src/timezone_names.c:501
+msgid "Indian"
+msgstr "Ōceanus Indicus"
+
+#: src/timezone_names.c:502
+msgid "Indian/Antananarivo"
+msgstr "Ōceanus Indicus/Tananarivum"
+
+#: src/timezone_names.c:503
+msgid "Indian/Chagos"
+msgstr "Ōceanus Indicus/Chagos"
+
+#: src/timezone_names.c:504
+msgid "Indian/Christmas"
+msgstr "Ōceanus Indicus/Īnsula Nātālis"
+
+#: src/timezone_names.c:505
+msgid "Indian/Cocos"
+msgstr "Ōceanus Indicus/Īnsulae Cocos"
+
+#: src/timezone_names.c:506
+msgid "Indian/Comoro"
+msgstr "Ōceanus Indicus/Īnsulae Comorae"
+
+#: src/timezone_names.c:507
+msgid "Indian/Kerguelen"
+msgstr "Ōceanus Indicus/Kerguelen"
+
+#: src/timezone_names.c:508
+msgid "Indian/Mahe"
+msgstr "Ōceanus Indicus/Mahe"
+
+#: src/timezone_names.c:509
+msgid "Indian/Maldives"
+msgstr "Ōceanus Indicus/Maldivae"
+
+#: src/timezone_names.c:510
+msgid "Indian/Mauritius"
+msgstr "Ōceanus Indicus/Maurītia"
+
+#: src/timezone_names.c:511
+msgid "Indian/Mayotte"
+msgstr "Ōceanus Indicus/Mayotte"
+
+#: src/timezone_names.c:512
+msgid "Indian/Reunion"
+msgstr "Ōceanus Indicus/Reūniō"
+
+#: src/timezone_names.c:513
+msgid "Mexico"
+msgstr "Mexicum"
+
+#: src/timezone_names.c:514
+msgid "Mexico/BajaNorte"
+msgstr "Mexicum/California Inferior Septentriōnālis"
+
+#: src/timezone_names.c:515
+msgid "Mexico/BajaSur"
+msgstr "Mexicum/California Inferior Austrālis"
+
+#: src/timezone_names.c:516
+msgid "Mexico/General"
+msgstr "Mexicum/Commūnis"
+
+#: src/timezone_names.c:517
+msgid "Mideast"
+msgstr "Oriēns Medius"
+
+#: src/timezone_names.c:518
+msgid "Mideast/Riyadh87"
+msgstr "Mideast/Riyadh87"
+
+#: src/timezone_names.c:519
+msgid "Mideast/Riyadh88"
+msgstr "Mideast/Riyadh88"
+
+#: src/timezone_names.c:520
+msgid "Mideast/Riyadh89"
+msgstr "Mideast/Riyadh89"
+
+#: src/timezone_names.c:521
+msgid "Pacific"
+msgstr "Ōceanus Pācificus"
+
+#: src/timezone_names.c:522
+msgid "Pacific/Apia"
+msgstr "Ōceanus Pācificus/Apia"
+
+#: src/timezone_names.c:523
+msgid "Pacific/Auckland"
+msgstr "Ōceanus Pācificus/Aucopolis"
+
+#: src/timezone_names.c:524
+msgid "Pacific/Chatham"
+msgstr "Ōceanus Pācificus/Chatham"
+
+#: src/timezone_names.c:525
+msgid "Pacific/Chuuk"
+msgstr "Ōceanus Pācificus/Chuuk"
+
+#: src/timezone_names.c:526
+msgid "Pacific/Easter"
+msgstr "Ōceanus Pācificus/Īnsula Paschālis"
+
+#: src/timezone_names.c:527
+msgid "Pacific/Efate"
+msgstr "Ōceanus Pācificus/Efate"
+
+#: src/timezone_names.c:528
+msgid "Pacific/Enderbury"
+msgstr "Ōceanus Pācificus/Enderbury"
+
+#: src/timezone_names.c:529
+msgid "Pacific/Fakaofo"
+msgstr "Ōceanus Pācificus/Fakaofo"
+
+#: src/timezone_names.c:530
+msgid "Pacific/Fiji"
+msgstr "Ōceanus Pācificus/Fiji"
+
+#: src/timezone_names.c:531
+msgid "Pacific/Funafuti"
+msgstr "Ōceanus Pācificus/Funafuti"
+
+#: src/timezone_names.c:532
+msgid "Pacific/Galapagos"
+msgstr "Ōceanus Pācificus/Īnsulae Galapagos"
+
+#: src/timezone_names.c:533
+msgid "Pacific/Gambier"
+msgstr "Ōceanus Pācificus/Gambier"
+
+#: src/timezone_names.c:534
+msgid "Pacific/Guadalcanal"
+msgstr "Ōceanus Pācificus/Guadalcanal"
+
+#: src/timezone_names.c:535
+msgid "Pacific/Guam"
+msgstr "Ōceanus Pācificus/Guam"
+
+#: src/timezone_names.c:536
+msgid "Pacific/Honolulu"
+msgstr "Ōceanus Pācificus/Honolulu"
+
+#: src/timezone_names.c:537
+msgid "Pacific/Johnston"
+msgstr "Ōceanus Pācificus/Johnston"
+
+#: src/timezone_names.c:538
+msgid "Pacific/Kiritimati"
+msgstr "Ōceanus Pācificus/Kiritimati"
+
+#: src/timezone_names.c:539
+msgid "Pacific/Kosrae"
+msgstr "Ōceanus Pācificus/Kosrae"
+
+#: src/timezone_names.c:540
+msgid "Pacific/Kwajalein"
+msgstr "Ōceanus Pācificus/Kwajalein"
+
+#: src/timezone_names.c:541
+msgid "Pacific/Majuro"
+msgstr "Ōceanus Pācificus/Majuro"
+
+#: src/timezone_names.c:542
+msgid "Pacific/Marquesas"
+msgstr "Ōceanus Pācificus/Īnsulae Marquesae"
+
+#: src/timezone_names.c:543
+msgid "Pacific/Midway"
+msgstr "Ōceanus Pācificus/Īnsulae Midway"
+
+#: src/timezone_names.c:544
+msgid "Pacific/Nauru"
+msgstr "Ōceanus Pācificus/Nauru"
+
+#: src/timezone_names.c:545
+msgid "Pacific/Niue"
+msgstr "Ōceanus Pācificus/Niue"
+
+#: src/timezone_names.c:546
+msgid "Pacific/Norfolk"
+msgstr "Ōceanus Pācificus/Īnsula Norfolk"
+
+#: src/timezone_names.c:547
+msgid "Pacific/Noumea"
+msgstr "Ōceanus Pācificus/Noumea"
+
+#: src/timezone_names.c:548
+msgid "Pacific/Pago_Pago"
+msgstr "Ōceanus Pācificus/Pago Pago"
+
+#: src/timezone_names.c:549
+msgid "Pacific/Palau"
+msgstr "Ōceanus Pācificus/Palau"
+
+#: src/timezone_names.c:550
+msgid "Pacific/Pitcairn"
+msgstr "Ōceanus Pācificus/Īnsula Pitcairn"
+
+#: src/timezone_names.c:551
+msgid "Pacific/Pohnpei"
+msgstr "Ōceanus Pācificus/Pohnpei"
+
+#: src/timezone_names.c:552
+msgid "Pacific/Ponape"
+msgstr "Ōceanus Pācificus/Ponape"
+
+#: src/timezone_names.c:553
+msgid "Pacific/Port_Moresby"
+msgstr "Ōceanus Pācificus/Portus Moresby"
+
+#: src/timezone_names.c:554
+msgid "Pacific/Rarotonga"
+msgstr "Ōceanus Pācificus/Rarotonga"
+
+#: src/timezone_names.c:555
+msgid "Pacific/Saipan"
+msgstr "Ōceanus Pācificus/Saipan"
+
+#: src/timezone_names.c:556
+msgid "Pacific/Samoa"
+msgstr "Ōceanus Pācificus/Samoa"
+
+#: src/timezone_names.c:557
+msgid "Pacific/Tahiti"
+msgstr "Ōceanus Pācificus/Tahiti"
+
+#: src/timezone_names.c:558
+msgid "Pacific/Tarawa"
+msgstr "Ōceanus Pācificus/Tarawa"
+
+#: src/timezone_names.c:559
+msgid "Pacific/Tongatapu"
+msgstr "Ōceanus Pācificus/Tongatapu"
+
+#: src/timezone_names.c:560
+msgid "Pacific/Truk"
+msgstr "Ōceanus Pācificus/Truk"
+
+#: src/timezone_names.c:561
+msgid "Pacific/Wake"
+msgstr "Ōceanus Pācificus/Wake"
+
+#: src/timezone_names.c:562
+msgid "Pacific/Wallis"
+msgstr "Ōceanus Pācificus/Wallis"
+
+#: src/timezone_names.c:563
+msgid "Pacific/Yap"
+msgstr "Ōceanus Pācificus/Yap"
+
+#: src/timezone_names.c:564
+msgid "SystemV"
+msgstr "SystemV"
+
+#: src/timezone_names.c:565
+msgid "SystemV/AST4"
+msgstr "SystemV/AST4"
+
+#: src/timezone_names.c:566
+msgid "SystemV/AST4ADT"
+msgstr "SystemV/AST4ADT"
+
+#: src/timezone_names.c:567
+msgid "SystemV/CST6"
+msgstr "SystemV/CST6"
+
+#: src/timezone_names.c:568
+msgid "SystemV/CST6CDT"
+msgstr "SystemV/CST6CDT"
+
+#: src/timezone_names.c:569
+msgid "SystemV/EST5"
+msgstr "SystemV/EST5"
+
+#: src/timezone_names.c:570
+msgid "SystemV/EST5/EDT"
+msgstr "SystemV/EST5/EDT"
+
+#: src/timezone_names.c:571
+msgid "SystemV/HST10"
+msgstr "SystemV/HST10"
+
+#: src/timezone_names.c:572
+msgid "SystemV/MST7"
+msgstr "SystemV/MST7"
+
+#: src/timezone_names.c:573
+msgid "SystemV/MST7/MNT"
+msgstr "SystemV/MST7/MNT"
+
+#: src/timezone_names.c:574
+msgid "SystemV/PST8"
+msgstr "SystemV/PST8"
+
+#: src/timezone_names.c:575
+msgid "SystemV/PST8/PDT"
+msgstr "SystemV/PST8/PDT"
+
+#: src/timezone_names.c:576
+msgid "SystemV/YST9"
+msgstr "SystemV/YST9"
+
+#: src/timezone_names.c:577
+msgid "SystemV/YST9/YDT"
+msgstr "SystemV/YST9/YDT"
+
+#: src/timezone_names.c:578
+msgid "US"
+msgstr "CFA"
+
+#: src/timezone_names.c:579
+msgid "US/Alaska"
+msgstr "CFA/Alaska"
+
+#: src/timezone_names.c:580
+msgid "US/Aleutian"
+msgstr "CFA/Īnsulae Aleutiae"
+
+#: src/timezone_names.c:581
+msgid "US/Arizona"
+msgstr "CFA/Arizona"
+
+#: src/timezone_names.c:582
+msgid "US/Central"
+msgstr "CFA/Mediāna"
+
+#: src/timezone_names.c:583
+msgid "US/Eastern"
+msgstr "CFA/Orientālis"
+
+#: src/timezone_names.c:584
+msgid "US/East-Indiana"
+msgstr "CFA/Indiāna Orientālis"
+
+#: src/timezone_names.c:585
+msgid "US/Hawaii"
+msgstr "CFA/Hawaii"
+
+#: src/timezone_names.c:586
+msgid "US/Indiana-Starke"
+msgstr "CFA/Indiāna-Starke"
+
+#: src/timezone_names.c:587
+msgid "US/Michigan"
+msgstr "CFA/Michigan"
+
+#: src/timezone_names.c:588
+msgid "US/Mountain"
+msgstr "CFA/Montāna"
+
+#: src/timezone_names.c:589
+msgid "US/Pacific"
+msgstr "CFA/Pācifica"
+
+#: src/timezone_names.c:590
+msgid "US/Pacific-New"
+msgstr "CFA/Pācifica nova"
+
+#: src/timezone_names.c:591
+msgid "US/Samoa"
+msgstr "CFA/Samoa"
+
+#: src/timezone_selection.c:143
+#, c-format
+msgid "%d hour %d mins"
+msgstr "%d hōr. %d min."
+
+#: src/timezone_selection.c:146
+#, c-format
+msgid "%d hour"
+msgstr "%d hōr."
+
+#: src/timezone_selection.c:148
+#, c-format
+msgid "%d mins"
+msgstr "%d min."
+
+#: src/timezone_selection.c:154
+msgid "backward"
+msgstr "retrō"
+
+#: src/timezone_selection.c:157
+msgid "forward"
+msgstr "prōrsum"
+
+#: src/timezone_selection.c:181
+msgid "not changed"
+msgstr "nōn mūtātum"
+
+#: src/timezone_selection.c:182
+msgid "not changing"
+msgstr "nōn mūtāns"
+
+#: src/timezone_selection.c:241
+msgid "GMT Offset"
+msgstr "Differentia ā GMT"
+
+#: src/timezone_selection.c:247
+msgid "Previous/Next Change"
+msgstr "Priorem/Proximum mūtātiōnēs"
+
+#: src/timezone_selection.c:252
+msgid "Country"
+msgstr "Terra"
+
+#. We are actually setting the g_par parameter. In other words
+#. we are setting the global default timezone for Orage. This is
+#. done very seldom and we do not want to allow "floating" here.
+#. This test is ugly, but it is not worth an extra parameter.
+#. this is normal appointment
+#: src/timezone_selection.c:284 src/timezone_selection.c:293
+#: src/timezone_selection.c:304
+msgid "Pick timezone"
+msgstr "Zōna temporis"
+
+#: src/timezone_selection.c:287 src/timezone_selection.c:296
+#: src/timezone_selection.c:307
+msgid "Change mode"
+msgstr "Mūtā modum"
+
+#: src/timezone_selection.c:288 src/timezone_selection.c:297
+#: src/timezone_selection.c:308 src/timezone_selection.c:346
+msgid "UTC"
+msgstr "UTC"
+
+#. NOTE: this exists only if ical timezones are being used
+#: src/timezone_selection.c:298 src/timezone_selection.c:351
+msgid "floating"
+msgstr "fluit"
+
+#: src/tray_icon.c:394
+msgid "New appointment"
+msgstr "Novum cōnstitutum"
+
+#: src/tray_icon.c:410
+msgid "Quit"
+msgstr "Exī"
+
+#: plugin/org.xfce.orage-settings.desktop.in:5
+msgid "Settings for the Xfce 4 Calendar Application (Orage)"
+msgstr "Optiōnēs prō Xfce IV Calendare applicātiōne (Orage)"
+
+#: plugin/org.xfce.orage-settings.desktop.in:12
+msgid "Orage Calendar Preferences"
+msgstr "Optiōnēs Calendarīs Orage"
+
+#: plugin/org.xfce.orage-settings.desktop.in:14 org.xfce.orage.desktop.in:15
+msgid "calendar;date;schedule;appointment;time;"
+msgstr "calendārium;diēs;ōrdō temporum;cōnstitūtum;tempus;"
+
+#: org.xfce.orage.appdata.xml.in:11
+msgid ""
+"Orage aims to be a fast and easy to use graphical calendar. It uses portable"
+" ical format and includes common calendar features like repeating "
+"appointments and multiple alarming possibilities."
+msgstr ""
+"Orage cupit esse calendārium graphicum, celer et facile adhibendum. Formā "
+"iCal, quae inter variās applicātiōnēs adhibērī potest, ūtitur et facultātēs "
+"commūnēs calendāriōrum habet, ut cōnstitūta quae repetuntur et variōs modōs "
+"monendī."
+
+#: org.xfce.orage.appdata.xml.in:15
+msgid ""
+"Orage does not have group calendar features, but can only be used for single"
+" user. It takes a list of files for ical files that should be imported. "
+"Contents of those files are read and converted into Orage, but those files "
+"are left untouched."
+msgstr ""
+"Orage facultātēs calendāriī commūnis nōn habet, sed ab ūnō tantum ūsōre "
+"adhibērī potest. Indicem plicārum iCal importandārum accipit. Quae in hīs "
+"plicīs continentur leguntur et in formam Orage convertuntur, sed ipsae "
+"plicae nōn mutantur."
+
+#: org.xfce.orage.appdata.xml.in:35
+msgid "Orage Team"
+msgstr "Grex Orage"
+
+#: org.xfce.orage.desktop.in:4
+msgid "Orage Calendar"
+msgstr "Calendārium Orage"
+
+#: org.xfce.orage.desktop.in:5
+msgid "Desktop calendar"
+msgstr "Calendārium mēnsae"
+
+#: org.xfce.orage.desktop.in:13
+msgid "Calendar"
+msgstr "Calendārium"
+
+#: org.xfce.orage.desktop.in:18
+msgid "Show Today"
+msgstr "Ostende hodie"
+
+#: org.xfce.orage.desktop.in:22
+msgid "New Appointment"
+msgstr "Novum cōnstitutum"
