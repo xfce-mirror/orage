@@ -290,7 +290,7 @@ msgstr "Alienam plicam addere nōn potuit"
 msgid "Orage can only handle 10 foreign files. Limit reached"
 msgstr ""
 "Orage tantum decem plicās alienās administrāre potest. Plūrēs plicae addī "
-"nōn possunt."
+"nōn possunt"
 
 #: src/interface.c:735
 msgid "Filename is empty."
@@ -410,7 +410,7 @@ msgstr "Nunc in archīvum pōne (līmes: %d mēnsēs)"
 
 #: src/interface.c:1212
 msgid "You can change archive threshold in parameters."
-msgstr "archīvum līmes in parametrā mūtāre potes"
+msgstr "Archīvum līmes in parametrā mūtāre potes."
 
 #: src/interface.c:1224
 msgid "Revert archive now"
@@ -517,7 +517,7 @@ msgstr ""
 
 #: src/interface.c:1524
 msgid "This internal name is displayed to user instead of file name."
-msgstr "internus nōmen ad ūsōrem ostendit, nōn nōmen plicae."
+msgstr "Internus nōmen ad ūsōrem ostendit, nōn nōmen plicae."
 
 #: src/interface.c:1538
 msgid "Exchange data - Orage"
@@ -530,7 +530,7 @@ msgstr "Orage"
 
 #: src/orage-about.c:44 org.xfce.orage.appdata.xml.in:8
 msgid "Orage is a time-managing application for the Xfce desktop environment"
-msgstr ""
+msgstr "Orage applicātiō qui tempūs administrat prō Xfce mensā ambiēns"
 
 #: src/orage-about.c:51
 msgid "translator-credits"
@@ -538,7 +538,7 @@ msgstr "Richard Neville <aslanmane@protonmail.com> MMXXVI"
 
 #: src/orage-application.c:169
 msgid "Released under the terms of the GNU General Public License."
-msgstr ""
+msgstr "Editum sub condiciōnibus GNU General Public License."
 
 #: src/orage-application.c:171
 #, c-format
@@ -579,19 +579,19 @@ msgstr "Quaesō, vitia ad <%s> nūntiā."
 
 #: src/orage-application.c:783
 msgid "Open today's tasks"
-msgstr ""
+msgstr "Aperī facienda hodierna"
 
 #: src/orage-application.c:792
 msgid "Add new appointment"
-msgstr ""
+msgstr "Adde novum cōnstitutum"
 
 #: src/orage-application.c:801
 msgid "Show preferences form"
-msgstr ""
+msgstr "Ostende fenestram praelātiōnum"
 
 #: src/orage-application.c:810
 msgid "Make Orage visible/unvisible"
-msgstr ""
+msgstr "Ostende aut Celā Orage"
 
 #: src/orage-application.c:819
 msgid "Add a foreign file"
@@ -603,15 +603,15 @@ msgstr "Rēmovē alienam plicam"
 
 #: src/orage-application.c:837
 msgid "Import appointments from file to Orage"
-msgstr ""
+msgstr "Importā constituta ab plicā ad Orage"
 
 #: src/orage-application.c:846
 msgid "Export appointments from Orage to file"
-msgstr ""
+msgstr "Exporta constitūta ab Orage ad Plicam"
 
 #: src/orage-application.c:855
 msgid "Select logging backend (glib|orage)"
-msgstr ""
+msgstr "Sēlige subsystema cōnscrīptiōnis (glib|orage)"
 
 #: src/orage-application.c:864
 msgid "Show version of Orage"
@@ -629,62 +629,65 @@ msgstr "Ultimus"
 #: src/orage-appointment-window.c:545 src/orage-window-classic.c:490
 #: src/orage-window-next.c:898
 msgid "Due"
-msgstr ""
+msgstr "Diēs ad quem"
 
 #: src/orage-appointment-window.c:940
 msgid "Sound Files"
-msgstr ""
+msgstr "Plicae soni"
 
 #: src/orage-appointment-window.c:981
 msgid "The appointment information has been modified."
-msgstr ""
+msgstr "Infōrmātiō cōnstitūti mūtāvītur."
 
 #: src/orage-appointment-window.c:983
 msgid "No, do not leave"
-msgstr ""
+msgstr "Nōn, noli exire"
 
 #: src/orage-appointment-window.c:984
 msgid "Yes, ignore modifications and leave"
-msgstr ""
+msgstr "Ita, exī sine servandō"
 
 #: src/orage-appointment-window.c:1013
 msgid "The end of this appointment is earlier than the beginning."
-msgstr ""
+msgstr "Ultimus cōnstitūtī ante initiō."
 
 #: src/orage-appointment-window.c:1426 src/orage-appointment-window.c:2193
 msgid "Not set"
-msgstr ""
+msgstr "Nōn cōnstitūta"
 
 #: src/orage-appointment-window.c:1471
 msgid "Add new appointment to this file."
-msgstr ""
+msgstr "Adde novum cōnstitūtum ad hanc plicam."
 
 #: src/orage-appointment-window.c:1472 src/orage-appointment-window.c:1533
 msgid "Orage default file"
-msgstr ""
+msgstr "Orage Praedēsignāta plica"
 
 #: src/orage-appointment-window.c:1578
 msgid "Appointment addition failed."
-msgstr ""
+msgstr "Cōnstitūtam addere nōn potuit."
 
 #: src/orage-appointment-window.c:1579
 msgid ""
 "Error happened when adding appointment. Look more details from the log file."
 msgstr ""
+"Error cum cōnstitūtum addet. Inspecta commentārium prō plō infōrmātiōne."
 
 #: src/orage-appointment-window.c:1591
 msgid "Appointment update failed."
-msgstr ""
+msgstr "Cōnstitūtum renovārī nōn potuit."
 
 #: src/orage-appointment-window.c:1592
 msgid ""
 "Look more details from the log file. (Perhaps file was updated external from"
 " Orage?)"
 msgstr ""
+"Inspectā commentārium prō plō infōrmātiō. (Fortesse plica externe renovāri "
+"ab Orage?)"
 
 #: src/orage-appointment-window.c:1644
 msgid "This appointment will be permanently removed."
-msgstr ""
+msgstr "Hoc cōnstitūtum perpetuō rēmōvabitur."
 
 #: src/orage-appointment-window.c:1647
 msgid "Yes, remove it"
@@ -696,7 +699,7 @@ msgstr "Cōnstitum nōn est."
 
 #: src/orage-appointment-window.c:2141
 msgid "It was probably removed, please refresh your screen."
-msgstr ""
+msgstr "Fortesse hoc removitur, quaesō renovā tuum scrinium."
 
 #: src/orage-appointment-window.c:2358
 msgid "Current categories"
@@ -834,11 +837,11 @@ msgstr "septimana(e) in:"
 
 #: src/orage-appointment-window.c:3299
 msgid "From the beginning of the month:"
-msgstr ""
+msgstr "Ab initiō menis:"
 
 #: src/orage-appointment-window.c:3312
 msgid "From the end of the month:"
-msgstr ""
+msgstr "Ab ultimō mensīs:"
 
 #: src/orage-appointment-window.c:3325
 msgid "Every:"
@@ -914,7 +917,7 @@ msgstr "Iterum"
 
 #: src/orage-appointment-window.c:3451 src/orage-appointment-window.c:3976
 msgid "times"
-msgstr ""
+msgstr "vicēs"
 
 #: src/orage-appointment-window.c:3457
 msgid "Repeat until"
@@ -938,6 +941,8 @@ msgid ""
 "<b>Recurrence is based on the start time.</b>\n"
 "The TODO repeats at regular intervals regardless of when it was last completed."
 msgstr ""
+"<b>Repetītiō ā tempore initiī pendet.</b>\n"
+"Faciendum certīs intervallīs repetitur, quandōcumque proximē perfectum est."
 
 #: src/orage-appointment-window.c:3488
 msgid ""
@@ -946,6 +951,10 @@ msgid ""
 "\n"
 "<b>Note:</b> the TODO history cannot be determined because the recurrence base changes after each completion."
 msgstr ""
+"<b>Repetītiō ā tempore perfectiōnis pendet.</b>\n"
+"Faciendum repetitur post intervallum ā tempore ultimae perfectiōnis numerātum.\n"
+"\n"
+"<b>Nota:</b> Historia faciendī cognōscī nōn potest, quia initium intervallī post quamque perfectiōnem mūtātur."
 
 #: src/orage-appointment-window.c:3517
 msgid "Save"
@@ -957,11 +966,11 @@ msgstr "Servā et claude"
 
 #: src/orage-appointment-window.c:3524
 msgid "Revert"
-msgstr ""
+msgstr "Restitue"
 
 #: src/orage-appointment-window.c:3549
 msgid "Free"
-msgstr ""
+msgstr "Ōstium"
 
 #: src/orage-appointment-window.c:3549
 msgid "Busy"
@@ -981,18 +990,24 @@ msgid ""
 "<b>Event</b> that happens at a specific time.\n"
 "For example: meeting, birthday, or TV show."
 msgstr ""
+"<b>Ēventus</b> quī certō tempore fit.\n"
+"Exemplī grātiā: conventus, diēs nātālis aut programma tēlevīsiōnis."
 
 #: src/orage-appointment-window.c:3576
 msgid ""
 "<b>Task or reminder</b> that should be completed sometime.\n"
 "For example: wash your car or test a new version of Orage."
 msgstr ""
+"<b>Faciendum aut monitum</b> quod aliquandō perficiendum est.\n"
+"Exemplī grātiā: carrum tuum lavāre aut novam versiōnem Orage probāre."
 
 #: src/orage-appointment-window.c:3586
 msgid ""
 "<b>Journal entry</b> used to record something that happened.\n"
 "For example: your mother called or the first snow arrived."
 msgstr ""
+"<b>Nota diāriī</b> quā scrībimus aliquid quod accidit.\n"
+"Exemplī grātiā: māter tua tē telephōnō appellāvit aut prīma nix cecidit."
 
 #. location
 #: src/orage-appointment-window.c:3599 src/orage-window-classic.c:453
@@ -1007,7 +1022,7 @@ msgstr "Totum dīes eventum"
 
 #: src/orage-appointment-window.c:3630
 msgid "Set"
-msgstr ""
+msgstr "Constitūta"
 
 #: src/orage-appointment-window.c:3654
 msgid "Duration"
@@ -1031,7 +1046,7 @@ msgstr "min."
 #. Availability (only for EVENT)
 #: src/orage-appointment-window.c:3673
 msgid "Availability"
-msgstr ""
+msgstr "Vacātiō"
 
 #: src/orage-appointment-window.c:3683 src/orage-window-classic.c:491
 #: src/orage-window-next.c:899
@@ -1055,7 +1070,7 @@ msgstr "_Color"
 
 #: src/orage-appointment-window.c:3732
 msgid "Update colors for categories."
-msgstr ""
+msgstr "Renovā colorēs prō catergoriā."
 
 #. priority
 #: src/orage-appointment-window.c:3738
@@ -1119,52 +1134,52 @@ msgstr ""
 
 #: src/orage-appointment-window.c:3918
 msgid "Sound"
-msgstr ""
+msgstr "Sonus"
 
 #: src/orage-appointment-window.c:3922 src/orage-appointment-window.c:4064
 msgid "Use"
-msgstr ""
+msgstr "Adhibe"
 
 #: src/orage-appointment-window.c:3927
 msgid "Select this if you want audible alarm."
-msgstr ""
+msgstr "Sēlige hanc sī vīs excitubulum sonī."
 
 #: src/orage-appointment-window.c:3932
 msgid "Sound command is not set."
-msgstr ""
+msgstr "Iussum soni nōn constitute."
 
 #: src/orage-appointment-window.c:3961
 msgid "Repeat alarm sound"
-msgstr ""
+msgstr "Iterum excitubulum soni"
 
 #: src/orage-appointment-window.c:3992
 msgid "sec interval"
-msgstr ""
+msgstr "sec intervallus"
 
 #. **** Display Alarm ****
 #: src/orage-appointment-window.c:4001
 msgid "Visual"
-msgstr ""
+msgstr "Vīsibile"
 
 #: src/orage-appointment-window.c:4005
 msgid "Use Orage window"
-msgstr ""
+msgstr "Adhibe fenestram Orage"
 
 #: src/orage-appointment-window.c:4007
 msgid "Select this if you want Orage window alarm."
-msgstr ""
+msgstr "Sēlege hanc sī vīs excitūbulum fenestrae Orage."
 
 #: src/orage-appointment-window.c:4019
 msgid "Use notification"
-msgstr ""
+msgstr "Adhibe nūntium"
 
 #: src/orage-appointment-window.c:4021
 msgid "Select this if you want notification alarm."
-msgstr ""
+msgstr "Sēlige hanc sī vīs excitabūlum nuntiārum."
 
 #: src/orage-appointment-window.c:4029
 msgid "Set timeout"
-msgstr ""
+msgstr "Constitue mora"
 
 #: src/orage-appointment-window.c:4031
 msgid "Select this if you want notification to expire automatically."
@@ -1226,37 +1241,37 @@ msgstr "Nūllum"
 
 #: src/orage-appointment-window.c:4206
 msgid "Daily"
-msgstr ""
+msgstr "Cotidie"
 
 #: src/orage-appointment-window.c:4206
 msgid "Weekly"
-msgstr ""
+msgstr "Singulīs septimānīs"
 
 #: src/orage-appointment-window.c:4207
 msgid "Monthly"
-msgstr ""
+msgstr "Singulīs mēnsibus"
 
 #: src/orage-appointment-window.c:4207
 msgid "Yearly"
-msgstr ""
+msgstr "Singulīs annīs"
 
 #: src/orage-appointment-window.c:4207
 msgid "Hourly"
-msgstr ""
+msgstr "Singulīs hōrīs"
 
 #: src/orage-appointment-window.c:4222
 msgid "Recurrence"
-msgstr ""
+msgstr "Repetītiō"
 
 #. ****************************** Frequency *******************************
 #: src/orage-appointment-window.c:4229
 msgid "Frequency"
-msgstr ""
+msgstr "Frequentia"
 
 #. ****************************** Limit ***********************************
 #: src/orage-appointment-window.c:4270
 msgid "Limit"
-msgstr ""
+msgstr "Līmes"
 
 #. ****************************** TODO base (only for TODOs) **************
 #: src/orage-appointment-window.c:4276
@@ -1305,35 +1320,35 @@ msgstr ""
 
 #: src/orage-import.c:106
 msgid "<b>Summary</b>"
-msgstr ""
+msgstr "<b>Summārium</b>"
 
 #: src/orage-import.c:117
 msgid "<b>Type</b>"
-msgstr ""
+msgstr "<b>Genus</b>"
 
 #: src/orage-import.c:132
 msgid "<b>Location</b>"
-msgstr ""
+msgstr "<b>Locātiō</b>"
 
 #: src/orage-import.c:147
 msgid "<b>URL</b>"
-msgstr ""
+msgstr "<b>URL</b>"
 
 #: src/orage-import.c:166
 msgid "<b>All-day</b>"
-msgstr ""
+msgstr "<b>Tōtum diem</b>"
 
 #: src/orage-import.c:181
 msgid "<b>From</b>"
-msgstr ""
+msgstr "<b>Ab</b>"
 
 #: src/orage-import.c:196
 msgid "<b>To</b>"
-msgstr ""
+msgstr "<b>Ad</b>"
 
 #: src/orage-import.c:210
 msgid "<b>Recurring</b>"
-msgstr ""
+msgstr "<b>Quī repetitur</b>"
 
 #: src/orage-import.c:213
 msgid "Yes"
@@ -1341,11 +1356,11 @@ msgstr "Ita"
 
 #: src/orage-import.c:213
 msgid "No"
-msgstr ""
+msgstr "Nōn"
 
 #: src/orage-import.c:259
 msgid "Import calendar file"
-msgstr ""
+msgstr "Importā plicam calendārīs"
 
 #: src/orage-import.c:261
 msgid "_Import"
@@ -1361,12 +1376,12 @@ msgstr "_Rescinde"
 #. * use "%Y %B" instead.
 #: src/orage-month-view.c:272
 msgid "%B %Y"
-msgstr ""
+msgstr "%B %Y"
 
 #. Setup title row.
 #: src/orage-month-view.c:541 src/orage-window-next.c:1121
 msgid "Week"
-msgstr ""
+msgstr "Septimāna"
 
 #: src/orage-sync-edit-dialog.c:132
 msgid "Description:"
@@ -1378,7 +1393,7 @@ msgstr "Iussum:"
 
 #: src/orage-sync-edit-dialog.c:136
 msgid "Period:"
-msgstr ""
+msgstr "Intervallum:"
 
 #: src/orage-sync-edit-dialog.c:138
 msgid "minutes"
@@ -1390,11 +1405,11 @@ msgstr ""
 
 #: src/orage-sync-edit-dialog.c:144
 msgid "Command for synchronization."
-msgstr ""
+msgstr "Iussum prō Intervallo."
 
 #: src/orage-sync-edit-dialog.c:147
 msgid "Synchronization period in minutes."
-msgstr ""
+msgstr "Intervallum synchronizātiōnis in minūtīs."
 
 #: src/orage-sync-edit-dialog.c:166 src/parameters.c:1435 src/reminder.c:696
 msgid "_Close"
@@ -1437,7 +1452,7 @@ msgstr ""
 
 #: src/orage-window-classic.c:294 src/orage-window-next.c:134
 msgid "_Exchange data"
-msgstr ""
+msgstr "_Commūtātiō datōrum"
 
 #. Edit menu
 #: src/orage-window-classic.c:304 src/orage-window-next.c:138
@@ -1474,29 +1489,29 @@ msgstr "Numquam"
 
 #: src/orage-window-classic.c:587
 msgid "<b>To do:</b>"
-msgstr ""
+msgstr "<b>Faciendum:</b>"
 
 #: src/orage-window-classic.c:624
 #, c-format
 msgid "<b>Events for %s:</b>"
-msgstr ""
+msgstr "<b>Eventi pro %s:</b>"
 
 #: src/orage-window-classic.c:635
 #, c-format
 msgid "<b>Events for %s - %s:</b>"
-msgstr ""
+msgstr "<b>Eventi prō %s- %s:</b>"
 
 #: src/orage-window-next.c:130
 msgid "Create a new appointment"
-msgstr ""
+msgstr "Creā novum cōnstitūtum"
 
 #: src/orage-window-next.c:132
 msgid "Reload external files"
-msgstr ""
+msgstr "Relege plicās externās"
 
 #: src/orage-window-next.c:134
 msgid "Import/export data"
-msgstr ""
+msgstr "Importā/Exportā data"
 
 #: src/orage-window-next.c:135
 msgid "Close window"
@@ -1508,7 +1523,7 @@ msgstr "_Exi"
 
 #: src/orage-window-next.c:136
 msgid "Quit program"
-msgstr ""
+msgstr "Exī programma"
 
 #: src/orage-window-next.c:139
 msgid "_Preferences"
@@ -1516,19 +1531,19 @@ msgstr "_Optiōnēs"
 
 #: src/orage-window-next.c:139 plugin/org.xfce.orage-settings.desktop.in:4
 msgid "Orage preferences"
-msgstr ""
+msgstr "Optiōnēs Orage"
 
 #: src/orage-window-next.c:142
 msgid "View selected date"
-msgstr ""
+msgstr "Aspecta selectum diem"
 
 #: src/orage-window-next.c:144
 msgid "Go to today"
-msgstr ""
+msgstr "Ī ad hodiem"
 
 #: src/orage-window-next.c:147
 msgid "Display Orage user manual"
-msgstr ""
+msgstr "Ostende librum ūsōris Orage"
 
 #: src/orage-window-next.c:148
 msgid "_About"
@@ -1536,41 +1551,41 @@ msgstr "_Dē"
 
 #: src/orage-window-next.c:148
 msgid "Display information about Orage"
-msgstr ""
+msgstr "Ostende infōrmātiōnem dē Orage"
 
 #: src/orage-window-next.c:375
 msgid "New event"
-msgstr ""
+msgstr "Novum eventum"
 
 #: src/orage-window-next.c:450
 #, c-format
 msgid "Events for %s:"
-msgstr ""
+msgstr "Eventi prō %s:"
 
 #: src/orage-window-next.c:456
 #, c-format
 msgid "Events for %s - %s:"
-msgstr ""
+msgstr "Eventi prō %s- %s:"
 
 #: src/orage-window-next.c:665
 msgid "To do:"
-msgstr ""
+msgstr "Faciendum:"
 
 #: src/orage-window-next.c:1085
 msgid "Previous"
-msgstr ""
+msgstr "Prior"
 
 #: src/orage-window-next.c:1105
 msgid "Next"
-msgstr ""
+msgstr "Proximum"
 
 #: src/orage-window-next.c:1119
 msgid "Day"
-msgstr ""
+msgstr "Diēs"
 
 #: src/orage-window-next.c:1124
 msgid "Month"
-msgstr ""
+msgstr "Mensēs"
 
 #: src/orage-window-next.c:1127
 msgid "Year"
@@ -1582,15 +1597,15 @@ msgstr ""
 
 #: src/parameters.c:646
 msgid "Yes, remove"
-msgstr ""
+msgstr "Ita, rēmovē"
 
 #: src/parameters.c:684
 msgid "Main settings"
-msgstr ""
+msgstr "Optiōnēs primaria"
 
 #: src/parameters.c:690
 msgid "Timezone"
-msgstr ""
+msgstr "Zōna temporis"
 
 #: src/parameters.c:712
 msgid "You should always define your local timezone."
@@ -1610,7 +1625,7 @@ msgstr ""
 
 #: src/parameters.c:745
 msgid "Sound command"
-msgstr ""
+msgstr "Iussum soni"
 
 #: src/parameters.c:773
 msgid "This command is given to shell to make sound in alarms."
@@ -1618,7 +1633,7 @@ msgstr ""
 
 #: src/parameters.c:805
 msgid "Calendar window"
-msgstr ""
+msgstr "Fenestra Calendārīs"
 
 #: src/parameters.c:812
 msgid "Calendar visual details"
@@ -1634,19 +1649,19 @@ msgstr ""
 
 #: src/parameters.c:826
 msgid "Show borders"
-msgstr ""
+msgstr "Ostende marginēs"
 
 #: src/parameters.c:835
 msgid "Show menu"
-msgstr ""
+msgstr "Ostende indicem"
 
 #: src/parameters.c:840
 msgid "Show day names"
-msgstr ""
+msgstr "Ostende nomina diēs"
 
 #: src/parameters.c:849
 msgid "Show week numbers"
-msgstr ""
+msgstr "Ostende numerōs septimanārum"
 
 #: src/parameters.c:854
 msgid "Show month and year"
